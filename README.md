@@ -15,7 +15,16 @@ python hisse_filtresi.py --eposta sen@ornek.com --tarih 2023-06-30
 
 SEC, isteklerde iletişim e-postası ister. Sonuç `sonuclar.csv` dosyasına yazılır.
 
-Test: `python test_filtre.py`
+Test: `python test_filtre.py` ve `python test_gundem.py`
+
+## Otomatik güncelleme
+
+`.github/workflows/guncelle.yml` pazartesi-cumartesi sabahları çalışır: `izleme_listesi.csv`
+içindeki şirketleri tarar, makro ve gündem verisini `veri/` altına yazar ve siteyi yayınlar.
+Şirket eklemek için `izleme_listesi.csv` dosyasına satır ekle.
+
+Kaynaklar: SEC EDGAR, FRED, GDELT, Wikimedia. Hiçbiri anahtar istemez.
+Sektör yönleri varsayımdır; `veri/gecmis.csv` ileride sınanabilmeleri için birikir.
 
 ## Eşikler
 
@@ -27,7 +36,7 @@ Dosyanın başındaki sabitlerdir; başlangıç değerleridir, doğrulanmamışt
 
 ## Bilinen sınırlar
 
-- Mantık yapay veriyle test edildi; gerçek SEC verisiyle henüz doğrulanmadı.
+- Şirketler SEC'e farklı etiketler kullanır; `uyari` sütunu yaklaşık hesapları gösterir.
 - `--tarih` sonraki raporları gizler, ama şirket listesi bugünküdür (hayatta kalma yanlılığı).
 - Finans ve gayrimenkul sektörleri kapsam dışıdır.
 - Değerleme (fiyatın pahalı olup olmadığı) hesaba katılmaz.
