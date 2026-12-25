@@ -1,11 +1,11 @@
 ﻿sembol,sirket,sektor,durum,neden,mali_yil_sonu,pozitif_fcf_yili,ort_fcf_mn,net_borc_mn,net_borc_fcf,faaliyet_marji,fcf_marji,borc_mn,nakit_mn,uyari
-NVDA,Nvidia,Information Technology,GECTI,,2026-01-25,5,39298,-2137,-0.05,0.604,0.448,,,eski hesap
-AAPL,Apple Inc.,Information Technology,GECTI,,2026-09-26,5,110931,43806,0.39,0.33,0.284,,,eski hesap
-MSFT,Microsoft,Information Technology,GECTI,,2026-06-30,5,67459,19359,0.29,0.468,0.202,,,eski hesap
-GOOGL,Alphabet Inc. (Class A),Communication Services,GECTI,,2025-12-31,5,68509,17835,0.26,0.32,0.182,,,eski hesap
-PG,Procter & Gamble,Consumer Staples,GECTI,,2026-06-30,5,14614,24196,1.66,0.227,0.174,,,eski hesap
-CAT,Caterpillar Inc.,Industrials,GECTI,,2025-12-31,5,8566,26230,3.06,0.165,0.132,,,eski hesap
-KO,Coca-Cola Company (The),Consumer Staples,ELENDI,borc yuksek,2025-12-31,5,8115,35166,4.33,0.287,0.11,,,eski hesap
-COST,Costco,Consumer Staples,ELENDI,marj dusuk,2026-08-30,5,6819,-14045,-2.06,0.039,0.031,,,eski hesap
-XOM,ExxonMobil,Energy,VERI_EKSIK,nakit akisi yok,,,,,,,,,,eski hesap
-JNJ,Johnson & Johnson,Health Care,VERI_EKSIK,faaliyet kari,2025-12-28,,,,,,,,,eski hesap
+NVDA,Nvidia,Information Technology,GECTI,,2026-01-25,5,39298,-2137,-0.05,0.604,0.448,8468,10605,
+AAPL,Apple Inc.,Information Technology,GECTI,,2026-09-26,5,110931,23389,0.21,0.33,0.284,80111,56722,
+JNJ,Johnson & Johnson,Health Care,GECTI,,2025-12-28,5,18946,29831,1.57,0.345,0.209,49933,20102,faaliyet kari yaklasik (vergi oncesi kardan)
+MSFT,Microsoft,Information Technology,GECTI,,2026-06-30,5,67459,-36549,-0.54,0.468,0.202,40294,76843,
+GOOGL,Alphabet Inc. (Class A),Communication Services,GECTI,,2025-12-31,5,68509,-77758,-1.13,0.32,0.182,49085,126843,
+PG,Procter & Gamble,Consumer Staples,GECTI,,2026-06-30,5,14614,24196,1.66,0.227,0.174,34138,9942,
+CAT,Caterpillar Inc.,Industrials,GECTI,,2025-12-31,5,8566,26230,3.06,0.165,0.132,36210,9980,1 yil icinde odenecek borc bulunamadi
+XOM,ExxonMobil,Energy,GECTI,,2025-12-31,5,36444,32856,0.9,0.126,0.071,43537,10681,faaliyet kari yaklasik (vergi oncesi kardan)
+KO,Coca-Cola Company (The),Consumer Staples,ELENDI,borc yuksek,2025-12-31,5,8115,35166,4.33,0.287,0.11,45436,10270,sinirda
+COST,Costco,Consumer Staples,ELENDI,marj dusuk,2026-08-30,5,6819,-15139,-2.22,0.039,0.031,6162,21301,

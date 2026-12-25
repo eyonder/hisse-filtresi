@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T11:44Z",
+ "guncelleme": "2026-12-25T12:50Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,7 +8,7 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.23,
+   "z": -0.62,
    "seviye": "NORMAL",
    "basliklar": []
   },
@@ -19,7 +19,7 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.15,
+   "z": -0.31,
    "seviye": "NORMAL",
    "basliklar": [
     {
@@ -45,47 +45,45 @@
    ]
   },
   {
-   "olcum": "2026-12-25T11:31Z",
    "ad": "Çip ihracat kısıtı",
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": 0.9,
+   "z": 0.77,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "China urges US to uphold stable economic , trade ties",
-     "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
-     "kaynak": "pakistantoday.com.pk"
-    },
-    {
-     "baslik": "Trump says he will sign the bill tightening advanced AI chips exports",
-     "url": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
-     "kaynak": "beijingbulletin.com"
-    },
-    {
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "kaynak": "iraqsun.com"
-    },
-    {
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "kaynak": "batonrougepost.com"
-    }
-   ]
+   "basliklar": []
   },
   {
-   "olcum": "2026-12-25T11:31Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
     "Information Technology": "-",
     "Industrials": "?"
    },
-   "z": 0.14,
+   "z": 0.47,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Ahead Of Christmas Cease-Fire, Russian Attacks Kill 9 In Ukraine",
+     "url": "http://www.europesun.com/news/279520468/ahead-of-christmas-cease-fire-russian-attacks-kill-9-in-ukraine",
+     "kaynak": "europesun.com"
+    },
+    {
+     "baslik": "U . S . Military Boat Strike Kills Two in Caribbean",
+     "url": "https://khvhradio.iheart.com/content/2026-12-23-us-military-boat-strike-kills-two-in-caribbean/",
+     "kaynak": "khvhradio.iheart.com"
+    },
+    {
+     "baslik": "Peel police arrest man in Brampton home invasion, shooting – Winnipeg Free Press",
+     "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/24/peel-police-arrest-man-in-brampton-home-invasion-shooting",
+     "kaynak": "winnipegfreepress.com"
+    },
+    {
+     "baslik": "New on DVD : Hit restart with new Resident Evil",
+     "url": "https://www.columbian.com/news/2026/dec/24/new-on-dvd-hit-restart-with-new-resident-evil/",
+     "kaynak": "columbian.com"
+    }
+   ]
   },
   {
    "olcum": "2026-12-25T11:31Z",
@@ -126,9 +124,30 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": -1.24,
+   "z": -1.16,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Mallikarjun Kharge to inaugurate mass wedding event today",
+     "url": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-to-inaugurate-mass-wedding-event-today/article71852684.ece",
+     "kaynak": "thehindu.com"
+    },
+    {
+     "baslik": "Bank of Maharashtra Donates ₹11 Crore to Maharashtra CM Relief Fund for Drought Mitigation",
+     "url": "https://www.oneindia.com/press-release/bank-of-maharashtra-donates-11-crore-to-maharashtra-cm-relief-fund-for-drought-mitigation-8299325.html",
+     "kaynak": "oneindia.com"
+    },
+    {
+     "baslik": "Karnataka Sanctions 5, 600 Borewells For SC / ST Farmers For Summer",
+     "url": "https://www.oneindia.com/bengaluru/karnataka-sanctions-5-600-borewells-for-sc-st-farmers-for-summer-8299017.html",
+     "kaynak": "oneindia.com"
+    },
+    {
+     "baslik": "Have yourself a merry little water crisis : Power trip hits Joburg supply again – news24",
+     "url": "https://www.news24.com/southafrica/news/have-yourself-a-merry-little-water-crisis-power-trip-hits-joburgs-supply-again-20261224/",
+     "kaynak": "news24.com"
+    }
+   ]
   }
  ],
  "ilgi": [
@@ -193,6 +212,10 @@
    "temalar": []
   },
   {
+   "sembol": "JNJ",
+   "temalar": []
+  },
+  {
    "sembol": "MSFT",
    "temalar": []
   },
@@ -209,19 +232,15 @@
    "temalar": []
   },
   {
+   "sembol": "XOM",
+   "temalar": []
+  },
+  {
    "sembol": "KO",
    "temalar": []
   },
   {
    "sembol": "COST",
-   "temalar": []
-  },
-  {
-   "sembol": "XOM",
-   "temalar": []
-  },
-  {
-   "sembol": "JNJ",
    "temalar": []
   }
  ]

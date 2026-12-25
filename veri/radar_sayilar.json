@@ -1,0 +1,120 @@
+{
+ "guncelleme": "2026-12-25",
+ "sirketler": {
+  "RKLB": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": 0.38,
+   "hisse_artisi": 0.07,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 4616,
+   "fcf_mn": -322,
+   "yeter_yil": 14.3
+  },
+  "SPCX": {
+   "yil_sonu": null,
+   "gelir_buyume": null,
+   "hisse_artisi": null,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 91947
+  },
+  "LUNR": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": -0.092,
+   "hisse_artisi": 0.88,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 477,
+   "fcf_mn": -56,
+   "yeter_yil": 8.5
+  },
+  "ASTS": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": 4.13,
+   "hisse_artisi": 0.657,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 5700,
+   "fcf_mn": -1136,
+   "yeter_yil": 5.0
+  },
+  "MP": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": 0.101,
+   "hisse_artisi": 0.001,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 261,
+   "fcf_mn": -328,
+   "yeter_yil": 0.8
+  },
+  "USAR": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": null,
+   "hisse_artisi": 0.646,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 1164,
+   "fcf_mn": -86,
+   "yeter_yil": 13.5
+  },
+  "MU": {
+   "yil_sonu": "2026-09-03",
+   "gelir_buyume": 2.563,
+   "hisse_artisi": 0.016,
+   "bilanco_tarihi": "2026-12-03",
+   "nakit_mn": 62508,
+   "fcf_mn": 58963
+  },
+  "ADM": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": 0.024,
+   "hisse_artisi": -0.018,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 5740,
+   "fcf_mn": 4204
+  },
+  "TSN": {
+   "yil_sonu": "2026-10-03",
+   "gelir_buyume": 0.036,
+   "hisse_artisi": -0.008,
+   "bilanco_tarihi": "2026-10-03",
+   "nakit_mn": 824,
+   "fcf_mn": 1663
+  },
+  "GIS": {
+   "yil_sonu": "2026-05-31",
+   "gelir_buyume": -0.054,
+   "hisse_artisi": -0.036,
+   "bilanco_tarihi": "2026-11-29",
+   "nakit_mn": 557,
+   "fcf_mn": 1626
+  },
+  "LAND": {
+   "yil_sonu": null,
+   "gelir_buyume": null,
+   "hisse_artisi": 0.017,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 5
+  },
+  "FPI": {
+   "yil_sonu": null,
+   "gelir_buyume": -0.104,
+   "hisse_artisi": -0.085,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 8
+  },
+  "CYRX": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": 0.124,
+   "hisse_artisi": 0.015,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 393,
+   "fcf_mn": -25,
+   "yeter_yil": 15.7
+  },
+  "BKR": {
+   "yil_sonu": "2025-12-31",
+   "gelir_buyume": -0.003,
+   "hisse_artisi": null,
+   "bilanco_tarihi": "2026-09-30",
+   "nakit_mn": 4068,
+   "fcf_mn": 2537
+  }
+ }
+}
