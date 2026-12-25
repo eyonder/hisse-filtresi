@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hisse filtresi sonuçları</title>
+<style>
+  :root { color-scheme: light dark; --zemin:#fff; --yazi:#1c2024; --soluk:#5c6670; --cizgi:#dde1e5;
+          --iyi:#14703c; --kotu:#b3261e; --bekle:#865300; }
+  @media (prefers-color-scheme: dark) {
+    :root { --zemin:#15181b; --yazi:#e8eaec; --soluk:#a0a8b0; --cizgi:#343a40;
+            --iyi:#6fcf97; --kotu:#ff9a92; --bekle:#f0b95a; } }
+  body { margin:0 auto; max-width:1100px; padding:32px 16px; background:var(--zemin); color:var(--yazi);
+         font:16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  h1 { margin:0 0 4px; font-size:28px; }
+  h2 { margin:32px 0 8px; font-size:18px; }
+  p, li { max-width:75ch; }
+  .soluk { color:var(--soluk); }
+  .kaydir { overflow-x:auto; margin-top:20px; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--cizgi); vertical-align:top; }
+  th { color:var(--soluk); font-size:13px; }
+  .sayi { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .durum { font-weight:600; white-space:nowrap; }
+  .GECTI { color:var(--iyi); } .ELENDI { color:var(--kotu); }
+  .VERI_EKSIK, .HATA { color:var(--bekle); } .KAPSAM_DISI { color:var(--soluk); }
+</style>
+</head>
+<body>
+<h1>Hisse filtresi sonuçları</h1>
+<p id="ozet" class="soluk">Yükleniyor…</p>
+<div class="kaydir"><table>
+  <thead><tr>
+    <th>Sembol</th><th>Şirket</th><th>Durum</th><th>Neden</th><th>Mali yıl sonu</th>
+    <th class="sayi">Net borç / nakit akışı</th><th class="sayi">Faaliyet marjı</th>
+    <th class="sayi">Nakit akışı marjı</th>
+  </tr></thead><tbody id="govde"></tbody>
+</table></div>
+
+<h2>Filtre ölçütleri</h2>
+<ul>
+  <li>Son 5 mali yılın en az 4'ünde serbest nakit akışı pozitif.</li>
+  <li>Net borç, ortalama yıllık serbest nakit akışının en çok 4 katı.</li>
+  <li>Faaliyet marjı en az %10 ve net kâr pozitif.</li>
+</ul>
+<h2>Okurken dikkat</h2>
+<ul>
+  <li>Net borç oranı 3 ile 5 arasındaysa sonuç “sınıra yakın” diye işaretlenir. Bu şirketlerde küçük bir veri farkı sonucu değiştirebilir.</li>
+  <li>Bazı şirketlerde bir yıl içinde ödenecek uzun vadeli borç hesaba girmeyebilir (ör. Caterpillar).</li>
+  <li>Kısa vadeli yatırımlar nakit sayılmaz; bu, net borcu olduğundan yüksek gösterebilir (ör. Coca-Cola).</li>
+  <li>“Veri eksik”, şirketin elendiği anlamına gelmez; değerlendirilemediğini gösterir.</li>
+</ul>
+<p class="soluk">Kaynak: SEC EDGAR. Bu bir aday listesidir, al/sat sinyali ya da yatırım tavsiyesi değildir.
+  <a href="sonuclar.csv">CSV'yi indir</a></p>
+
+<script>
+const DURUM = {GECTI:"Geçti", ELENDI:"Elendi", VERI_EKSIK:"Veri eksik", HATA:"Hata", KAPSAM_DISI:"Kapsam dışı"};
+const NEDEN = {"borc yuksek":"borç yüksek", "marj dusuk":"marj düşük", "nakit akisi istikrarsiz":"nakit akışı istikrarsız",
+  "nakit akisi yok":"yıllık nakit akışı verisi yok", "faaliyet kari":"faaliyet kârı verisi yok", "net kar":"net kâr verisi yok",
+  "gelir":"gelir verisi yok", "nakit":"nakit verisi yok", "borc":"borç verisi yok", "sektor":"sektör",
+  "5 yillik serbest nakit akisi":"5 yıllık serbest nakit akışı verisi yok"};
+
+function csvOku(metin) {
+  const satirlar = []; let satir = [], alan = "", tirnak = false;
+  metin = metin.replace(/^\uFEFF/, "");
+  for (let i = 0; i < metin.length; i++) {
+    const c = metin[i];
+    if (tirnak) {
+      if (c === '"' && metin[i + 1] === '"') { alan += '"'; i++; }
+      else if (c === '"') tirnak = false;
+      else alan += c;
+    } else if (c === '"') tirnak = true;
+    else if (c === ",") { satir.push(alan); alan = ""; }
+    else if (c === "\n") { satir.push(alan); satirlar.push(satir); satir = []; alan = ""; }
+    else if (c !== "\r") alan += c;
+  }
+  if (alan || satir.length) { satir.push(alan); satirlar.push(satir); }
+  const baslik = satirlar.shift();
+  return satirlar.map(s => Object.fromEntries(baslik.map((b, i) => [b, s[i] ?? ""])));
+}
+const sayi = (d, n) => Number(d).toLocaleString("tr-TR", {minimumFractionDigits:n, maximumFractionDigits:n});
+const yuzde = d => d === "" ? "–" : "%" + sayi(d * 100, 1);
+
+fetch("sonuclar.csv", {cache:"no-cache"})
+  .then(y => { if (!y.ok) throw new Error(y.status); return y.text(); })
+  .then(metin => {
+    const veri = csvOku(metin), govde = document.getElementById("govde");
+    for (const r of veri) {
+      const oran = r.net_borc_fcf;
+      const neden = r.neden.split(", ").filter(Boolean).map(n => NEDEN[n] || n);
+      if (oran !== "" && oran >= 3 && oran <= 5) neden.push("sınıra yakın");
+      const tr = govde.insertRow();
+      [[r.sembol], [r.sirket], [DURUM[r.durum] || r.durum, "durum " + r.durum], [neden.join(", ") || "–"],
+       [r.mali_yil_sonu ? r.mali_yil_sonu.split("-").reverse().join(".") : "–"],
+       [oran === "" ? "–" : sayi(oran, 2), "sayi"], [yuzde(r.faaliyet_marji), "sayi"], [yuzde(r.fcf_marji), "sayi"]]
+        .forEach(([m, sinif]) => { const td = tr.insertCell(); td.textContent = m; if (sinif) td.className = sinif; });
+    }
+    const say = d => veri.filter(r => r.durum === d).length;
+    document.getElementById("ozet").textContent = `${veri.length} şirket: ` +
+      Object.keys(DURUM).filter(say).map(d => `${say(d)} ${DURUM[d].toLocaleLowerCase("tr-TR")}`).join(", ");
+  })
+  .catch(() => { document.getElementById("ozet").textContent =
+    "sonuclar.csv okunamadı. Sayfa bir web adresinden açılmalı ve CSV aynı klasörde olmalı."; });
+</script>
+</body>
+</html>

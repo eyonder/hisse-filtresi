@@ -1,0 +1,11 @@
+﻿sembol,sirket,sektor,durum,neden,mali_yil_sonu,pozitif_fcf_yili,ort_fcf_mn,net_borc_mn,net_borc_fcf,faaliyet_marji,fcf_marji
+NVDA,Nvidia,Information Technology,GECTI,,2026-01-25,5,39298,-2137,-0.05,0.604,0.448
+AAPL,Apple Inc.,Information Technology,GECTI,,2026-09-26,5,110931,43806,0.39,0.33,0.284
+MSFT,Microsoft,Information Technology,GECTI,,2026-06-30,5,67459,19359,0.29,0.468,0.202
+GOOGL,Alphabet Inc. (Class A),Communication Services,GECTI,,2025-12-31,5,68509,17835,0.26,0.32,0.182
+PG,Procter & Gamble,Consumer Staples,GECTI,,2026-06-30,5,14614,24196,1.66,0.227,0.174
+CAT,Caterpillar Inc.,Industrials,GECTI,,2025-12-31,5,8566,26230,3.06,0.165,0.132
+KO,Coca-Cola Company (The),Consumer Staples,ELENDI,borc yuksek,2025-12-31,5,8115,35166,4.33,0.287,0.11
+COST,Costco,Consumer Staples,ELENDI,marj dusuk,2026-08-30,5,6819,-14045,-2.06,0.039,0.031
+XOM,ExxonMobil,Energy,VERI_EKSIK,nakit akisi yok,,,,,,,
+JNJ,Johnson & Johnson,Health Care,VERI_EKSIK,faaliyet kari,2025-12-28,,,,,,
