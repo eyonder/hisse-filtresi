@@ -251,6 +251,8 @@ const makroHazir = al("veri/makro.json", "json").then(v => {
   $("makroOzet").textContent = "Son güncelleme: " + an(v.guncelleme);
   makro = Object.fromEntries(v.seriler.map(x => [x.kod, x]));
   for (const x of Object.values(kripto)) { const m = makro[x[1]]; if (m && !m.hata) { x.k.alt.textContent = m.degisim_3ay_oran != null ? `3 ayda ${oran(m.degisim_3ay_oran)}` : ""; x.k.g.append(cizgi(m.seri)); } }
+  // anlik kaynak yanit vermezse FRED gun sonu degeri gosterilir
+  setTimeout(() => { for (const x of Object.values(kripto)) { const m = makro[x[1]]; if (m && !m.hata && !/\$$/.test(x.k.d.textContent)) { x.k.d.className = "buyuk"; x.k.d.textContent = sayi(m.deger, 2) + " $"; x.k.alt.textContent = "Gün sonu değeri, " + gun(m.tarih); } } }, 4000);
   for (const x of v.seriler) {
     if (x.kod.startsWith("CB")) continue;
     const endeks = ["DJIA", "SP500", "NASDAQCOM"].includes(x.kod);
