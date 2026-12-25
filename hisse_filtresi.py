@@ -85,13 +85,13 @@ def indir(url, eposta):
         time.sleep(2 ** (deneme + 1))
 
 
-def yillik(facts, etiketler, tarih, donemsel=True):
+def yillik(facts, etiketler, tarih, donemsel=True, formlar=("10-K",)):
     """{mali yil sonu: deger}; tarih'ten sonra verilen raporlar yok sayilir."""
     sonuc = {}
     for etiket in etiketler:  # ilk etiket onceliklidir
         aday = {}
         for k in facts.get(etiket, {}).get("units", {}).get("USD", []):
-            if not k.get("form", "").startswith("10-K") or k["filed"] > tarih:
+            if not k.get("form", "").startswith(formlar) or k["filed"] > tarih:
                 continue
             if donemsel:
                 if "start" not in k:
@@ -132,12 +132,12 @@ def toplam_borc(facts, tarih, son):
     return max(adaylar), "1 yil icinde odenecek borc bulunamadi" if eksik else ""
 
 
-def likit(facts, tarih, son):
+def likit(facts, tarih, son, formlar=("10-K",)):
     """Nakit + kisa vadeli yatirimlar; nakit yoksa None."""
     def al(etiket):
-        return yillik(facts, [etiket], tarih, donemsel=False).get(son)
+        return yillik(facts, [etiket], tarih, False, formlar).get(son)
 
-    nakit = yillik(facts, NAKIT, tarih, donemsel=False).get(son)
+    nakit = yillik(facts, NAKIT, tarih, False, formlar).get(son)
     if nakit is None:
         return None
     # ayni tutar iki etiketle verilmisse bir kez say
@@ -145,7 +145,10 @@ def likit(facts, tarih, son):
     if not yatirim:
         yatirim = {v for v in map(al, KISA_YATIRIM_YEDEK) if v}
         yatirim = {max(yatirim)} if yatirim else set()
-    return nakit + sum(yatirim)
+    toplam = nakit + sum(yatirim)
+    # donen varliklari asiyorsa "yatirim" aslinda nakdin icindedir: iki kez sayma
+    donen = al("AssetsCurrent")
+    return nakit if donen and toplam > donen else toplam
 
 
 def faaliyet_kari(facts, tarih, son):

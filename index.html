@@ -235,9 +235,9 @@ al("veri/gundem.json", "json").then(v => {
 const artis = d => d == null ? "–" : (d > 0 ? "+" : "") + yuzde(d);
 function sayiSatiri(n) {
   const p = [`Gelir: ${artis(n.gelir_buyume)}`, `Hisse sayısı: ${artis(n.hisse_artisi)}`];
-  if (n.fcf_mn != null) p.push(`Yıllık serbest nakit akışı: ${sayi(n.fcf_mn)} milyon $`);
+  if (n.fcf_mn != null) p.push(`Son mali yıl serbest nakit akışı: ${sayi(n.fcf_mn)} milyon $`);
   if (n.nakit_mn != null) p.push(`Nakit: ${sayi(n.nakit_mn)} milyon $ (${gun(n.bilanco_tarihi)})`);
-  if (n.yeter_yil != null) p.push(`Nakit yaklaşık ${sayi(n.yeter_yil, 1)} yıl yeter`);
+  if (n.yeter_yil != null) p.push(`Bu yılki harcama hızıyla nakit yaklaşık ${sayi(n.yeter_yil, 1)} yıl yeter (borç hariç)`);
   return p.join(" | ");
 }
 Promise.all([al("radar.json", "json"), al("veri/radar_sayilar.json", "json").catch(() => null)]).then(([v, s]) => {

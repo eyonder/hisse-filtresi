@@ -12,15 +12,28 @@ SAYI_URL = "https://www.sec.gov/files/company_tickers.json"
 SEYRELTILMIS = "WeightedAverageNumberOfDilutedSharesOutstanding"
 
 
-def son_bilanco(facts, etiketler):
-    """En yeni 10-K/10-Q bilanco degeri: (tarih, deger) ya da None."""
-    aday = [(k["end"], k["filed"], k["val"]) for e in etiketler
-            for k in facts.get(e, {}).get("units", {}).get("USD", [])
-            if k.get("form", "")[:4] in ("10-K", "10-Q")]
-    if not aday:
+RAPOR = ("10-K", "10-Q")
+
+
+def son_bilanco(facts, tarih):
+    """En yeni 10-K/10-Q bilancosu: (tarih, nakit + kisa vadeli yatirim) ya da None."""
+    gunler = h.yillik(facts, h.NAKIT, tarih, False, RAPOR)
+    if not gunler:
         return None
-    son, _, deger = max(aday)
-    return son, deger
+    son = max(gunler)
+    return son, h.likit(facts, tarih, son, RAPOR)
+
+
+def donem_basi_toplam(facts, etiketler, son):
+    """son tarihinde biten en uzun donem: (gun sayisi, deger) ya da None."""
+    for etiket in etiketler:
+        aday = [((dt.date.fromisoformat(son) - dt.date.fromisoformat(k["start"])).days, k["filed"], k["val"])
+                for k in facts.get(etiket, {}).get("units", {}).get("USD", [])
+                if k["end"] == son and "start" in k and k.get("form", "").startswith(RAPOR)]
+        if aday:
+            gun, _, deger = max(aday)
+            return gun, deger
+    return None
 
 
 def yillik_hisse(facts):
@@ -48,16 +61,18 @@ def olc(facts, tarih):
     s = {"yil_sonu": ortak[-1] if ortak else None,
          "gelir_buyume": buyume(h.yillik(facts, h.GELIR, tarih)),
          "hisse_artisi": buyume(yillik_hisse(facts))}
-    nakit = son_bilanco(facts, h.NAKIT)
+    nakit = son_bilanco(facts, tarih)
     if nakit:
-        yatirim = son_bilanco(facts, h.KISA_YATIRIM)
-        ek = yatirim[1] if yatirim and yatirim[0] == nakit[0] else 0
-        s.update(bilanco_tarihi=nakit[0], nakit_mn=round((nakit[1] + ek) / 1e6))
+        s.update(bilanco_tarihi=nakit[0], nakit_mn=round(nakit[1] / 1e6))
     if ortak:
-        fcf = ocf[ortak[-1]] - capex[ortak[-1]]
-        s["fcf_mn"] = round(fcf / 1e6)
-        if fcf < 0 and nakit:
-            s["yeter_yil"] = round(s["nakit_mn"] / (-fcf / 1e6), 1)
+        s["fcf_mn"] = round((ocf[ortak[-1]] - capex[ortak[-1]]) / 1e6)
+    if nakit:
+        o = donem_basi_toplam(facts, h.OCF, nakit[0])
+        c = donem_basi_toplam(facts, h.CAPEX, nakit[0])
+        if o and c and o[0] == c[0] and o[0] >= 80:
+            hiz = (o[1] - c[1]) * 365 / o[0]
+            if hiz < 0:
+                s["yeter_yil"] = round(nakit[1] / -hiz, 1)
     return s
 
 
