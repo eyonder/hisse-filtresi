@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T11:31Z",
+ "guncelleme": "2026-12-25T11:44Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,7 +8,9 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "hata": "HTTP Error 429: Too Many Requests"
+   "z": -0.23,
+   "seviye": "NORMAL",
+   "basliklar": []
   },
   {
    "ad": "Gümrük vergisi",
@@ -26,23 +28,24 @@
      "kaynak": "wsbradio.com"
     },
     {
-     "baslik": "Trump extends China trade truce , holding down tariffs",
+     "baslik": "Trump extends China trade truce, holding down tariffs",
      "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
      "kaynak": "inquisitr.com"
     },
     {
-     "baslik": "Trump administration says the US , China have agreed to extend their trade truce",
+     "baslik": "Trump administration says the US, China have agreed to extend their trade truce",
      "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
      "kaynak": "wcvb.com"
     },
     {
-     "baslik": "Trump administration says the US , China have agreed to extend their trade truce",
-     "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538",
-     "kaynak": "koat.com"
+     "baslik": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
+     "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
+     "kaynak": "toronto.citynews.ca"
     }
    ]
   },
   {
+   "olcum": "2026-12-25T11:31Z",
    "ad": "Çip ihracat kısıtı",
    "sektorler": {
     "Information Technology": "-"
@@ -73,6 +76,7 @@
    ]
   },
   {
+   "olcum": "2026-12-25T11:31Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -84,6 +88,7 @@
    "basliklar": []
   },
   {
+   "olcum": "2026-12-25T11:31Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
@@ -121,7 +126,9 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "hata": "HTTP Error 429: Too Many Requests"
+   "z": -1.24,
+   "seviye": "NORMAL",
+   "basliklar": []
   }
  ],
  "ilgi": [
@@ -178,11 +185,23 @@
  ],
  "etkiler": [
   {
-   "sembol": "GOOGL",
+   "sembol": "NVDA",
    "temalar": []
   },
   {
    "sembol": "AAPL",
+   "temalar": []
+  },
+  {
+   "sembol": "MSFT",
+   "temalar": []
+  },
+  {
+   "sembol": "GOOGL",
+   "temalar": []
+  },
+  {
+   "sembol": "PG",
    "temalar": []
   },
   {
@@ -203,18 +222,6 @@
   },
   {
    "sembol": "JNJ",
-   "temalar": []
-  },
-  {
-   "sembol": "MSFT",
-   "temalar": []
-  },
-  {
-   "sembol": "NVDA",
-   "temalar": []
-  },
-  {
-   "sembol": "PG",
    "temalar": []
   }
  ]
