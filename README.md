@@ -23,7 +23,9 @@ Test: `python test_filtre.py` ve `python test_gundem.py`
 içindeki şirketleri tarar, makro ve gündem verisini `veri/` altına yazar ve siteyi yayınlar.
 Şirket eklemek için `izleme_listesi.csv` dosyasına satır ekle.
 
-Kaynaklar: SEC EDGAR, FRED, GDELT, Wikimedia. Hiçbiri anahtar istemez.
+Kaynaklar: SEC EDGAR, FRED, GDELT, Wikimedia. Hiçbiri anahtar istemez,
+ama SEC gerçek bir iletişim e-postası ister. Bunu `SEC_EPOSTA` adıyla repo gizli değişkeni olarak ekle
+(Settings > Secrets and variables > Actions). Eklenmezse SEC taraması atlanır.
 Sektör yönleri varsayımdır; `veri/gecmis.csv` ileride sınanabilmeleri için birikir.
 
 ## Eşikler

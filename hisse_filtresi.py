@@ -241,6 +241,22 @@ def sirketler(eposta, secim):
             yield r["Symbol"], r["Security"], r["GICS Sector"], cik
 
 
+def onceki_satirlar(yol):
+    """Son basarili sonuclar: bir kaynak hatasi iyi veriyi silmesin."""
+    if not Path(yol).exists():
+        return {}
+    with open(yol, encoding="utf-8-sig", newline="") as f:
+        return {r["sembol"]: r for r in csv.DictReader(f)
+                if r["durum"] in ("GECTI", "ELENDI", "VERI_EKSIK")}
+
+
+def eski_isaretle(satir):
+    uyarilar = [u for u in (satir.get("uyari") or "").split(", ") if u]
+    if "eski veri" not in uyarilar:
+        uyarilar.append("eski veri")
+    return {**satir, "uyari": ", ".join(uyarilar)}
+
+
 def main():
     p = argparse.ArgumentParser(description="S&P 500 temel analiz filtresi")
     p.add_argument("--eposta", required=True, help="SEC erisim icin iletisim ister")
@@ -253,6 +269,8 @@ def main():
     onbellek = Path("sec_onbellek")
     onbellek.mkdir(exist_ok=True)
 
+    guncel = a.tarih == dt.date.today().isoformat()
+    onceki = onceki_satirlar(a.cikti) if guncel else {}
     satirlar = []
     for sembol, ad, sektor, cik in sirketler(a.eposta, secim):
         satir = {"sembol": sembol, "sirket": ad, "sektor": sektor}
@@ -270,13 +288,17 @@ def main():
                     facts = birlestir(facts, kayit.get("us-gaap", {}))
                 satir.update(degerlendir(facts, a.tarih))
             except (OSError, ValueError, KeyError) as h:
-                satir.update(durum="HATA", neden=str(h))
+                print(f"{sembol}: {h}")
+                if sembol in onceki:
+                    satir = eski_isaretle(onceki[sembol])
+                else:
+                    satir.update(durum="HATA", neden=str(h))
         satirlar.append(satir)
         print(f"{sembol:6} {satir['durum']:12} {satir['neden']}"
               + (f"  [{satir['uyari']}]" if satir.get("uyari") else ""))
 
     sira = ["GECTI", "ELENDI", "VERI_EKSIK", "HATA", "KAPSAM_DISI"]
-    satirlar.sort(key=lambda r: (sira.index(r["durum"]), -r.get("fcf_marji", 0)))
+    satirlar.sort(key=lambda r: (sira.index(r["durum"]), -float(r.get("fcf_marji") or 0)))
     alanlar = ["sembol", "sirket", "sektor", "durum", "neden", "mali_yil_sonu",
                "pozitif_fcf_yili", "ort_fcf_mn", "net_borc_mn", "net_borc_fcf",
                "faaliyet_marji", "fcf_marji", "borc_mn", "nakit_mn", "uyari"]

@@ -114,7 +114,7 @@ const an = t => new Date(t.replace("Z", ":00Z")).toLocaleString("tr-TR", {dateSt
 const DURUM = {GECTI:["GEÇTİ","iyi"], ELENDI:["ELENDİ","kotu"], VERI_EKSIK:["VERİ EKSİK",""], HATA:["HATA","kotu"], KAPSAM_DISI:["KAPSAM DIŞI","soluk"]};
 const METIN = {"borc yuksek":"borç yüksek", "marj dusuk":"marj düşük", "nakit akisi istikrarsiz":"nakit akışı istikrarsız", "zarar":"zarar",
   "nakit akisi yok":"nakit akışı verisi yok", "faaliyet kari":"faaliyet kârı verisi yok", "net kar":"net kâr verisi yok", "gelir":"gelir verisi yok",
-  "nakit":"nakit verisi yok", "borc":"borç verisi yok", "5 yillik serbest nakit akisi":"5 yıllık nakit akışı verisi yok", "sinirda":"sınırda",
+  "nakit":"nakit verisi yok", "borc":"borç verisi yok", "5 yillik serbest nakit akisi":"5 yıllık nakit akışı verisi yok", "sinirda":"sınırda", "eski veri":"önceki taramadan", "eski hesap":"eski yöntemle hesaplandı",
   "1 yil icinde odenecek borc bulunamadi":"1 yıl içinde ödenecek borç bulunamadı, borç eksik olabilir",
   "faaliyet kari yaklasik (vergi oncesi kardan)":"faaliyet kârı vergi öncesi kârdan yaklaşık hesaplandı"};
 const cevir = m => (m || "").split(", ").filter(Boolean).map(x => METIN[x] || x).join("; ");
@@ -204,6 +204,7 @@ al("veri/gundem.json", "json").then(v => {
     if (t.hata) { b.append(el("span", "Veri alınamadı", "kotu")); k.append(b); }
     else {
       b.append(el("span", `${SEV[t.seviye][0]} ${t.z > 0 ? "+" : ""}${sayi(t.z, 1)}`, SEV[t.seviye][1])); k.append(b);
+      if (t.olcum) k.append(el("div", "Son ölçüm: " + an(t.olcum), "soluk"));
       const s = el("div", "Varsayım: ", "soluk");
       Object.entries(t.sektorler).forEach(([a, y], i) => s.append(i ? ", " : "", (SEKTOR[a] || a) + " ", el("span", YON[y][0], YON[y][1]))); k.append(s);
       if (t.basliklar.length) { const u = el("ul"); for (const h of t.basliklar) { if (!/^https?:\/\//.test(h.url)) continue;

@@ -8,23 +8,23 @@ on:
     paths: ["*.py", "izleme_listesi.csv", ".github/workflows/guncelle.yml"]
 permissions:
   contents: write
-  pages: write
 concurrency: guncelle
 jobs:
   guncelle:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
-      # SEC iletisim adresi ister; GitHub'in gizli e-posta adresi kullanilir
+      SEC_EPOSTA: ${{ secrets.SEC_EPOSTA }}
       ILETISIM: ${{ github.repository_owner }}@users.noreply.github.com
     steps:
       - uses: actions/checkout@v4
       - run: python3 test_filtre.py && python3 test_gundem.py
-      - run: python3 hisse_filtresi.py --eposta "$ILETISIM" --semboller "$(tail -n +2 izleme_listesi.csv | cut -d, -f1 | paste -sd,)"
+      # SEC gercek bir iletisim e-postasi ister: Settings > Secrets > SEC_EPOSTA
+      - name: SEC taramasi
+        if: ${{ env.SEC_EPOSTA != '' }}
+        run: python3 hisse_filtresi.py --eposta "$SEC_EPOSTA" --semboller "$(tail -n +2 izleme_listesi.csv | cut -d, -f1 | paste -sd,)"
       - run: python3 gundem.py "$ILETISIM"
       - name: Kaydet ve yayinla
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -33,4 +33,3 @@ jobs:
           git commit -m "Veri guncellemesi $(date -u +%F)"
           git pull --rebase origin main
           git push
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

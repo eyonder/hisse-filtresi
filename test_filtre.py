@@ -51,4 +51,6 @@ r = h.degerlendir(s, T); assert r["faaliyet_marji"] == 0.2 and "yaklasik" in r["
 r = h.degerlendir(h.birlestir(sirket(), {"Revenues": {"units": {"USD": []}}}), T); assert r["durum"] == "GECTI"
 s = sirket(); s["LongTermDebtNoncurrent"] = d({y: 390e6 for y in Y}, True)
 assert "sinirda" in h.degerlendir(s, T)["uyari"]
+e = h.eski_isaretle({"sembol": "A", "uyari": "sinirda"})
+assert e["uyari"] == "sinirda, eski veri" and h.eski_isaretle(e) == e
 print("tum testler gecti")

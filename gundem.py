@@ -103,8 +103,8 @@ def seviye(z):
 def gdelt(sorgu, mod, iletisim, **ek):
     p = {"query": sorgu, "mode": mod, "format": "json", **ek}
     metin = indir("https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(p),
-                  iletisim, deneme=4, bekle=15)
-    time.sleep(6)  # GDELT: 5 saniyede en cok 1 istek
+                  iletisim, deneme=4, bekle=20)
+    time.sleep(12)  # GDELT istek sinirina uymak icin
     try:
         return json.loads(metin, strict=False)
     except ValueError:
@@ -147,6 +147,11 @@ def main(iletisim):
         print("makro", kod, makro[-1].get("deger", makro[-1].get("hata")))
     yaz("makro.json", {"guncelleme": damga, "seriler": makro})
 
+    try:
+        eski_g = json.loads((VERI / "gundem.json").read_text(encoding="utf-8"))
+        onceki = {t["ad"]: {"olcum": eski_g["guncelleme"], **t} for t in eski_g["temalar"] if "z" in t}
+    except (OSError, ValueError, KeyError):
+        onceki = {}
     temalar = []
     for ad, sorgu, sektorler in TEMALAR:
         t = {"ad": ad, "sektorler": sektorler}
@@ -158,12 +163,18 @@ def main(iletisim):
             t.update(z=z, seviye=seviye(z), basliklar=[])
             try:
                 for m in gdelt(sorgu + " sourcelang:english", "artlist", iletisim, timespan="2d",
-                               maxrecords=4, sort="hybridrel").get("articles", []):
-                    t["basliklar"].append({"baslik": m["title"], "url": m["url"], "kaynak": m["domain"]})
+                               maxrecords=15, sort="hybridrel").get("articles", []):
+                    baslik = " ".join(m["title"].split()).replace(" ,", ",").replace(" - ", "-")
+                    if len(t["basliklar"]) < 4 and all(b["baslik"][:45] != baslik[:45] for b in t["basliklar"]):
+                        t["basliklar"].append({"baslik": baslik, "url": m["url"], "kaynak": m["domain"]})
             except (OSError, ValueError, KeyError) as h:
                 print("baslik alinamadi", ad, h)
         except (OSError, ValueError, KeyError, IndexError) as h:
-            t["hata"] = str(h)[:120]
+            eski = onceki.get(ad)
+            if eski and simdi - dt.datetime.fromisoformat(eski["olcum"].replace("Z", "+00:00")) < dt.timedelta(days=3):
+                t = {**eski, "sektorler": sektorler}
+            else:
+                t["hata"] = str(h)[:120]
         temalar.append(t)
         print("tema", ad, t.get("z", t.get("hata")))
 
@@ -187,7 +198,7 @@ def main(iletisim):
     gecmis = VERI / "gecmis.csv"
     bugun = simdi.date().isoformat()
     eski = [r for r in oku(gecmis) if r["tarih"] != bugun] if gecmis.exists() else []
-    yeni = [{"tarih": bugun, "tur": "tema", "ad": t["ad"], "deger": t["z"]} for t in temalar if "z" in t]
+    yeni = [{"tarih": bugun, "tur": "tema", "ad": t["ad"], "deger": t["z"]} for t in temalar if "z" in t and "olcum" not in t]
     yeni += [{"tarih": bugun, "tur": "ilgi", "ad": i["sembol"], "deger": i["kat"]} for i in ilgi if "kat" in i]
     with open(gecmis, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, ["tarih", "tur", "ad", "deger"], lineterminator="\n")
