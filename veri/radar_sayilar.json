@@ -6,59 +6,60 @@
    "gelir_buyume": 0.38,
    "hisse_artisi": 0.07,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 4616,
+   "nakit_mn": 4608,
    "fcf_mn": -322,
-   "yeter_yil": 14.3
+   "yeter_yil": 16.2
   },
   "SPCX": {
    "yil_sonu": null,
    "gelir_buyume": null,
    "hisse_artisi": null,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 91947
+   "nakit_mn": 89855,
+   "yeter_yil": 1.9
   },
   "LUNR": {
    "yil_sonu": "2025-12-31",
    "gelir_buyume": -0.092,
    "hisse_artisi": 0.88,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 477,
+   "nakit_mn": 464,
    "fcf_mn": -56,
-   "yeter_yil": 8.5
+   "yeter_yil": 3.1
   },
   "ASTS": {
    "yil_sonu": "2025-12-31",
    "gelir_buyume": 4.13,
    "hisse_artisi": 0.657,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 5700,
+   "nakit_mn": 2799,
    "fcf_mn": -1136,
-   "yeter_yil": 5.0
+   "yeter_yil": 1.4
   },
   "MP": {
    "yil_sonu": "2025-12-31",
    "gelir_buyume": 0.101,
    "hisse_artisi": 0.001,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 261,
+   "nakit_mn": 1338,
    "fcf_mn": -328,
-   "yeter_yil": 0.8
+   "yeter_yil": 2.3
   },
   "USAR": {
    "yil_sonu": "2025-12-31",
    "gelir_buyume": null,
    "hisse_artisi": 0.646,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 1164,
+   "nakit_mn": 1091,
    "fcf_mn": -86,
-   "yeter_yil": 13.5
+   "yeter_yil": 2.0
   },
   "MU": {
    "yil_sonu": "2026-09-03",
    "gelir_buyume": 2.563,
    "hisse_artisi": 0.016,
    "bilanco_tarihi": "2026-12-03",
-   "nakit_mn": 62508,
+   "nakit_mn": 71404,
    "fcf_mn": 58963
   },
   "ADM": {
@@ -66,7 +67,7 @@
    "gelir_buyume": 0.024,
    "hisse_artisi": -0.018,
    "bilanco_tarihi": "2026-09-30",
-   "nakit_mn": 5740,
+   "nakit_mn": 711,
    "fcf_mn": 4204
   },
   "TSN": {
@@ -106,7 +107,7 @@
    "bilanco_tarihi": "2026-09-30",
    "nakit_mn": 393,
    "fcf_mn": -25,
-   "yeter_yil": 15.7
+   "yeter_yil": 20.5
   },
   "BKR": {
    "yil_sonu": "2025-12-31",

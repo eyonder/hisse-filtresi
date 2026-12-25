@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T12:50Z",
+ "guncelleme": "2026-12-25T13:11Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -45,6 +45,7 @@
    ]
   },
   {
+   "olcum": "2026-12-25T12:50Z",
    "ad": "Çip ihracat kısıtı",
    "sektorler": {
     "Information Technology": "-"
@@ -54,6 +55,7 @@
    "basliklar": []
   },
   {
+   "olcum": "2026-12-25T12:50Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -86,39 +88,39 @@
    ]
   },
   {
-   "olcum": "2026-12-25T11:31Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
     "Communication Services": "?",
     "Industrials": "?"
    },
-   "z": 0.23,
+   "z": 0.08,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
+     "baslik": "PCE Report Shows Core Inflation At 3-Year High | News Talk 99 . 5 WRNO",
      "url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
      "kaynak": "wrno.iheart.com"
     },
     {
-     "baslik": "PCE Report Shows Core Inflation At 3 - Year High",
-     "url": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-     "kaynak": "570wkbn.iheart.com"
-    },
-    {
-     "baslik": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 % ",
+     "baslik": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3 %",
      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
      "kaynak": "sandiegouniontribune.com"
     },
     {
-     "baslik": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
+     "baslik": "Christmas is costing Americans more, and paying it off could soon get even more expensive",
      "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
      "kaynak": "kmbc.com"
+    },
+    {
+     "baslik": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty : Fitch",
+     "url": "http://www.afghanistannews.net/news/279524248/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
+     "kaynak": "afghanistannews.net"
     }
    ]
   },
   {
+   "olcum": "2026-12-25T12:50Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
