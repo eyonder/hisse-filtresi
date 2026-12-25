@@ -1,0 +1,221 @@
+{
+ "guncelleme": "2026-12-25T11:31Z",
+ "temalar": [
+  {
+   "ad": "Petrol arzı / Hürmüz",
+   "sektorler": {
+    "Energy": "+",
+    "Industrials": "-",
+    "Consumer Staples": "-"
+   },
+   "hata": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "ad": "Gümrük vergisi",
+   "sektorler": {
+    "Information Technology": "-",
+    "Industrials": "-",
+    "Consumer Staples": "-"
+   },
+   "z": -0.15,
+   "seviye": "NORMAL",
+   "basliklar": [
+    {
+     "baslik": "US and China agree to extend their trade truce for 6 months",
+     "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/",
+     "kaynak": "wsbradio.com"
+    },
+    {
+     "baslik": "Trump extends China trade truce , holding down tariffs",
+     "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+     "kaynak": "inquisitr.com"
+    },
+    {
+     "baslik": "Trump administration says the US , China have agreed to extend their trade truce",
+     "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+     "kaynak": "wcvb.com"
+    },
+    {
+     "baslik": "Trump administration says the US , China have agreed to extend their trade truce",
+     "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+     "kaynak": "koat.com"
+    }
+   ]
+  },
+  {
+   "ad": "Çip ihracat kısıtı",
+   "sektorler": {
+    "Information Technology": "-"
+   },
+   "z": 0.9,
+   "seviye": "NORMAL",
+   "basliklar": [
+    {
+     "baslik": "China urges US to uphold stable economic , trade ties",
+     "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+     "kaynak": "pakistantoday.com.pk"
+    },
+    {
+     "baslik": "Trump says he will sign the bill tightening advanced AI chips exports",
+     "url": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
+     "kaynak": "beijingbulletin.com"
+    },
+    {
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "kaynak": "iraqsun.com"
+    },
+    {
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "kaynak": "batonrougepost.com"
+    }
+   ]
+  },
+  {
+   "ad": "Askeri gerilim",
+   "sektorler": {
+    "Energy": "+",
+    "Information Technology": "-",
+    "Industrials": "?"
+   },
+   "z": 0.14,
+   "seviye": "NORMAL",
+   "basliklar": []
+  },
+  {
+   "ad": "Fed ve faiz",
+   "sektorler": {
+    "Information Technology": "?",
+    "Communication Services": "?",
+    "Industrials": "?"
+   },
+   "z": 0.23,
+   "seviye": "NORMAL",
+   "basliklar": [
+    {
+     "baslik": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
+     "url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+     "kaynak": "wrno.iheart.com"
+    },
+    {
+     "baslik": "PCE Report Shows Core Inflation At 3 - Year High",
+     "url": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+     "kaynak": "570wkbn.iheart.com"
+    },
+    {
+     "baslik": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 % ",
+     "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+     "kaynak": "sandiegouniontribune.com"
+    },
+    {
+     "baslik": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
+     "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
+     "kaynak": "kmbc.com"
+    }
+   ]
+  },
+  {
+   "ad": "Aşırı hava",
+   "sektorler": {
+    "Consumer Staples": "-",
+    "Energy": "?"
+   },
+   "hata": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "ilgi": [
+  {
+   "sembol": "AAPL",
+   "gunluk": 3616,
+   "kat": 0.75
+  },
+  {
+   "sembol": "MSFT",
+   "gunluk": 2527,
+   "kat": 0.63
+  },
+  {
+   "sembol": "GOOGL",
+   "gunluk": 2192,
+   "kat": 0.76
+  },
+  {
+   "sembol": "NVDA",
+   "gunluk": 4640,
+   "kat": 0.4
+  },
+  {
+   "sembol": "JNJ",
+   "gunluk": 708,
+   "kat": 0.94
+  },
+  {
+   "sembol": "PG",
+   "gunluk": 876,
+   "kat": 0.84
+  },
+  {
+   "sembol": "KO",
+   "gunluk": 1125,
+   "kat": 0.92
+  },
+  {
+   "sembol": "CAT",
+   "gunluk": 592,
+   "kat": 0.78
+  },
+  {
+   "sembol": "XOM",
+   "gunluk": 696,
+   "kat": 0.83
+  },
+  {
+   "sembol": "COST",
+   "gunluk": 1970,
+   "kat": 0.98
+  }
+ ],
+ "etkiler": [
+  {
+   "sembol": "GOOGL",
+   "temalar": []
+  },
+  {
+   "sembol": "AAPL",
+   "temalar": []
+  },
+  {
+   "sembol": "CAT",
+   "temalar": []
+  },
+  {
+   "sembol": "KO",
+   "temalar": []
+  },
+  {
+   "sembol": "COST",
+   "temalar": []
+  },
+  {
+   "sembol": "XOM",
+   "temalar": []
+  },
+  {
+   "sembol": "JNJ",
+   "temalar": []
+  },
+  {
+   "sembol": "MSFT",
+   "temalar": []
+  },
+  {
+   "sembol": "NVDA",
+   "temalar": []
+  },
+  {
+   "sembol": "PG",
+   "temalar": []
+  }
+ ]
+}
