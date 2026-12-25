@@ -67,8 +67,8 @@
     #tarama td { border:0; padding:0; text-align:left; white-space:normal; }
     #tarama td[data-ad]::before { content:attr(data-ad) ": "; color:var(--soluk); }
     .buyuk { font-size:34px; }
-    #sonuc { font-size:18px; }
-    #sonuc th, #sonuc td { padding-right:6px; white-space:nowrap; }
+    #sonuc { font-size:17px; }
+    #sonuc th, #sonuc td { padding-right:4px; white-space:nowrap; }
   }
 </style>
 </head>
@@ -373,7 +373,7 @@ function hesapla() {
   const sigma = Math.sqrt(Math.max(0, sec.reduce((t, a) => t + sec.reduce((u, b) => u + a.oyn * b.oyn * korelasyon(a.kod, b.kod), 0), 0))) / n;
   kutu.append(el("h2", "Senaryolar"), el("p", `${sec.map(v => v.kod).join(", ")}: her birine ${sayi(yat / n, 2)} $. Komisyon: ${sayi(n * c, 2)} $. Sepetin yıllık oynaklığı: ${yuzde(sigma)}${sec.every(v => v.olculdu) ? "" : " (varsayıma dayanıyor)"}.`));
   const d = el("div", null, "kaydir"), t = el("table"), bas = t.createTHead().insertRow(), gv = t.createTBody();
-  [["Süre", "Takvim günü."], ["Kötü", "10 olasılıktan 1'inde kazanç ya da kayıp bundan kötü."], ["Orta", "Ortanca senaryo. Büyüme varsayımına dayanır."], ["İyi", "10 olasılıktan 1'inde bundan iyi."], ["Zarar riski", "Süre sonunda yatırdığından az paran olma olasılığı."]]
+  [["Süre", "Takvim günü."], ["Kötü", "10 olasılıktan 1'inde kazanç ya da kayıp bundan kötü."], ["Orta", "Ortanca senaryo. Büyüme varsayımına dayanır."], ["İyi", "10 olasılıktan 1'inde bundan iyi."], ["Zarar", "Zarar olasılığı. Süre sonunda yatırdığından az paran olma olasılığı."]]
     .forEach(([x, bilgi], i) => { const th = el("th", x, i ? "n" : ""); th.dataset.bilgi = bilgi + "\nKaynak: lognormal model, oynaklık ve büyüme girdileri."; bas.append(th); });
   const para = v => (v >= 0 ? "+" : "-") + sayi(Math.abs(v), Math.abs(v) < 100 ? 1 : 0) + " $";
   let kotu90 = 0;
