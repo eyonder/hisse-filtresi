@@ -47,6 +47,16 @@
   input[type=checkbox] { width:20px; height:20px; accent-color:var(--amber); }
   .ayar { display:grid; grid-template-columns:repeat(auto-fit, minmax(215px, 1fr)); gap:12px; margin-bottom:12px; }
   .ayar input { display:block; width:100%; min-height:44px; font:inherit; background:var(--zemin); color:var(--amber); border:1px solid var(--soluk); padding:4px 8px; }
+  [data-bilgi] { cursor:help; }
+  th[data-bilgi], h2[data-bilgi], .ad[data-bilgi], label[data-bilgi] > span:first-child { text-decoration:underline dotted; text-underline-offset:3px; }
+  nav button[data-bilgi] { cursor:pointer; }
+  #balon { position:fixed; z-index:10; max-width:min(340px, calc(100vw - 16px)); background:var(--zemin); color:var(--amber); border:2px solid var(--amber); padding:8px 10px; font-size:19px; white-space:pre-line; pointer-events:none; }
+  fieldset { border:1px solid var(--cizgi); background:var(--panel); margin:0 0 12px; padding:8px 14px; }
+  legend { padding:0 6px; }
+  fieldset label { display:inline-flex; gap:10px; align-items:center; min-height:44px; margin-right:24px; cursor:pointer; }
+  input[type=radio] { width:20px; height:20px; accent-color:var(--amber); }
+  .grup.uygun { border-color:var(--amber); border-width:2px; }
+  .grup h3 { font-size:24px; font-weight:400; margin:0 0 4px; }
   [hidden] { display:none !important; }
   @media (max-width:640px) {
     main { padding:0 8px 48px; }
@@ -57,6 +67,8 @@
     #tarama td { border:0; padding:0; text-align:left; white-space:normal; }
     #tarama td[data-ad]::before { content:attr(data-ad) ": "; color:var(--soluk); }
     .buyuk { font-size:34px; }
+    #sonuc { font-size:18px; }
+    #sonuc th, #sonuc td { padding-right:6px; white-space:nowrap; }
   }
 </style>
 </head>
@@ -64,48 +76,55 @@
 <header class="ust"><h1>HİSSE TERMİNALİ</h1><span id="saat"></span></header>
 <main>
 <nav role="tablist" aria-label="Ekranlar">
-  <button role="tab" id="s1" aria-controls="tarama" aria-selected="true">1 TARAMA</button>
-  <button role="tab" id="s2" aria-controls="makro" aria-selected="false">2 MAKRO</button>
-  <button role="tab" id="s3" aria-controls="gundem" aria-selected="false">3 GÜNDEM</button>
-  <button role="tab" id="s4" aria-controls="sepet" aria-selected="false">4 SEPET</button>
-  <button role="tab" id="s5" aria-controls="radar" aria-selected="false">5 RADAR</button>
+  <button role="tab" id="s1" data-bilgi="Büyük şirketlerin borç, nakit akışı ve kârlılık elemesi.&#10;Kaynak: SEC EDGAR yıllık raporları." aria-controls="tarama" aria-selected="true">1 TARAMA</button>
+  <button role="tab" id="s2" data-bilgi="Döviz, kripto, endeks ve ekonomi göstergeleri.&#10;Kaynak: Frankfurter (Avrupa Merkez Bankası), Coinbase, FRED." aria-controls="makro" aria-selected="false">2 MAKRO</button>
+  <button role="tab" id="s3" data-bilgi="Haberlerde olağan dışı yoğunlaşan konular.&#10;Kaynak: GDELT haber veritabanı, Wikipedia görüntülemeleri." aria-controls="gundem" aria-selected="false">3 GÜNDEM</button>
+  <button role="tab" id="s4" data-bilgi="Risk soruları ve seçtiğin sepetin 30, 60, 90 günlük senaryoları.&#10;Kaynak: aşağıdaki varsayımlar; varsa Tiingo fiyat ölçümü." aria-controls="sepet" aria-selected="false">4 SEPET</button>
+  <button role="tab" id="s5" data-bilgi="Tema şirketleri ve fonları izleme listesi.&#10;Kaynak: elle yazılan notlar (her kayıtta bağlantı) ve SEC." aria-controls="radar" aria-selected="false">5 RADAR</button>
 </nav>
 
 <section id="tarama" role="tabpanel" aria-labelledby="s1">
   <p id="ozet">Yükleniyor…</p>
-  <table><thead><tr><th>Sembol</th><th>Şirket</th><th>Durum</th><th>Neden ve uyarılar</th><th>Mali yıl sonu</th>
-    <th class="n">Net borç / nakit akışı</th><th class="n">Faaliyet marjı</th></tr></thead><tbody id="govde"></tbody></table>
+  <p><label><input type="checkbox" id="yalnizDow"> Yalnız Dow Jones 30</label></p>
+  <table><thead><tr><th data-bilgi="Borsa kodu. DOW etiketi Dow Jones 30 üyesi demek.&#10;Kaynak: S&amp;P 500 listesi, dow30.txt.">Sembol</th><th>Şirket</th><th data-bilgi="Ölçütleri geçti mi. Kapsam dışı: banka, sigorta ve gayrimenkul bu ölçütlerle değerlendirilemez.">Durum</th><th data-bilgi="Elenme nedeni ve veri uyarıları.">Neden ve uyarılar</th><th data-bilgi="Rakamların ait olduğu yıl.&#10;Kaynak: SEC 10-K.">Mali yıl sonu</th>
+    <th class="n" data-bilgi="Net borcun kaç yıllık serbest nakit akışıyla ödeneceği. Düşük olması iyi.&#10;Kaynak: SEC 10-K, 5 yıl ortalaması.">Net borç / nakit akışı</th><th class="n" data-bilgi="Satışın faaliyet kârına dönen kısmı.&#10;Kaynak: SEC 10-K.">Faaliyet marjı</th></tr></thead><tbody id="govde"></tbody></table>
   <h2>Ölçütler</h2>
   <p>Son 5 yılın en az 4'ünde pozitif serbest nakit akışı. Net borç, ortalama yıllık nakit akışının en çok 4 katı. Faaliyet marjı en az %10, net kâr pozitif.</p>
   <p class="soluk">Kısa vadeli yatırımlar nakde eklenir. Eşiğe %15'ten yakın sonuçlar "sınırda" diye işaretlenir. Fiyatın pahalı olup olmadığına bakılmaz. Kaynak: SEC EDGAR. <a href="sonuclar.csv">CSV'yi indir</a></p>
 </section>
 
 <section id="makro" role="tabpanel" aria-labelledby="s2" hidden>
-  <p id="makroOzet">Yükleniyor…</p><div class="makro" id="makroGovde"></div>
-  <p class="soluk" style="margin-top:16px">Kaynak: FRED (St. Louis Fed). Grafikler son 60 gözlemi gösterir. Stres endeksinde 0 normal, üstü gergin demektir.</p>
+  <h2 data-bilgi="Kurlar Avrupa Merkez Bankası'nın günlük referans kurudur; bankanın sana uyguladığı alış-satış fiyatı değildir.&#10;Kaynak: api.frankfurter.dev">Döviz</h2><div class="makro" id="kurGovde"></div>
+  <h2 data-bilgi="Sayfa açıkken dakikada bir yenilenen anlık fiyat. Kripto çok oynaktır.&#10;Kaynak: Coinbase. Geçmiş grafik: FRED.">Kripto</h2><div class="makro" id="kriptoGovde"></div>
+  <h2 data-bilgi="ABD borsasının genel yönü. Gün sonu kapanışı, anlık değil.&#10;Kaynak: FRED.">Borsa endeksleri</h2><div class="makro" id="endeksGovde"></div>
+  <h2 data-bilgi="Faiz, enflasyon, işsizlik gibi şirket değerlerini etkileyen göstergeler.&#10;Kaynak: FRED.">Ekonomi</h2><p id="makroOzet">Yükleniyor…</p><div class="makro" id="makroGovde"></div>
+  <p class="soluk" style="margin-top:16px">Grafikler son 60 gözlemi gösterir. Stres endeksinde 0 normal, üstü gergin demektir.</p>
 </section>
 
 <section id="gundem" role="tabpanel" aria-labelledby="s3" hidden>
   <p id="gundemOzet">Yükleniyor…</p>
   <p class="soluk">Yoğunluk, bir konunun son 3 gündeki haber payının önceki 3 aya göre ne kadar arttığıdır. Haberin doğru veya iyi olduğunu göstermez. Sektör yönleri ölçülmüş etki değil, varsayımdır.</p>
   <div id="temaGovde"></div>
-  <h2>Şirketlere olası etki</h2><div id="etkiGovde"></div>
-  <h2>Şirketlere ilgi</h2>
+  <h2 data-bilgi="Yoğunlaşan konunun hangi şirketi etkileyebileceği. Yön bir varsayımdır.&#10;Kaynak: GDELT ve sektör eşlemesi.">Şirketlere olası etki</h2><div id="etkiGovde"></div>
+  <h2 data-bilgi="Bir şirkete olan merakın aniden artması bir haberin işareti olabilir; olumlu ya da olumsuz olduğunu göstermez.&#10;Kaynak: Wikimedia sayfa görüntülemeleri.">Şirketlere ilgi</h2>
   <p class="soluk">Wikipedia sayfa görüntülemesinin olağan güne oranı. 2 kat ve üstü, dikkat çeken bir olay olabileceğini gösterir.</p>
   <div class="kaydir"><table><thead><tr><th>Sembol</th><th class="n">Günlük görüntüleme</th><th class="n">Olağana oranı</th></tr></thead><tbody id="ilgiGovde"></tbody></table></div>
 </section>
 
 <section id="sepet" role="tabpanel" aria-labelledby="s4" hidden>
-  <p>Hisseleri sen seç, terminal riski hesaplasın. Tutar seçilenlere eşit bölünür. Bu bir öneri değildir.</p>
+  <p>Önce üç soruyu yanıtla. En temkinli cevabın risk profilini belirler. Buradaki hiçbir şey alım önerisi değildir.</p>
+  <fieldset><legend data-bilgi="Kısa vadede lazım olacak para dalgalı varlığa uygun değildir." tabindex="0">1. Bu paraya ne zaman ihtiyacın olabilir?</legend><label><input type="radio" name="q1" value="1"> 3 ay içinde</label><label><input type="radio" name="q1" value="2"> 1 yıl içinde</label><label><input type="radio" name="q1" value="3"> 1 yıldan sonra</label></fieldset>
+  <fieldset><legend data-bilgi="Seçtiğin sepetin kötü senaryosu bu sınırla karşılaştırılır." tabindex="0">2. 90 günde en çok ne kadar kayba katlanırsın?</legend><label><input type="radio" name="q2" value="1"> %5</label><label><input type="radio" name="q2" value="2"> %15</label><label><input type="radio" name="q2" value="3"> %30 ve üstü</label></fieldset>
+  <fieldset><legend data-bilgi="Gerçek risk iştahı çoğu zaman düşüşte ortaya çıkar." tabindex="0">3. Sepet bir ayda %20 düşse ne yaparsın?</legend><label><input type="radio" name="q3" value="1"> Satarım</label><label><input type="radio" name="q3" value="2"> Beklerim</label><label><input type="radio" name="q3" value="3"> Daha alırım</label></fieldset>
+  <p id="profil" aria-live="polite"></p>
+  <div id="gruplar"></div>
   <div class="ayar">
-    <label>Tutar ($)<input id="tutar" type="number" inputmode="decimal" min="1" value="500"></label>
-    <label>İşlem başına komisyon ($)<input id="komisyon" type="number" inputmode="decimal" min="0" step="0.1" value="0"></label>
-    <label>Varsayılan yıllık büyüme (%)<input id="buyume" type="number" inputmode="decimal" min="-20" max="20" value="8"></label>
-    <label>Tek hissenin oynaklığı (%)<input id="oynaklik" type="number" inputmode="decimal" min="5" max="100" value="30"></label>
+    <label data-bilgi="Seçtiklerine eşit bölünür." >Tutar ($)<input id="tutar" type="number" inputmode="decimal" min="1" value="500"></label>
+    <label data-bilgi="Aracı kurumunun işlem başına kestiği ücret.">İşlem başına komisyon ($)<input id="komisyon" type="number" inputmode="decimal" min="0" step="0.1" value="0"></label>
+    <label data-bilgi="Hisse ve endeks için senin varsayımın. Orta senaryodaki kazanç neredeyse tamamen buna bağlıdır. Ölçüm ya da tahmin değildir.">Varsayılan yıllık büyüme (%)<input id="buyume" type="number" inputmode="decimal" min="-20" max="20" value="8"></label>
   </div>
-  <div class="secim" id="secim"></div>
   <div id="sonuc" aria-live="polite"></div>
-  <p class="soluk">Kötü: 10 olasılıktan 1'inde sonuç bundan düşük. İyi: 10 olasılıktan 1'inde bundan yüksek. Büyüme ve oynaklık varsayımdır, tahmin değildir; bütün hisselere aynı büyüme uygulanır. Hisseler arası korelasyon 0,35, endeks fonu oynaklığı %17 alınır. Vergi, kur ve enflasyon dahil değildir. Gerçek piyasada uç kayıplar bu modelden sık görülür. RADAR ekranındaki küçük şirketlerde oynaklık %30'un çok üstünde olabilir.</p>
+  <p class="soluk">Kötü: 10 olasılıktan 1'inde sonuç bundan da düşük. İyi: 10 olasılıktan 1'inde bundan da yüksek. Vergi, kur ve enflasyon dahil değildir. Gerçek piyasada sert düşüşler bu modelin gösterdiğinden sık olur.</p>
 </section>
 
 <section id="radar" role="tabpanel" aria-labelledby="s5" hidden>
@@ -162,24 +181,23 @@ function csvOku(metin) {
 const al = async (yol, tur) => { const y = await fetch(yol, {cache:"no-cache"}); if (!y.ok) throw new Error(y.status); return y[tur](); };
 
 /* 1 tarama */
-al("sonuclar.csv", "text").then(m => {
-  const veri = csvOku(m);
+let tarama = [];
+const taramaHazir = Promise.all([al("sonuclar.csv", "text"), al("dow30.txt", "text").catch(() => "")]).then(([m, d]) => {
+  const veri = tarama = csvOku(m), dow = new Set(d.split(/\s+/).filter(Boolean));
   for (const r of veri) {
     const [ad, renk] = DURUM[r.durum] || [r.durum, ""], tr = $("govde").insertRow();
+    tr.dataset.dow = dow.has(r.sembol) ? "1" : "";
     const hucre = (metin, sinif, etiket) => { const td = tr.insertCell(); td.textContent = metin; if (sinif) td.className = sinif; if (etiket) td.dataset.ad = etiket; return td; };
-    hucre(r.sembol); hucre(r.sirket, "soluk"); hucre(ad, renk);
+    const ilk = hucre(r.sembol); if (dow.has(r.sembol)) ilk.append(el("span", " DOW", "soluk"));
+    hucre(r.sirket, "soluk"); hucre(ad, renk);
     const td = hucre(cevir(r.neden)); if (r.uyari) td.append(el("div", "! " + cevir(r.uyari), "soluk"));
     hucre(gun(r.mali_yil_sonu), "", "Mali yıl sonu");
     hucre(r.net_borc_fcf === "" ? "–" : Number(r.net_borc_fcf) < 0 ? "net nakit" : sayi(r.net_borc_fcf, 2), "n", "Net borç / nakit akışı");
     hucre(r.faaliyet_marji === "" ? "–" : yuzde(r.faaliyet_marji), "n", "Faaliyet marjı");
-    if (r.durum !== "KAPSAM_DISI") {
-      const l = el("label"), k = el("input"); k.type = "checkbox"; k.value = r.sembol; k.onchange = hesapla;
-      l.append(k, el("span", r.sembol), el("span", r.durum === "GECTI" ? "" : r.durum === "ELENDI" ? "elendi" : "veri yok", "soluk")); $("secim").append(l);
-    }
   }
   $("ozet").textContent = `${veri.length} şirket tarandı. ` + Object.keys(DURUM).map(d => [veri.filter(r => r.durum === d).length, DURUM[d][0]]).filter(x => x[0]).map(x => x.join(" ")).join(", ") + ".";
-  hesapla();
 }).catch(() => { $("ozet").textContent = "sonuclar.csv okunamadı. Sayfayı yenile; sürerse GitHub'da Actions sekmesine bak."; });
+$("yalnizDow").onchange = e => { for (const tr of $("govde").rows) tr.hidden = e.target.checked && !tr.dataset.dow; };
 
 /* 2 makro */
 function cizgi(d) {
@@ -191,17 +209,57 @@ function cizgi(d) {
   s.append(p); return s;
 }
 const birimli = (d, b) => b === "%" ? (d < 0 ? "-%" : "%") + sayi(Math.abs(d), 2) : b === "$" ? sayi(d, 2) + " $" : sayi(d, 2);
-al("veri/makro.json", "json").then(v => {
+const ACIKLAMA = {
+  FEDFUNDS:"ABD merkez bankasının kısa vadeli faizi. Yükselmesi genelde hisseleri baskılar.", DGS10:"Uzun vadeli borçlanma maliyeti. Yüksekse büyüme hisseleri zorlanır.",
+  T10Y2Y:"Eksi olması geçmişte sık sık durgunluk öncesinde görüldü.", CPIAUCSL:"Fiyatların bir yılda ne kadar arttığı.", UNRATE:"İş gücünün işsiz olan kısmı.",
+  STLFSI4:"Finans piyasasındaki gerginlik. 0 normal.", DCOILWTICO:"Enerji maliyeti; enerji şirketlerine yarar, taşımacılığa zarar verir.",
+  DTWEXBGS:"Doların diğer paralara karşı gücü.", DGS3MO:"Riske girmeden kısa vadede alınabilecek getirinin ölçüsü.",
+  DJIA:"30 büyük ABD şirketinin fiyat ağırlıklı endeksi.", SP500:"500 büyük ABD şirketi.", NASDAQCOM:"Nasdaq'taki tüm şirketler; teknoloji ağırlıklı.",
+  CBBTCUSD:"En büyük kripto para.", CBETHUSD:"Akıllı sözleşme ağının parası."};
+function kart(govde, ad, bilgi) {
+  const k = el("div", null, "kutu"), b = el("div", ad, "ad"); b.dataset.bilgi = bilgi; b.tabIndex = 0;
+  const d = el("div", "…", "buyuk"), alt = el("div", "", "soluk"), g = el("div"); k.append(b, d, alt, g); govde.append(k);
+  return {d, alt, g, yok() { d.textContent = "Veri alınamadı"; d.className = "kotu"; }};
+}
+const oran = d => (d > 0 ? "+" : "") + yuzde(d);
+
+/* doviz: tarayicidan canli */
+const kurlar = [["1 Dolar (TL)", r => r.TRY, 2, " TL"], ["1 Euro (TL)", r => r.TRY / r.EUR, 2, " TL"], ["1 Euro (Dolar)", r => 1 / r.EUR, 4, " $"]]
+  .map(([ad, f, n, birim]) => ({f, n, birim, k:kart($("kurGovde"), ad, "Kur riskini görmek için: dolar hissesi alırsan TL karşılığı bu kurla değişir.\nKaynak: Avrupa Merkez Bankası (frankfurter.dev), iş günlerinde bir kez.")}));
+al(`https://api.frankfurter.dev/v1/${new Date(Date.now() - 92 * 864e5).toISOString().slice(0, 10)}..?base=USD&symbols=TRY,EUR`, "json").then(v => {
+  const gunler = Object.keys(v.rates).sort();
+  for (const {f, n, birim, k} of kurlar) {
+    const d = gunler.map(g => f(v.rates[g]));
+    k.d.textContent = sayi(d.at(-1), n) + birim; k.alt.textContent = `3 ayda ${oran(d.at(-1) / d[0] - 1)}, ${gun(gunler.at(-1))}`; k.g.append(cizgi(d));
+  }
+}).catch(() => kurlar.forEach(x => x.k.yok()));
+
+/* kripto: anlik fiyat Coinbase, gecmis FRED */
+const kripto = {BTC:["Bitcoin", "CBBTCUSD"], ETH:["Ethereum", "CBETHUSD"], SOL:["Solana"], XRP:["XRP"]};
+for (const [kod, x] of Object.entries(kripto)) x.k = kart($("kriptoGovde"), `${x[0]} (${kod})`, "Dolar cinsinden anlık fiyat.\nKaynak: api.coinbase.com; grafik ve 3 aylık değişim FRED (yalnız BTC, ETH).");
+function canli() {
+  for (const [kod, {k}] of Object.entries(kripto)) al(`https://api.coinbase.com/v2/prices/${kod}-USD/spot`, "json").then(v => {
+    const f = Number(v.data.amount); if (!Number.isFinite(f)) throw 0;
+    k.d.className = "buyuk"; k.d.textContent = sayi(f, f < 10 ? 4 : 2) + " $";
+  }).catch(() => { if (k.d.textContent === "…") k.yok(); });
+}
+canli(); setInterval(() => { if (!document.hidden) canli(); }, 60000);
+
+/* FRED: endeks, kripto gecmisi, ekonomi */
+let makro = {};
+const makroHazir = al("veri/makro.json", "json").then(v => {
   $("makroOzet").textContent = "Son güncelleme: " + an(v.guncelleme);
-  for (const s of v.seriler) {
-    const k = el("div", null, "kutu"); k.append(el("div", s.ad));
-    if (s.hata) k.append(el("div", "Veri alınamadı", "kotu"));
-    else {
-      k.append(el("div", birimli(s.deger, s.birim), "buyuk"));
-      const d = s.degisim_3ay;
-      k.append(el("div", (d == null ? "" : `3 ayda ${d > 0 ? "+" : ""}${sayi(d, 2)}, `) + gun(s.tarih), "soluk"), cizgi(s.seri));
-    }
-    $("makroGovde").append(k);
+  makro = Object.fromEntries(v.seriler.map(x => [x.kod, x]));
+  for (const x of Object.values(kripto)) { const m = makro[x[1]]; if (m && !m.hata) { x.k.alt.textContent = m.degisim_3ay_oran != null ? `3 ayda ${oran(m.degisim_3ay_oran)}` : ""; x.k.g.append(cizgi(m.seri)); } }
+  for (const x of v.seriler) {
+    if (x.kod.startsWith("CB")) continue;
+    const endeks = ["DJIA", "SP500", "NASDAQCOM"].includes(x.kod);
+    const k = kart($(endeks ? "endeksGovde" : "makroGovde"), x.ad, `${ACIKLAMA[x.kod] || ""}\nKaynak: FRED, seri kodu ${x.kod}.`);
+    if (x.hata) { k.yok(); continue; }
+    k.d.textContent = birimli(x.deger, x.birim);
+    const d = x.degisim_3ay;
+    k.alt.textContent = (endeks && x.degisim_3ay_oran != null ? `3 ayda ${oran(x.degisim_3ay_oran)}, ` : d == null ? "" : `3 ayda ${d > 0 ? "+" : ""}${sayi(d, 2)}, `) + gun(x.tarih);
+    k.g.append(cizgi(x.seri));
   }
 }).catch(() => { $("makroOzet").textContent = "Makro veri henüz yok. İlk otomatik güncelleme bitince görünecek."; });
 
@@ -212,7 +270,8 @@ const SEV = {YUKSEK:["YÜKSEK","kotu"], ARTIYOR:["ARTIYOR",""], NORMAL:["NORMAL"
 al("veri/gundem.json", "json").then(v => {
   $("gundemOzet").textContent = "Son güncelleme: " + an(v.guncelleme);
   for (const t of v.temalar) {
-    const k = el("div", null, "kutu"), b = el("div", null, "baslik"); b.append(el("span", t.ad));
+    const k = el("div", null, "kutu"), b = el("div", null, "baslik"), adi = el("span", t.ad, "ad"); adi.tabIndex = 0;
+    adi.dataset.bilgi = "Bu konunun haberlerdeki payı. Sayı, olağandan kaç standart sapma uzakta olduğunu gösterir; 1 üstü artıyor, 2 üstü yüksek.\nKaynak: GDELT haber veritabanı."; b.append(adi);
     if (t.hata) { b.append(el("span", "Veri alınamadı", "kotu")); k.append(b); }
     else {
       b.append(el("span", `${SEV[t.seviye][0]} ${t.z > 0 ? "+" : ""}${sayi(t.z, 1)}`, SEV[t.seviye][1])); k.append(b);
@@ -246,6 +305,7 @@ Promise.all([al("radar.json", "json"), al("veri/radar_sayilar.json", "json").cat
     $("radarGovde").append(el("h2", t.ad));
     for (const k of t.kayitlar) {
       const d = el("details", null, "kutu"), o = el("summary");
+      o.dataset.bilgi = `${t.ad} izleme kaydı. Açınca durum, yukarı ve aşağı yön, kaynak bağlantıları görünür.\nNotlar: ${gun(v.tarih)} tarihli, elle yazıldı. Sayılar: SEC.`;
       o.append(el("strong", k.sembol), " " + k.ad, el("span", k.tur === "abd-disi" ? " [ABD dışı borsa]" : "", "soluk"));
       d.append(o, el("p", k.durum));
       for (const [ad, metin, sinif] of [["Yukarı: ", k.yukari, "iyi"], ["Aşağı: ", k.asagi, "kotu"]]) { const p = el("p"); p.append(el("span", ad, sinif), metin); d.append(p); }
@@ -257,32 +317,98 @@ Promise.all([al("radar.json", "json"), al("veri/radar_sayilar.json", "json").cat
   }
 }).catch(() => { $("radarOzet").textContent = "radar.json okunamadı."; });
 
-/* 4 sepet: lognormal model */
+/* 4 sepet: risk sorulari, gruplar, lognormal senaryo */
 const phi = x => { const t = 1 / (1 + .2316419 * Math.abs(x)), y = Math.exp(-x * x / 2) * .3989423 * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - y : y; };
-function dagilim(para, yatirilan, g, sigma, yil) {
-  const m = Math.log(1 + g) * yil, s = sigma * Math.sqrt(yil);
-  return {kotu: yatirilan * Math.exp(m - 1.2816 * s), orta: yatirilan * Math.exp(m), iyi: yatirilan * Math.exp(m + 1.2816 * s), zarar: phi((Math.log(para / yatirilan) - m) / s)};
+const GRUP = [["Düşük risk", "Hazine bonosu ve yıllık oynaklığı %25'in altında olanlar."], ["Orta risk", "Yıllık oynaklığı %25 ile %45 arasında olanlar."], ["Yüksek risk", "Yıllık oynaklığı %45'in üstünde olanlar."]];
+const SINIR = [.05, .15, .30];
+let varliklar = [], risk = null;
+const profil = () => { const c = ["q1", "q2", "q3"].map(q => document.querySelector(`input[name=${q}]:checked`)); return c.every(Boolean) ? Math.min(...c.map(x => +x.value)) : 0; };
+const grupNo = o => o < .25 ? 0 : o <= .45 ? 1 : 2;
+
+Promise.all([taramaHazir, makroHazir, al("radar.json", "json").catch(() => ({temalar:[]})), al("veri/risk.json", "json").catch(() => null)]).then(([, , radar, r]) => {
+  risk = r;
+  const ekle = (kod, ad, varsayim, not) => {
+    if (varliklar.some(v => v.kod === kod)) return;
+    const olcum = r?.oynaklik[kod];
+    varliklar.push({kod, ad, not, oyn:olcum ?? varsayim, olculdu:olcum != null});
+  };
+  const bono = makro.DGS3MO?.deger;
+  if (bono != null) varliklar.push({kod:"BONO", ad:"3 aylık ABD hazine bonosu", oyn:0, getiri:bono / 100, olculdu:true, not:`yıllık %${sayi(bono, 2)}`});
+  for (const [kod, m, ad] of [["SP500-FON", "SP500", "S&P 500 endeks fonu"], ["DOW-FON", "DJIA", "Dow Jones endeks fonu"]])
+    varliklar.push({kod, ad, oyn:makro[m]?.oynaklik ?? .17, olculdu:makro[m]?.oynaklik != null, not:""});
+  for (const x of tarama) if (x.durum === "GECTI" || x.durum === "ELENDI") ekle(x.sembol, x.sirket, .30, x.durum === "ELENDI" ? "filtreden elendi" : "filtreyi geçti");
+  for (const t of radar.temalar) for (const k of t.kayitlar) if (k.tur === "hisse") ekle(k.sembol, k.ad, ["ADM", "TSN", "GIS", "BKR"].includes(k.sembol) ? .30 : .60, "RADAR, filtreden geçirilmedi");
+  grupla();
+});
+
+function grupla() {
+  const secili = new Set([...document.querySelectorAll("#gruplar input:checked")].map(x => x.value)), p = profil();
+  const kutu = $("gruplar"); kutu.replaceChildren();
+  $("profil").textContent = p ? `Profilin: ${GRUP[p - 1][0]}. Uyan grup çerçeveli gösterildi.` : "Profilini görmek için üç soruyu da yanıtla.";
+  if (!p) { hesapla(); return; }
+  if (!risk) kutu.append(el("p", "Hisse fiyat ölçümü henüz yok: ~ işaretli oynaklıklar varsayımdır (büyük şirket %30, küçük ya da dalgalı RADAR şirketi %60). Bu yüzden hisseler gerçek riskine göre ayrışmıyor.", "kotu"));
+  GRUP.forEach(([ad, aciklama], i) => {
+    const d = el("div", null, "kutu grup" + (i === p - 1 ? " uygun" : "")), h = el("h3", ad + (i === p - 1 ? " (profilin)" : "")), l = el("div", null, "secim");
+    h.dataset.bilgi = `${aciklama}\nKaynak: ${risk ? "Tiingo fiyatlarından son 1 yılın ölçümü, " + gun(risk.guncelleme) : "hisselerde varsayım; endekslerde FRED ölçümü"}.`; h.tabIndex = 0;
+    for (const v of varliklar.filter(v => grupNo(v.oyn) === i)) {
+      const et = el("label"), k = el("input"); k.type = "checkbox"; k.value = v.kod; k.checked = secili.has(v.kod); k.onchange = hesapla;
+      et.dataset.bilgi = `${v.ad}${v.not ? " (" + v.not + ")" : ""}\nYıllık oynaklık: ${yuzde(v.oyn)} ${v.olculdu ? "(ölçüldü)" : "(varsayım)"}`;
+      et.append(k, el("span", v.kod), el("span", v.kod === "BONO" ? "" : (v.olculdu ? "" : "~") + yuzde(v.oyn), "soluk")); l.append(et);
+    }
+    d.append(h, l.childElementCount ? l : el("p", "Bu grupta şu an varlık yok.", "soluk")); kutu.append(d);
+  });
+  hesapla();
 }
+const korelasyon = (a, b) => a === b ? 1 : risk?.korelasyon[a < b ? `${a}|${b}` : `${b}|${a}`] ?? (a.endsWith("-FON") || b.endsWith("-FON") ? .6 : .35);
+
 function hesapla() {
   const kutu = $("sonuc"); kutu.replaceChildren();
-  const sec = [...document.querySelectorAll("#secim input:checked")].map(x => x.value), n = sec.length;
-  const [A, c, g, s] = ["tutar", "komisyon", "buyume", "oynaklik"].map(i => $(i).valueAsNumber);
-  if (!n) return kutu.append(el("p", "Hesap için en az bir hisse seç."));
-  if (![A, c, g, s].every(Number.isFinite) || A <= 0 || c < 0 || g <= -100 || s <= 0) return kutu.append(el("p", "Alanlara geçerli sayılar gir.", "kotu"));
-  if (n * c >= A) return kutu.append(el("p", "Komisyon tutarın tamamını yiyor. Hisse sayısını azalt.", "kotu"));
-  const sepetS = s / 100 * Math.sqrt((1 + (n - 1) * .35) / n);
-  kutu.append(el("h2", "Dağılım"), el("p", `${sec.join(", ")}: hisse başına ${sayi((A - n * c) / n, 2)} $. Komisyon: ${sayi(n * c, 2)} $. Sepet oynaklığı: ${yuzde(sepetS)}.`));
-  for (const [ad, yat, sig] of [["Senin sepetin", A - n * c, sepetS], ["Karşılaştırma: S&P 500 endeks fonu", Math.max(A - c, .01), .17]]) {
-    const d = el("div", null, "kaydir"), t = el("table"), b = t.createTHead().insertRow(), g2 = t.createTBody();
-    ["Süre", "Kötü", "Orta", "İyi", "Zarar olasılığı"].forEach((x, i) => b.append(el("th", x, i ? "n" : "")));
-    for (const [sure, y] of [["1 ay", 1 / 12], ["1 yıl", 1], ["5 yıl", 5], ["10 yıl", 10]]) {
-      const r = dagilim(A, yat, g / 100, sig, y), tr = g2.insertRow();
-      tr.append(el("td", sure), el("td", sayi(r.kotu) + " $", "n kotu"), el("td", sayi(r.orta) + " $", "n"), el("td", sayi(r.iyi) + " $", "n iyi"), el("td", "%" + sayi(r.zarar * 100), "n"));
-    }
-    d.append(t); kutu.append(el("h2", ad), d);
+  const p = profil(), sec = [...document.querySelectorAll("#gruplar input:checked")].map(x => varliklar.find(v => v.kod === x.value)), n = sec.length;
+  if (!p) return;
+  const [A, c, g] = ["tutar", "komisyon", "buyume"].map(i => $(i).valueAsNumber);
+  if (!n) return kutu.append(el("p", "Senaryo için yukarıdan en az bir kutu işaretle."));
+  if (![A, c, g].every(Number.isFinite) || A <= 0 || c < 0 || g <= -100) return kutu.append(el("p", "Alanlara geçerli sayılar gir.", "kotu"));
+  if (n * c >= A) return kutu.append(el("p", "Komisyon tutarın tamamını yiyor. Seçim sayısını azalt.", "kotu"));
+  const yat = A - n * c, getiri = sec.reduce((t, v) => t + (v.getiri ?? g / 100) / n, 0);
+  const sigma = Math.sqrt(Math.max(0, sec.reduce((t, a) => t + sec.reduce((u, b) => u + a.oyn * b.oyn * korelasyon(a.kod, b.kod), 0), 0))) / n;
+  kutu.append(el("h2", "Senaryolar"), el("p", `${sec.map(v => v.kod).join(", ")}: her birine ${sayi(yat / n, 2)} $. Komisyon: ${sayi(n * c, 2)} $. Sepetin yıllık oynaklığı: ${yuzde(sigma)}${sec.every(v => v.olculdu) ? "" : " (varsayıma dayanıyor)"}.`));
+  const d = el("div", null, "kaydir"), t = el("table"), bas = t.createTHead().insertRow(), gv = t.createTBody();
+  [["Süre", "Takvim günü."], ["Kötü", "10 olasılıktan 1'inde kazanç ya da kayıp bundan kötü."], ["Orta", "Ortanca senaryo. Büyüme varsayımına dayanır."], ["İyi", "10 olasılıktan 1'inde bundan iyi."], ["Zarar riski", "Süre sonunda yatırdığından az paran olma olasılığı."]]
+    .forEach(([x, bilgi], i) => { const th = el("th", x, i ? "n" : ""); th.dataset.bilgi = bilgi + "\nKaynak: lognormal model, oynaklık ve büyüme girdileri."; bas.append(th); });
+  const para = v => (v >= 0 ? "+" : "-") + sayi(Math.abs(v), Math.abs(v) < 100 ? 1 : 0) + " $";
+  let kotu90 = 0;
+  for (const gunSayisi of [30, 60, 90]) {
+    const yil = gunSayisi / 365, m = Math.log(1 + getiri) * yil, s = sigma * Math.sqrt(yil), tr = gv.insertRow();
+    const [kotu, orta, iyi] = [-1.2816, 0, 1.2816].map(z => yat * Math.exp(m + z * s) - A);
+    const zarar = s ? phi((Math.log(A / yat) - m) / s) : +(yat * Math.exp(m) < A);
+    if (gunSayisi === 90) kotu90 = kotu;
+    tr.append(el("td", gunSayisi + " gün"), ...[kotu, orta, iyi].map(v => el("td", para(v), "n " + (v < 0 ? "kotu" : "iyi"))), el("td", "%" + sayi(zarar * 100), "n"));
   }
+  d.append(t); kutu.append(d);
+  const sinir = SINIR[p - 1] * A;
+  kutu.append(el("p", -kotu90 > sinir ? `Uyarı: 90 günlük kötü senaryoda ${sayi(-kotu90)} $ kayıp var; kabul ettiğin sınır ${sayi(sinir)} $. Bu sepet profilinden riskli.` : `90 günlük kötü senaryo kabul ettiğin ${sayi(sinir)} $ sınırının içinde. Daha kötüsü yine mümkün.`, -kotu90 > sinir ? "kotu" : "iyi"));
+  if (makro.DGS3MO?.deger != null) kutu.append(el("p", `Karşılaştırma: aynı ${sayi(A)} $ hazine bonosunda 90 günde yaklaşık ${para(A * makro.DGS3MO.deger / 100 * 90 / 365)} getirir.`, "soluk"));
 }
-["tutar", "komisyon", "buyume", "oynaklik"].forEach(i => $(i).oninput = hesapla);
+["tutar", "komisyon", "buyume"].forEach(i => $(i).oninput = hesapla);
+for (const r of document.querySelectorAll("#sepet input[type=radio]")) r.onchange = grupla;
+
+/* bilgi balonlari: fare, klavye ve dokunma */
+const balon = el("div"); balon.id = "balon"; balon.setAttribute("role", "tooltip"); balon.hidden = true; document.body.append(balon);
+function goster(h) {
+  balon.textContent = h.dataset.bilgi; balon.hidden = false;
+  const r = h.getBoundingClientRect(), b = balon.getBoundingClientRect();
+  balon.style.left = Math.max(8, Math.min(r.left, innerWidth - b.width - 8)) + "px";
+  balon.style.top = (r.bottom + b.height + 8 < innerHeight ? r.bottom + 6 : Math.max(8, r.top - b.height - 6)) + "px";
+}
+const gizle = () => balon.hidden = true;
+const hedef = e => e.target.closest?.("[data-bilgi]");
+document.addEventListener("pointerover", e => { const h = hedef(e); if (h && e.pointerType === "mouse") goster(h); });
+document.addEventListener("pointerout", e => { const h = hedef(e); if (h && !h.contains(e.relatedTarget)) gizle(); });
+document.addEventListener("focusin", e => { const h = hedef(e); if (h && e.target.matches(":focus-visible")) goster(h); });
+document.addEventListener("focusout", gizle);
+document.addEventListener("click", e => { const h = hedef(e); if (h && !h.closest("button") && matchMedia("(hover: none)").matches) goster(h); else gizle(); });
+addEventListener("scroll", gizle, true);
+addEventListener("keydown", e => { if (e.key === "Escape") gizle(); });
 </script>
 </body>
 </html>

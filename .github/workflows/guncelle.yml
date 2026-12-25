@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["*.py", "izleme_listesi.csv", "radar.json", ".github/workflows/guncelle.yml"]
+    paths: ["*.py", "izleme_listesi.csv", "dow30.txt", "radar.json", ".github/workflows/guncelle.yml"]
 permissions:
   contents: write
 concurrency: guncelle
@@ -15,18 +15,24 @@ jobs:
     timeout-minutes: 45
     env:
       SEC_EPOSTA: ${{ secrets.SEC_EPOSTA }}
+      TIINGO_KEY: ${{ secrets.TIINGO_KEY }}
       ILETISIM: ${{ github.repository_owner }}@users.noreply.github.com
     steps:
       - uses: actions/checkout@v4
-      - run: python3 test_filtre.py && python3 test_gundem.py && python3 test_radar.py
+      - run: python3 test_filtre.py && python3 test_gundem.py && python3 test_radar.py && python3 test_piyasa.py
       # SEC gercek bir iletisim e-postasi ister: Settings > Secrets > SEC_EPOSTA
       - name: SEC taramasi
         if: ${{ env.SEC_EPOSTA != '' }}
-        run: python3 hisse_filtresi.py --eposta "$SEC_EPOSTA" --semboller "$(tail -n +2 izleme_listesi.csv | cut -d, -f1 | paste -sd,)"
+        run: python3 hisse_filtresi.py --eposta "$SEC_EPOSTA" --semboller "$( (tail -n +2 izleme_listesi.csv | cut -d, -f1; cat dow30.txt) | sort -u | paste -sd,)"
       - name: Radar sayilari
         if: ${{ env.SEC_EPOSTA != '' }}
         continue-on-error: true
         run: python3 radar.py "$SEC_EPOSTA"
+      # ucretsiz anahtar: api.tiingo.com; Settings > Secrets > TIINGO_KEY
+      - name: Fiyat oynakligi
+        if: ${{ env.TIINGO_KEY != '' }}
+        continue-on-error: true
+        run: python3 piyasa.py
       - run: python3 gundem.py "$ILETISIM"
       - name: Kaydet ve yayinla
         run: |

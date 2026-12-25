@@ -33,6 +33,12 @@ Sektör yönleri varsayımdır; `veri/gecmis.csv` ileride sınanabilmeleri için
 `radar.json` tema izleme listesidir (metinler elle yazılır, tarihlidir). `radar.py` listedeki ABD
 hisseleri için SEC'ten gelir büyümesi, hisse sayısı artışı ve nakit ölçülerini hesaplar.
 
+## Fiyat riski
+
+`piyasa.py`, `TIINGO_KEY` gizli değişkeni varsa son bir yılın oynaklık ve korelasyonunu
+`veri/risk.json` dosyasına yazar (ham fiyat yayınlanmaz). Anahtar yoksa SEPET ekranı
+hisse oynaklığını varsayım olarak gösterir.
+
 ## Eşikler
 
 Dosyanın başındaki sabitlerdir; başlangıç değerleridir, doğrulanmamıştır.

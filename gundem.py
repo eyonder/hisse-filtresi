@@ -10,6 +10,7 @@ import csv
 import datetime as dt
 import io
 import json
+import math
 import statistics as st
 import sys
 import time
@@ -28,7 +29,15 @@ SERILER = [
     ("STLFSI4", "Finansal stres endeksi", "", None),
     ("DCOILWTICO", "Ham petrol (WTI)", "$", None),
     ("DTWEXBGS", "Dolar endeksi (geniş)", "", None),
+    ("DGS3MO", "ABD 3 aylık hazine faizi", "%", None),
+    ("DJIA", "Dow Jones Sanayi Endeksi", "", None),
+    ("SP500", "S&P 500", "", None),
+    ("NASDAQCOM", "Nasdaq Bileşik", "", None),
+    ("CBBTCUSD", "Bitcoin", "$", None),
+    ("CBETHUSD", "Ethereum", "$", None),
 ]
+# fiyat serileri: yillik islem gunu sayisi (kripto her gun islem gorur)
+FIYAT = {"DJIA": 252, "SP500": 252, "NASDAQCOM": 252, "CBBTCUSD": 365, "CBETHUSD": 365}
 # ad, GDELT sorgusu, {sektor: varsayilan yon}
 TEMALAR = [
     ("Petrol arzı / Hürmüz", '("oil supply" OR "strait of hormuz" OR OPEC)',
@@ -82,7 +91,14 @@ def makro_ozet(kod, ad, birim, seri):
     son_gun, son = seri[-1]
     hedef = (dt.date.fromisoformat(son_gun) - dt.timedelta(days=90)).isoformat()
     once = [d for g, d in seri if g <= hedef]
-    return {"kod": kod, "ad": ad, "birim": birim, "tarih": son_gun, "deger": round(son, 2),
+    ek = {}
+    if kod in FIYAT:
+        d = [v for _, v in seri[-(FIYAT[kod] + 1):]]
+        if len(d) > 60:
+            ek["oynaklik"] = round(st.stdev([math.log(y / x) for x, y in zip(d, d[1:])]) * math.sqrt(FIYAT[kod]), 3)
+        if once:
+            ek["degisim_3ay_oran"] = round(son / once[-1] - 1, 4)
+    return {**ek, "kod": kod, "ad": ad, "birim": birim, "tarih": son_gun, "deger": round(son, 2),
             "degisim_3ay": round(son - once[-1], 2) if once else None,
             "seri": [d for _, d in seri[-60:]]}
 
