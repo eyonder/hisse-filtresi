@@ -1,7 +1,8 @@
 {
- "guncelleme": "2026-12-25T13:11Z",
+ "guncelleme": "2026-12-25T13:50Z",
  "temalar": [
   {
+   "olcum": "2026-12-25T13:11Z",
    "ad": "Petrol arzı / Hürmüz",
    "sektorler": {
     "Energy": "+",
@@ -55,7 +56,6 @@
    "basliklar": []
   },
   {
-   "olcum": "2026-12-25T12:50Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -64,28 +64,7 @@
    },
    "z": 0.47,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "Ahead Of Christmas Cease-Fire, Russian Attacks Kill 9 In Ukraine",
-     "url": "http://www.europesun.com/news/279520468/ahead-of-christmas-cease-fire-russian-attacks-kill-9-in-ukraine",
-     "kaynak": "europesun.com"
-    },
-    {
-     "baslik": "U . S . Military Boat Strike Kills Two in Caribbean",
-     "url": "https://khvhradio.iheart.com/content/2026-12-23-us-military-boat-strike-kills-two-in-caribbean/",
-     "kaynak": "khvhradio.iheart.com"
-    },
-    {
-     "baslik": "Peel police arrest man in Brampton home invasion, shooting – Winnipeg Free Press",
-     "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/24/peel-police-arrest-man-in-brampton-home-invasion-shooting",
-     "kaynak": "winnipegfreepress.com"
-    },
-    {
-     "baslik": "New on DVD : Hit restart with new Resident Evil",
-     "url": "https://www.columbian.com/news/2026/dec/24/new-on-dvd-hit-restart-with-new-resident-evil/",
-     "kaynak": "columbian.com"
-    }
-   ]
+   "basliklar": []
   },
   {
    "ad": "Fed ve faiz",
@@ -210,6 +189,10 @@
    "temalar": []
   },
   {
+   "sembol": "CRM",
+   "temalar": []
+  },
+  {
    "sembol": "AAPL",
    "temalar": []
   },
@@ -218,7 +201,15 @@
    "temalar": []
   },
   {
+   "sembol": "CSCO",
+   "temalar": []
+  },
+  {
    "sembol": "MSFT",
+   "temalar": []
+  },
+  {
+   "sembol": "MRK",
    "temalar": []
   },
   {
@@ -234,7 +225,39 @@
    "temalar": []
   },
   {
+   "sembol": "CVX",
+   "temalar": []
+  },
+  {
+   "sembol": "HD",
+   "temalar": []
+  },
+  {
    "sembol": "XOM",
+   "temalar": []
+  },
+  {
+   "sembol": "MMM",
+   "temalar": []
+  },
+  {
+   "sembol": "MCD",
+   "temalar": []
+  },
+  {
+   "sembol": "AMGN",
+   "temalar": []
+  },
+  {
+   "sembol": "IBM",
+   "temalar": []
+  },
+  {
+   "sembol": "HON",
+   "temalar": []
+  },
+  {
+   "sembol": "SHW",
    "temalar": []
   },
   {
@@ -242,7 +265,51 @@
    "temalar": []
   },
   {
+   "sembol": "DIS",
+   "temalar": []
+  },
+  {
+   "sembol": "NKE",
+   "temalar": []
+  },
+  {
+   "sembol": "UNH",
+   "temalar": []
+  },
+  {
    "sembol": "COST",
+   "temalar": []
+  },
+  {
+   "sembol": "WMT",
+   "temalar": []
+  },
+  {
+   "sembol": "AMZN",
+   "temalar": []
+  },
+  {
+   "sembol": "BA",
+   "temalar": []
+  },
+  {
+   "sembol": "AXP",
+   "temalar": []
+  },
+  {
+   "sembol": "GS",
+   "temalar": []
+  },
+  {
+   "sembol": "JPM",
+   "temalar": []
+  },
+  {
+   "sembol": "TRV",
+   "temalar": []
+  },
+  {
+   "sembol": "V",
    "temalar": []
   }
  ]

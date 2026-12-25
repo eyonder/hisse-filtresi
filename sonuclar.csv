@@ -1,11 +1,33 @@
 ﻿sembol,sirket,sektor,durum,neden,mali_yil_sonu,pozitif_fcf_yili,ort_fcf_mn,net_borc_mn,net_borc_fcf,faaliyet_marji,fcf_marji,borc_mn,nakit_mn,uyari
 NVDA,Nvidia,Information Technology,GECTI,,2026-01-25,5,39298,-2137,-0.05,0.604,0.448,8468,10605,
+CRM,Salesforce,Information Technology,GECTI,,2026-01-31,5,9586,4874,0.51,0.201,0.347,14439,9565,
 AAPL,Apple Inc.,Information Technology,GECTI,,2026-09-26,5,110931,23389,0.21,0.33,0.284,80111,56722,
 JNJ,Johnson & Johnson,Health Care,GECTI,,2025-12-28,5,18946,29831,1.57,0.345,0.209,49933,20102,faaliyet kari yaklasik (vergi oncesi kardan)
+CSCO,Cisco,Information Technology,GECTI,,2026-07-25,5,13610,13615,1.0,0.243,0.202,29533,15918,
 MSFT,Microsoft,Information Technology,GECTI,,2026-06-30,5,67459,-36549,-0.54,0.468,0.202,40294,76843,
+MRK,Merck & Co.,Health Care,GECTI,,2025-12-31,5,12596,34774,2.76,0.34,0.19,49339,14565,faaliyet kari yaklasik (vergi oncesi kardan)
 GOOGL,Alphabet Inc. (Class A),Communication Services,GECTI,,2025-12-31,5,68509,-77758,-1.13,0.32,0.182,49085,126843,
 PG,Procter & Gamble,Consumer Staples,GECTI,,2026-06-30,5,14614,24196,1.66,0.227,0.174,34138,9942,
 CAT,Caterpillar Inc.,Industrials,GECTI,,2025-12-31,5,8566,26230,3.06,0.165,0.132,36210,9980,1 yil icinde odenecek borc bulunamadi
+CVX,Chevron Corporation,Energy,GECTI,,2025-12-31,5,22035,43414,1.97,0.107,0.09,50699,7285,"faaliyet kari yaklasik (vergi oncesi kardan), sinirda"
+HD,Home Depot (The),Consumer Discretionary,GECTI,,2026-02-01,5,14484,54383,3.75,0.127,0.077,55772,1389,sinirda
 XOM,ExxonMobil,Energy,GECTI,,2025-12-31,5,36444,32856,0.9,0.126,0.071,43537,10681,faaliyet kari yaklasik (vergi oncesi kardan)
+MMM,3M,Industrials,GECTI,,2025-12-31,5,3358,6669,1.99,0.186,0.056,12602,5933,
+MCD,McDonald's,Consumer Discretionary,ELENDI,borc yuksek,2025-12-31,5,6740,40722,6.04,0.461,0.267,41496,774,
+AMGN,Amgen,Health Care,ELENDI,borc yuksek,2025-12-31,5,8604,45475,5.29,0.247,0.22,54604,9129,
+IBM,IBM,Information Technology,ELENDI,borc yuksek,2025-12-31,5,11402,53267,4.67,0.182,0.179,67684,14417,faaliyet kari yaklasik (vergi oncesi kardan)
+HON,Honeywell Technologies,Industrials,ELENDI,borc yuksek,2025-12-31,5,4980,22009,4.42,0.217,0.145,34939,12930,sinirda
+SHW,Sherwin-Williams,Materials,ELENDI,borc yuksek,2025-12-31,5,2104,10664,5.07,0.161,0.113,10871,207,faaliyet kari yaklasik (vergi oncesi kardan)
 KO,Coca-Cola Company (The),Consumer Staples,ELENDI,borc yuksek,2025-12-31,5,8115,35166,4.33,0.287,0.11,45436,10270,sinirda
+DIS,Walt Disney Company (The),Communication Services,ELENDI,borc yuksek,2026-10-03,5,7033,37794,5.37,0.193,0.103,44473,6679,
+NKE,"Nike, Inc.",Consumer Discretionary,ELENDI,marj dusuk,2026-05-31,5,4274,-1085,-0.25,0.078,0.047,7942,9027,faaliyet kari yaklasik (vergi oncesi kardan)
+UNH,UnitedHealth Group,Health Care,ELENDI,marj dusuk,2025-12-31,5,21151,50268,2.38,0.042,0.036,78389,28121,
 COST,Costco,Consumer Staples,ELENDI,marj dusuk,2026-08-30,5,6819,-15139,-2.22,0.039,0.031,6162,21301,
+WMT,Walmart,Consumer Staples,ELENDI,marj dusuk,2026-01-31,5,13152,34035,2.59,0.042,0.021,44762,10727,
+AMZN,Amazon,Consumer Discretionary,ELENDI,nakit akisi istikrarsiz,2025-12-31,3,8234,-53738,-6.53,0.112,0.011,69291,123029,sinirda
+BA,Boeing,Industrials,ELENDI,"nakit akisi istikrarsiz, borc yuksek, marj dusuk",2025-12-31,2,-2772,24698,,0.048,-0.021,54098,29400,
+AXP,American Express,Financials,KAPSAM_DISI,sektor,,,,,,,,,,
+GS,Goldman Sachs,Financials,KAPSAM_DISI,sektor,,,,,,,,,,
+JPM,JPMorgan Chase,Financials,KAPSAM_DISI,sektor,,,,,,,,,,
+TRV,Travelers Companies (The),Financials,KAPSAM_DISI,sektor,,,,,,,,,,
+V,Visa Inc.,Financials,KAPSAM_DISI,sektor,,,,,,,,,,
