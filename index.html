@@ -39,6 +39,9 @@
   .baslik { display:flex; justify-content:space-between; gap:12px; }
   ul { margin:8px 0 0; padding-left:20px; }
   li { overflow-wrap:anywhere; margin-bottom:4px; }
+  summary { cursor:pointer; min-height:32px; overflow-wrap:anywhere; }
+  strong { font-weight:400; background:var(--amber); color:var(--zemin); padding:0 6px; }
+  details p:first-of-type { margin-top:10px; }
   .secim { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:0 12px; }
   .secim label { display:flex; gap:10px; align-items:center; min-height:44px; cursor:pointer; }
   input[type=checkbox] { width:20px; height:20px; accent-color:var(--amber); }
@@ -46,6 +49,8 @@
   .ayar input { display:block; width:100%; min-height:44px; font:inherit; background:var(--zemin); color:var(--amber); border:1px solid var(--soluk); padding:4px 8px; }
   [hidden] { display:none !important; }
   @media (max-width:640px) {
+    main { padding:0 8px 48px; }
+    nav button { min-width:0; font-size:17px; padding:4px 1px; }
     #tarama table, #tarama tbody, #tarama td { display:block; }
     #tarama thead { display:none; }
     #tarama tr { display:block; border-bottom:1px solid var(--cizgi); padding:10px 0; }
@@ -63,6 +68,7 @@
   <button role="tab" id="s2" aria-controls="makro" aria-selected="false">2 MAKRO</button>
   <button role="tab" id="s3" aria-controls="gundem" aria-selected="false">3 GÜNDEM</button>
   <button role="tab" id="s4" aria-controls="sepet" aria-selected="false">4 SEPET</button>
+  <button role="tab" id="s5" aria-controls="radar" aria-selected="false">5 RADAR</button>
 </nav>
 
 <section id="tarama" role="tabpanel" aria-labelledby="s1">
@@ -99,7 +105,13 @@
   </div>
   <div class="secim" id="secim"></div>
   <div id="sonuc" aria-live="polite"></div>
-  <p class="soluk">Kötü: 10 olasılıktan 1'inde sonuç bundan düşük. İyi: 10 olasılıktan 1'inde bundan yüksek. Büyüme ve oynaklık varsayımdır, tahmin değildir; bütün hisselere aynı büyüme uygulanır. Hisseler arası korelasyon 0,35, endeks fonu oynaklığı %17 alınır. Vergi, kur ve enflasyon dahil değildir. Gerçek piyasada uç kayıplar bu modelden sık görülür.</p>
+  <p class="soluk">Kötü: 10 olasılıktan 1'inde sonuç bundan düşük. İyi: 10 olasılıktan 1'inde bundan yüksek. Büyüme ve oynaklık varsayımdır, tahmin değildir; bütün hisselere aynı büyüme uygulanır. Hisseler arası korelasyon 0,35, endeks fonu oynaklığı %17 alınır. Vergi, kur ve enflasyon dahil değildir. Gerçek piyasada uç kayıplar bu modelden sık görülür. RADAR ekranındaki küçük şirketlerde oynaklık %30'un çok üstünde olabilir.</p>
+</section>
+
+<section id="radar" role="tabpanel" aria-labelledby="s5" hidden>
+  <p id="radarOzet">Yükleniyor…</p>
+  <p class="soluk">İzleme listesidir, alım önerisi değildir. "Yukarı" ve "aşağı" satırları yorumdur, tahmin garantisi taşımaz. Metinler elle yazıldı ve kendiliğinden güncellenmez. Fiyatın pahalı olup olmadığı değerlendirilmedi.</p>
+  <div id="radarGovde"></div>
 </section>
 </main>
 
@@ -126,8 +138,8 @@ function ac(b, odak) {
   if (odak) b.focus();
 }
 sekmeler.forEach((b, i) => { b.onclick = () => ac(b); b.onkeydown = e => {
-  const k = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (k) ac(sekmeler[(i + k + 4) % 4], true); }; });
-addEventListener("keydown", e => { if (e.target.tagName !== "INPUT" && !e.ctrlKey && !e.metaKey && !e.altKey && "1234".includes(e.key) && e.key) ac(sekmeler[e.key - 1], true); });
+  const k = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (k) ac(sekmeler[(i + k + sekmeler.length) % sekmeler.length], true); }; });
+addEventListener("keydown", e => { if (e.target.tagName !== "INPUT" && !e.ctrlKey && !e.metaKey && !e.altKey && "12345".includes(e.key) && e.key) ac(sekmeler[e.key - 1], true); });
 ac(sekmeler[0]);
 const saat = () => $("saat").textContent = new Date().toLocaleString("tr-TR", {dateStyle:"short", timeStyle:"short"});
 saat(); setInterval(saat, 20000);
@@ -218,6 +230,32 @@ al("veri/gundem.json", "json").then(v => {
   for (const e of etkili) { const p = el("p", e.sembol + ": "); e.temalar.forEach((t, i) => p.append(i ? ", " : "", t.tema + " ", el("span", YON[t.yon][0], YON[t.yon][1]))); $("etkiGovde").append(p); }
   for (const i of v.ilgi) { const tr = $("ilgiGovde").insertRow(); tr.append(el("td", i.sembol), el("td", i.hata ? "alınamadı" : sayi(i.gunluk), "n"), el("td", i.hata ? "–" : sayi(i.kat, 2) + " kat", "n" + (i.kat >= 2 ? " kotu" : ""))); }
 }).catch(() => { $("gundemOzet").textContent = "Gündem verisi henüz yok. İlk otomatik güncelleme bitince görünecek."; });
+
+/* 5 radar */
+const artis = d => d == null ? "–" : (d > 0 ? "+" : "") + yuzde(d);
+function sayiSatiri(n) {
+  const p = [`Gelir: ${artis(n.gelir_buyume)}`, `Hisse sayısı: ${artis(n.hisse_artisi)}`];
+  if (n.fcf_mn != null) p.push(`Yıllık serbest nakit akışı: ${sayi(n.fcf_mn)} milyon $`);
+  if (n.nakit_mn != null) p.push(`Nakit: ${sayi(n.nakit_mn)} milyon $ (${gun(n.bilanco_tarihi)})`);
+  if (n.yeter_yil != null) p.push(`Nakit yaklaşık ${sayi(n.yeter_yil, 1)} yıl yeter`);
+  return p.join(" | ");
+}
+Promise.all([al("radar.json", "json"), al("veri/radar_sayilar.json", "json").catch(() => null)]).then(([v, s]) => {
+  $("radarOzet").textContent = "Metinler: " + gun(v.tarih) + (s ? ". SEC sayıları: " + gun(s.guncelleme) : ". SEC sayıları henüz alınmadı.");
+  for (const t of v.temalar) {
+    $("radarGovde").append(el("h2", t.ad));
+    for (const k of t.kayitlar) {
+      const d = el("details", null, "kutu"), o = el("summary");
+      o.append(el("strong", k.sembol), " " + k.ad, el("span", k.tur === "abd-disi" ? " [ABD dışı borsa]" : "", "soluk"));
+      d.append(o, el("p", k.durum));
+      for (const [ad, metin, sinif] of [["Yukarı: ", k.yukari, "iyi"], ["Aşağı: ", k.asagi, "kotu"]]) { const p = el("p"); p.append(el("span", ad, sinif), metin); d.append(p); }
+      if (s && s.sirketler[k.sembol]) d.append(el("p", sayiSatiri(s.sirketler[k.sembol]), "soluk"));
+      const kp = el("p", "Kaynak: ", "soluk");
+      k.kaynaklar.forEach((u, i) => { if (!/^https:\/\//.test(u)) return; const a = el("a", new URL(u).hostname.replace("www.", "")); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; kp.append(i ? ", " : "", a); });
+      d.append(kp); $("radarGovde").append(d);
+    }
+  }
+}).catch(() => { $("radarOzet").textContent = "radar.json okunamadı."; });
 
 /* 4 sepet: lognormal model */
 const phi = x => { const t = 1 / (1 + .2316419 * Math.abs(x)), y = Math.exp(-x * x / 2) * .3989423 * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - y : y; };

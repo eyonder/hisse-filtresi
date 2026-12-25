@@ -1,0 +1,270 @@
+{
+ "tarih": "2026-12-25",
+ "temalar": [
+  {
+   "ad": "Uzay teknolojisi",
+   "kayitlar": [
+    {
+     "sembol": "RKLB",
+     "ad": "Rocket Lab",
+     "tur": "hisse",
+     "durum": "3. çeyrek geliri 268 milyon $ (yıllık %73 artış), bekleyen sipariş 3,57 milyar $, nakit ve menkul kıymet 4,7 milyar $. Hâlâ zararda. Aynı çeyrekte 36,8 milyon yeni hisse satıp yaklaşık 2,4 milyar $ topladı.",
+     "yukari": "Neutron roketinin 2027'de başarılı ilk uçuşu.",
+     "asagi": "Neutron bir kez 2027'ye kaydı. Iridium alımı 3 milyar $'dan fazla nakit istiyor. Sulandırma sürebilir.",
+     "kaynaklar": [
+      "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm",
+      "https://stockanalysis.com/stocks/rklb/transcripts/729286-q3-2026/"
+     ]
+    },
+    {
+     "sembol": "SPCX",
+     "ad": "SpaceX",
+     "tur": "hisse",
+     "durum": "Haziran 2026'da borsaya girdi. 3. çeyrek geliri 14,58 milyar $. Uzay, Starlink ve yapay zekâ işlerini birlikte taşıyor.",
+     "yukari": "Starlink ve yapay zekâ gelirinin beklentiyi aşması.",
+     "asagi": "Değerleme yapay zekâ beklentisine bağlı. Kısa borsa geçmişi. Tesla ile birleşme fikri belirsizlik yaratıyor.",
+     "kaynaklar": [
+      "https://finance.yahoo.com/markets/stocks/articles/spacex-jumps-8-q3-revenue-130134939.html"
+     ]
+    },
+    {
+     "sembol": "LUNR",
+     "ad": "Intuitive Machines",
+     "tur": "hisse",
+     "durum": "3. çeyrek geliri 269 milyon $, serbest nakit akışı +33 milyon $, bekleyen sipariş 1,87 milyar $ (2025 sonunda 213 milyon $).",
+     "yukari": "Yeni siparişlerin gelire ve kalıcı nakit akışına dönmesi.",
+     "asagi": "Tek çeyreklik artı nakit akışı kalıcılık göstermez. Brüt marja tek seferlik düzeltmeler katkı yaptı.",
+     "kaynaklar": [
+      "https://247wallst.com/investing/2026/11/12/intuitive-machines-surges-16-on-record-quarter-and-positive-free-cash-flow-ast-spacemobile-falls-3-rocket-lab-slips-2/"
+     ]
+    },
+    {
+     "sembol": "ASTS",
+     "ad": "AST SpaceMobile",
+     "tur": "hisse",
+     "durum": "Uydudan doğrudan telefona bağlantı. Nakit 3,2 milyar $ (bir kısmı kısıtlı), 3. çeyrek geliri 42 milyon $, uzun vadeli borç yaklaşık 4 milyar $.",
+     "yukari": "Uydu takımının takvimine uyup ticari gelirin hızlanması.",
+     "asagi": "Gelir beklentinin altında kaldı, harcama ve borç yüksek.",
+     "kaynaklar": [
+      "https://delphislens.substack.com/p/ast-spacemobile-and-rocket-lab-q3",
+      "https://247wallst.com/investing/2026/12/09/ast-spacemobile-vs-rocket-lab-which-space-stock-is-ready-to-soar/"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nadir elementler",
+   "kayitlar": [
+    {
+     "sembol": "MP",
+     "ad": "MP Materials",
+     "tur": "hisse",
+     "durum": "3. çeyrek geliri 148 milyon $ (%176 artış), net zarar 20,7 milyon $, nakit ve kısa vadeli yatırım 1,34 milyar $ (2025 sonunda 1,83). ABD Savaş Bakanlığı ile taban fiyat anlaşması var.",
+     "yukari": "Mıknatıs satışlarının başlaması ve Çin ile arz geriliminin artması.",
+     "asagi": "Hâlâ zararda; sonuç devlet desteğine ve fiyat anlaşmasına bağlı.",
+     "kaynaklar": [
+      "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Third-Quarter-2026-Results/default.aspx"
+     ]
+    },
+    {
+     "sembol": "USAR",
+     "ad": "USA Rare Earth",
+     "tur": "hisse",
+     "durum": "3. çeyrek geliri yaklaşık 3 milyon $, düzeltilmiş net zarar 126 milyon $, nakit 1,2 milyar $. Eylülde Serra Verde birleşmesi tamamlandı.",
+     "yukari": "Brezilya'daki Serra Verde üretiminin ve mıknatıs satışının hızlı büyümesi.",
+     "asagi": "Gelir çok küçük, harcama büyük. Uygulama riski yüksek.",
+     "kaynaklar": [
+      "https://www.sec.gov/Archives/edgar/data/0001970622/000197062226000066/exhibit991-earningsrelease.htm"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Yarı iletken",
+   "kayitlar": [
+    {
+     "sembol": "MU",
+     "ad": "Micron",
+     "tur": "hisse",
+     "durum": "Rekor kâr açıklıyor ama hisse haziran zirvesinden yaklaşık %40 aşağıda (aralık ortası). Analistler bellek döngüsünün tepesine yaklaşıldığı konusunda ikiye bölünmüş.",
+     "yukari": "Bellek arzının 2027-28'de de sıkı kalması.",
+     "asagi": "Bellek fiyatlarının dönmesi, Çinli CXMT rekabeti, yapay zekâ yatırımının yavaşlaması.",
+     "kaynaklar": [
+      "https://biz.heraldcorp.com/article/10968262",
+      "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+     ]
+    },
+    {
+     "sembol": "SMH",
+     "ad": "VanEck Semiconductor (fon)",
+     "tur": "fon",
+     "durum": "Yaklaşık 26 hisse, yıllık gider %0,35. Nvidia ağırlığı ağustosta %22 civarındaydı.",
+     "yukari": "Tek şirket seçmeden sektör yükselişine katılmak.",
+     "asagi": "Yoğunlaşma: ilk 10 hisse fonun yaklaşık %70'i.",
+     "kaynaklar": [
+      "https://www.indmoney.com/blog/us-stocks/semiconductor-etfs-for-your-portfolio"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Gıda üreticileri",
+   "kayitlar": [
+    {
+     "sembol": "ADM",
+     "ad": "Archer-Daniels-Midland",
+     "tur": "hisse",
+     "durum": "3. çeyrek kârı güçlü; 2026 düzeltilmiş hisse başı kâr beklentisini 5,50-5,80 $'a yükseltti. Biyoyakıt ortamı destekliyor.",
+     "yukari": "Biyoyakıt politikasının destekleyici kalması.",
+     "asagi": "Emtia ve politika döngüsüne çok bağlı.",
+     "kaynaklar": [
+      "https://www.morningstar.com/news/business-wire/20261103351692/adm-reports-third-quarter-2026-results"
+     ]
+    },
+    {
+     "sembol": "TSN",
+     "ad": "Tyson Foods",
+     "tur": "hisse",
+     "durum": "Sığır eti bölümü zararda, 2027 mali yılında satışın %3,5-5,5 azalmasını bekliyor. Tavuk ve hazır gıda daha güçlü.",
+     "yukari": "Sığır arzının düzelmesi ve yeniden yapılanmanın işe yaraması.",
+     "asagi": "Sığır kıtlığının uzaması.",
+     "kaynaklar": [
+      "https://www.feedstuffs.com/agribusiness-news/tyson-reports-q4-and-fiscal-2026-results"
+     ]
+    },
+    {
+     "sembol": "GIS",
+     "ad": "General Mills",
+     "tur": "hisse",
+     "durum": "Hisse 2026'da sert düştü. İlk yarıda serbest nakit akışı temettünün biraz altında kaldı; satışlar geriliyor.",
+     "yukari": "Satış hacminin toparlanması.",
+     "asagi": "Temettü kesintisi riski; benzer şirketlerden Campbell's ve Conagra temettü kesti.",
+     "kaynaklar": [
+      "https://finance.yahoo.com/markets/stocks/articles/general-mills-fallen-36-2026-102112349.html"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Arazi fonları (REIT)",
+   "kayitlar": [
+    {
+     "sembol": "LAND",
+     "ad": "Gladstone Land",
+     "tur": "hisse",
+     "durum": "3. çeyrekte ortaklara net kâr hisse başı 0,14 $. Artışın ana nedeni fıstık primi ve yüksek badem-fıstık fiyatı. Borç yaklaşık 493 milyon $, doluluk %97,7.",
+     "yukari": "Ürün fiyatlarının yüksek kalması.",
+     "asagi": "Primin bir kısmı erken kaydedildi ve 2026 fıstık hasadı düşük bekleniyor; bu çeyrek tekrarlanmayabilir.",
+     "kaynaklar": [
+      "https://www.sec.gov/Archives/edgar/data/0001495240/000149524026000029/land_9302026x8kxexhx991.htm"
+     ]
+    },
+    {
+     "sembol": "FPI",
+     "ad": "Farmland Partners",
+     "tur": "hisse",
+     "durum": "3. çeyrekte 15,5 milyon $ net zarar (çoğu Kaliforniya'da 12 milyon $ değer düşüklüğü), gelir %13 düşük, borç 240 milyon $.",
+     "yukari": "Arazi satışlarının defter değerinin üstünde gerçekleşmesi.",
+     "asagi": "Kaliforniya arazilerinde yeni değer düşüklükleri; yıl beklentisi aşağı çekildi.",
+     "kaynaklar": [
+      "https://www.businesswire.com/news/home/20261028520449/en/Farmland-Partners-Inc.-Reports-Third-Quarter-2026-Results"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kriyojenik",
+   "kayitlar": [
+    {
+     "sembol": "CYRX",
+     "ad": "Cryoport",
+     "tur": "hisse",
+     "durum": "Hücre ve gen tedavisi için soğuk zincir. 3. çeyrek geliri 50,2 milyon $ (%14 artış), hâlâ zararda. Nakit ve kısa vadeli yatırım 393 milyon $; aralık 2026 vadeli 186 milyon $ dönüştürülebilir borç vardı.",
+     "yukari": "Müşteri tedavilerinin onay alması ve kârlılığa geçiş.",
+     "asagi": "Onayların gecikmesi. Borcun vadesi sonrası nakit durumu kontrol edilmeli.",
+     "kaynaklar": [
+      "https://www.panabee.com/news/cryoport-earnings-q3-2026",
+      "https://finviz.com/news/417647/cryoport-reports-third-quarter-2026-financial-results"
+     ]
+    },
+    {
+     "sembol": "BKR",
+     "ad": "Baker Hughes",
+     "tur": "hisse",
+     "durum": "Kriyojenik ekipman üreticisi Chart Industries'i 16 Temmuz 2026'da satın aldı; Chart artık ayrı hisse değil. BKR esas olarak enerji hizmetleri ve ekipman şirketi.",
+     "yukari": "LNG ve uzay rampası ekipmanı siparişleri.",
+     "asagi": "Kriyojenik işin payı sınırlı; petrol döngüsüne bağlı.",
+     "kaynaklar": [
+      "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Değerli taş madenleri",
+   "kayitlar": [
+    {
+     "sembol": "LUC",
+     "ad": "Lucara Diamond (Toronto)",
+     "tur": "abd-disi",
+     "durum": "3. çeyrek geliri 61 milyon $ (%19 artış). Ocak 2026'da hisse başı 0,16 C$'dan büyük sermaye artırımı yaptı.",
+     "yukari": "Çok büyük taş bulguları.",
+     "asagi": "Penny hisse, ağır sulandırma, yapay elmas baskısı.",
+     "kaynaklar": [
+      "https://www.thediamondpress.com/post/news-roundup-november-2026",
+      "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/495-tsx/luc/198709-lucara-announces-year-end-2025-results.html"
+     ]
+    },
+    {
+     "sembol": "GEM",
+     "ad": "Gemfields (Londra)",
+     "tur": "abd-disi",
+     "durum": "Zümrüt ve yakut. Kasım zümrüt ihalesinden 35,3 milyon $; 2026 zümrüt ihalesi geliri 91,7 milyon $.",
+     "yukari": "Renkli taş fiyatlarının güçlü kalması.",
+     "asagi": "İhale sonuçlarına ve Zambiya/Mozambik ülke riskine bağlı. Aynı sektörde Petra'nın hisseleri işleme kapalı.",
+     "kaynaklar": [
+      "https://www.thediamondpress.com/post/news-roundup-november-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Tema fonları",
+   "kayitlar": [
+    {
+     "sembol": "UFO",
+     "ad": "Procure Space (fon)",
+     "tur": "fon",
+     "durum": "Uzay fonu, yıllık gider %0,75. En büyük ağırlık SpaceX (ekim sonunda yaklaşık %15).",
+     "yukari": "Uzay sektörünün topluca yükselmesi.",
+     "asagi": "SpaceX'e bağımlılık; gider yüksek.",
+     "kaynaklar": [
+      "https://spacenexus.us/blog/complete-guide-space-etfs-arkx-ufo-ita-2026"
+     ]
+    },
+    {
+     "sembol": "REMX",
+     "ad": "VanEck Rare Earth (fon)",
+     "tur": "fon",
+     "durum": "Nadir ve stratejik metaller fonu, yıllık gider %0,58 (nisan 2026).",
+     "yukari": "Tek madene bağlı kalmadan tema.",
+     "asagi": "Metal fiyatı ve Çin politikasıyla sert dalgalanır.",
+     "kaynaklar": [
+      "https://money.usnews.com/investing/articles/best-thematic-etfs-to-buy"
+     ]
+    },
+    {
+     "sembol": "MOO",
+     "ad": "VanEck Agribusiness (fon)",
+     "tur": "fon",
+     "durum": "Tarım işletmeleri fonu, yıllık gider %0,55 (nisan 2026).",
+     "yukari": "Gıda ve tarım döngüsünün dönmesi.",
+     "asagi": "Emtia döngüsü.",
+     "kaynaklar": [
+      "https://money.usnews.com/investing/articles/best-thematic-etfs-to-buy"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -28,6 +28,11 @@ ama SEC gerçek bir iletişim e-postası ister. Bunu `SEC_EPOSTA` adıyla repo g
 (Settings > Secrets and variables > Actions). Eklenmezse SEC taraması atlanır.
 Sektör yönleri varsayımdır; `veri/gecmis.csv` ileride sınanabilmeleri için birikir.
 
+## RADAR
+
+`radar.json` tema izleme listesidir (metinler elle yazılır, tarihlidir). `radar.py` listedeki ABD
+hisseleri için SEC'ten gelir büyümesi, hisse sayısı artışı ve nakit ölçülerini hesaplar.
+
 ## Eşikler
 
 Dosyanın başındaki sabitlerdir; başlangıç değerleridir, doğrulanmamıştır.
