@@ -1,8 +1,7 @@
 {
- "guncelleme": "2026-12-25T13:50Z",
+ "guncelleme": "2026-12-25T14:20Z",
  "temalar": [
   {
-   "olcum": "2026-12-25T13:11Z",
    "ad": "Petrol arzı / Hürmüz",
    "sektorler": {
     "Energy": "+",
@@ -11,9 +10,31 @@
    },
    "z": -0.62,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Oil Prices Drop 3 % After Trump Confirms No Military",
+     "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
+     "kaynak": "marinelink.com"
+    },
+    {
+     "baslik": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait",
+     "url": "http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait",
+     "kaynak": "iranherald.com"
+    },
+    {
+     "baslik": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+     "url": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
+     "kaynak": "afghanistannews.net"
+    },
+    {
+     "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves, questions American superpower status",
+     "url": "http://www.afghanistannews.net/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+     "kaynak": "afghanistannews.net"
+    }
+   ]
   },
   {
+   "olcum": "2026-12-25T13:50Z",
    "ad": "Gümrük vergisi",
    "sektorler": {
     "Information Technology": "-",
@@ -56,6 +77,7 @@
    "basliklar": []
   },
   {
+   "olcum": "2026-12-25T13:50Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -77,16 +99,6 @@
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "PCE Report Shows Core Inflation At 3-Year High | News Talk 99 . 5 WRNO",
-     "url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-     "kaynak": "wrno.iheart.com"
-    },
-    {
-     "baslik": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3 %",
-     "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-     "kaynak": "sandiegouniontribune.com"
-    },
-    {
      "baslik": "Christmas is costing Americans more, and paying it off could soon get even more expensive",
      "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
      "kaynak": "kmbc.com"
@@ -95,6 +107,16 @@
      "baslik": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty : Fitch",
      "url": "http://www.afghanistannews.net/news/279524248/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
      "kaynak": "afghanistannews.net"
+    },
+    {
+     "baslik": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",
+     "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
+     "kaynak": "aol.com"
+    },
+    {
+     "baslik": "$10, 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin, Gold And Several Big Tech Stocks .",
+     "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+     "kaynak": "ibtimes.com"
     }
    ]
   },
