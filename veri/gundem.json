@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T14:20Z",
+ "guncelleme": "2026-12-26T11:47Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,14 +8,9 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.62,
+   "z": -1.25,
    "seviye": "NORMAL",
    "basliklar": [
-    {
-     "baslik": "Oil Prices Drop 3 % After Trump Confirms No Military",
-     "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
-     "kaynak": "marinelink.com"
-    },
     {
      "baslik": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait",
      "url": "http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait",
@@ -30,39 +25,43 @@
      "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves, questions American superpower status",
      "url": "http://www.afghanistannews.net/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
      "kaynak": "afghanistannews.net"
+    },
+    {
+     "baslik": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced",
+     "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+     "kaynak": "manilatimes.net"
     }
    ]
   },
   {
-   "olcum": "2026-12-25T13:50Z",
    "ad": "Gümrük vergisi",
    "sektorler": {
     "Information Technology": "-",
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.31,
+   "z": 0.47,
    "seviye": "NORMAL",
    "basliklar": [
-    {
-     "baslik": "US and China agree to extend their trade truce for 6 months",
-     "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/",
-     "kaynak": "wsbradio.com"
-    },
-    {
-     "baslik": "Trump extends China trade truce, holding down tariffs",
-     "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
-     "kaynak": "inquisitr.com"
-    },
-    {
-     "baslik": "Trump administration says the US, China have agreed to extend their trade truce",
-     "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
-     "kaynak": "wcvb.com"
-    },
     {
      "baslik": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
      "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
      "kaynak": "toronto.citynews.ca"
+    },
+    {
+     "baslik": "US and China extend trade truce, but tech restrictions could complicate future talks",
+     "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+     "kaynak": "wdsu.com"
+    },
+    {
+     "baslik": "US and China agree to extend their trade truce for 6 months",
+     "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+     "kaynak": "jdnews.com"
+    },
+    {
+     "baslik": "Trump says he will sign a bill curbing China access to advanced US computing chips",
+     "url": "https://isp.netscape.com:443/pf/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
+     "kaynak": "isp.netscape.com"
     }
    ]
   },
@@ -89,6 +88,7 @@
    "basliklar": []
   },
   {
+   "olcum": "2026-12-25T14:20Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
@@ -121,13 +121,12 @@
    ]
   },
   {
-   "olcum": "2026-12-25T12:50Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": -1.16,
+   "z": -0.79,
    "seviye": "NORMAL",
    "basliklar": [
     {
@@ -156,53 +155,53 @@
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3616,
-   "kat": 0.75
+   "gunluk": 3406,
+   "kat": 0.71
   },
   {
    "sembol": "MSFT",
-   "gunluk": 2527,
-   "kat": 0.63
+   "gunluk": 2347,
+   "kat": 0.59
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2192,
-   "kat": 0.76
+   "gunluk": 2102,
+   "kat": 0.73
   },
   {
    "sembol": "NVDA",
-   "gunluk": 4640,
-   "kat": 0.4
+   "gunluk": 4232,
+   "kat": 0.37
   },
   {
    "sembol": "JNJ",
-   "gunluk": 708,
-   "kat": 0.94
-  },
-  {
-   "sembol": "PG",
-   "gunluk": 876,
-   "kat": 0.84
-  },
-  {
-   "sembol": "KO",
-   "gunluk": 1125,
+   "gunluk": 683,
    "kat": 0.92
   },
   {
+   "sembol": "PG",
+   "gunluk": 831,
+   "kat": 0.8
+  },
+  {
+   "sembol": "KO",
+   "gunluk": 1107,
+   "kat": 0.91
+  },
+  {
    "sembol": "CAT",
-   "gunluk": 592,
-   "kat": 0.78
+   "gunluk": 562,
+   "kat": 0.74
   },
   {
    "sembol": "XOM",
-   "gunluk": 696,
-   "kat": 0.83
+   "gunluk": 670,
+   "kat": 0.8
   },
   {
    "sembol": "COST",
-   "gunluk": 1970,
-   "kat": 0.98
+   "gunluk": 1861,
+   "kat": 0.93
   }
  ],
  "etkiler": [
