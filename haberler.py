@@ -17,7 +17,6 @@ AKISLAR = {
     "CNBC Ekonomi": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
     "MarketWatch": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
     "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
-    "Fed": "https://www.federalreserve.gov/feeds/press_all.xml",
 }
 # adlar gundem.py icindeki TEMALAR ile ayni
 KELIMELER = {
