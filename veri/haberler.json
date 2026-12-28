@@ -1,11 +1,10 @@
 {
- "guncelleme": "2026-12-28T08:14Z",
+ "guncelleme": "2026-12-28T08:16Z",
  "durum": {
   "CNBC": 15,
   "CNBC Ekonomi": 2,
   "MarketWatch": 10,
-  "BBC Business": 16,
-  "Fed": "hata: HTTP Error 404: Not Found"
+  "BBC Business": 16
  },
  "haberler": [
   {
