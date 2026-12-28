@@ -1,7 +1,8 @@
 {
- "guncelleme": "2026-12-28T08:15Z",
+ "guncelleme": "2026-12-28T08:51Z",
  "temalar": [
   {
+   "olcum": "2026-12-28T08:15Z",
    "ad": "Petrol arzı / Hürmüz",
    "sektorler": {
     "Energy": "+",
@@ -19,30 +20,9 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.27,
+   "z": -0.24,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "Trump declines to sign unnecessary chip bill, citing tariffs and existing authority",
-     "url": "https://www.oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority/",
-     "kaynak": "oann.com"
-    },
-    {
-     "baslik": "Water tariffs to increase by up to 25 %: What awaits Jordanians in 2027 ? | Business",
-     "url": "http://en.ammonnews.net/article/98573",
-     "kaynak": "en.ammonnews.net"
-    },
-    {
-     "baslik": "Whitmer : Trump Chaotic Tariff Making Republicans Unelectable",
-     "url": "https://www.breitbart.com/clips/2026/12/27/whitmer-trumps-chaotic-tariffs-making-republicans-unelectable/",
-     "kaynak": "breitbart.com"
-    },
-    {
-     "baslik": "Carney goes around the world signing trade deals . But that not enough",
-     "url": "https://www.theglobeandmail.com/business/commentary/article-carney-goes-around-the-world-signing-trade-deals-but-thats-not-enough/",
-     "kaynak": "theglobeandmail.com"
-    }
-   ]
+   "basliklar": []
   },
   {
    "olcum": "2026-12-25T12:50Z",
@@ -55,6 +35,7 @@
    "basliklar": []
   },
   {
+   "olcum": "2026-12-28T08:15Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -104,7 +85,7 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": 0.16,
+   "z": 0.18,
    "seviye": "NORMAL",
    "basliklar": [
     {
