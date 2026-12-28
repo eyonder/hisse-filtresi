@@ -1,17 +1,37 @@
 {
- "guncelleme": "2026-12-28T08:51Z",
+ "guncelleme": "2026-12-28T14:33Z",
  "temalar": [
   {
-   "olcum": "2026-12-28T08:15Z",
    "ad": "Petrol arzı / Hürmüz",
    "sektorler": {
     "Energy": "+",
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -1.25,
+   "z": -1.2,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+     "kaynak": "oilprice.com"
+    },
+    {
+     "baslik": "Brent Holds Near $91 Per Barrel Amid Strait Of Hormuz Tanker Attacks, Escalating US-Iran Tensions",
+     "url": "https://www.freepressjournal.in/business/brent-holds-near-91-per-barrel-amid-strait-of-hormuz-tanker-attacks-escalating-us-iran-tensions",
+     "kaynak": "freepressjournal.in"
+    },
+    {
+     "baslik": "Iran Steps Up Attacks on Ships in the Middle East",
+     "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+     "kaynak": "oilprice.com"
+    },
+    {
+     "baslik": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+     "kaynak": "gcaptain.com"
+    }
+   ]
   },
   {
    "ad": "Gümrük vergisi",
@@ -20,18 +40,17 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.24,
+   "z": -0.2,
    "seviye": "NORMAL",
    "basliklar": []
   },
   {
-   "olcum": "2026-12-25T12:50Z",
    "ad": "Çip ihracat kısıtı",
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": 0.77,
-   "seviye": "NORMAL",
+   "z": 1.14,
+   "seviye": "ARTIYOR",
    "basliklar": []
   },
   {
@@ -47,35 +66,34 @@
    "basliklar": []
   },
   {
-   "olcum": "2026-12-25T14:20Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
     "Communication Services": "?",
     "Industrials": "?"
    },
-   "z": 0.08,
+   "z": -0.36,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "Christmas is costing Americans more, and paying it off could soon get even more expensive",
-     "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
-     "kaynak": "kmbc.com"
+     "baslik": "Trump Names Federal Reserve as America Biggest Enemy",
+     "url": "https://www.thedailybeast.com/trump-names-federal-reserve-as-americas-biggest-enemy",
+     "kaynak": "thedailybeast.com"
     },
     {
-     "baslik": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty : Fitch",
-     "url": "http://www.afghanistannews.net/news/279524248/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
-     "kaynak": "afghanistannews.net"
+     "baslik": "Trump Says Fed Is the Most Dangerous Enemy of the U . S .",
+     "url": "https://politicalwire.com/2026/12/27/trump-says-fed-is-the-most-dangerous-enemy-of-the-u-s/",
+     "kaynak": "politicalwire.com"
     },
     {
-     "baslik": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",
-     "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
-     "kaynak": "aol.com"
+     "baslik": "Trump calls Fed U biggest and most dangerous enemy over interest rates",
+     "url": "https://aa.com.tr/en/economy/trump-calls-fed-us-biggest-and-most-dangerous-enemy-over-interest-rates/4172999",
+     "kaynak": "aa.com.tr"
     },
     {
-     "baslik": "$10, 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin, Gold And Several Big Tech Stocks .",
-     "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-     "kaynak": "ibtimes.com"
+     "baslik": "Trump says US Federal Reserve more dangerou enemy than China or Russia | Business and Economy",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
+     "kaynak": "aljazeera.com"
     }
    ]
   },
@@ -85,30 +103,9 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": 0.18,
+   "z": 0.14,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "Climate extremes are new normal, warns National Trust in wake of 2026 weather events",
-     "url": "https://www.aol.co.uk/articles/climate-extremes-normal-warns-national-070100000.html",
-     "kaynak": "aol.co.uk"
-    },
-    {
-     "baslik": "Blind mystic Baba Vanga predictions for 2027 | News Weird",
-     "url": "https://metro.co.uk/2026/12/27/blind-mystic-baba-vangas-predictions-2027-29851972/",
-     "kaynak": "metro.co.uk"
-    },
-    {
-     "baslik": "El Niño Global Toll : Floods Force Evacuations as Extreme Heat Claims Lives – Sri Lanka Guardian",
-     "url": "https://slguardian.org/el-ninos-global-toll-floods-force-evacuations-as-extreme-heat-claims-lives/",
-     "kaynak": "slguardian.org"
-    },
-    {
-     "baslik": "CPI ( M ) wants T . N . govt . to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
-     "kaynak": "thehindu.com"
-    }
-   ]
+   "basliklar": []
   }
  ],
  "ilgi": [
@@ -168,6 +165,11 @@
    "sembol": "NVDA",
    "temalar": [
     {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -178,6 +180,11 @@
    "sembol": "CRM",
    "temalar": [
     {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -187,6 +194,11 @@
   {
    "sembol": "AAPL",
    "temalar": [
+    {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -202,6 +214,11 @@
    "sembol": "CSCO",
    "temalar": [
     {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -211,6 +228,11 @@
   {
    "sembol": "MSFT",
    "temalar": [
+    {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -285,6 +307,11 @@
   {
    "sembol": "IBM",
    "temalar": [
+    {
+     "tema": "Çip ihracat kısıtı",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
