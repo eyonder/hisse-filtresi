@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T11:47Z",
+ "guncelleme": "2026-12-28T08:15Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -10,28 +10,7 @@
    },
    "z": -1.25,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait",
-     "url": "http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait",
-     "kaynak": "iranherald.com"
-    },
-    {
-     "baslik": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
-     "url": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
-     "kaynak": "afghanistannews.net"
-    },
-    {
-     "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves, questions American superpower status",
-     "url": "http://www.afghanistannews.net/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
-     "kaynak": "afghanistannews.net"
-    },
-    {
-     "baslik": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced",
-     "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
-     "kaynak": "manilatimes.net"
-    }
-   ]
+   "basliklar": []
   },
   {
    "ad": "Gümrük vergisi",
@@ -40,28 +19,28 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 0.47,
+   "z": -0.27,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
-     "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/",
-     "kaynak": "toronto.citynews.ca"
+     "baslik": "Trump declines to sign unnecessary chip bill, citing tariffs and existing authority",
+     "url": "https://www.oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority/",
+     "kaynak": "oann.com"
     },
     {
-     "baslik": "US and China extend trade truce, but tech restrictions could complicate future talks",
-     "url": "https://www.wdsu.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
-     "kaynak": "wdsu.com"
+     "baslik": "Water tariffs to increase by up to 25 %: What awaits Jordanians in 2027 ? | Business",
+     "url": "http://en.ammonnews.net/article/98573",
+     "kaynak": "en.ammonnews.net"
     },
     {
-     "baslik": "US and China agree to extend their trade truce for 6 months",
-     "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
-     "kaynak": "jdnews.com"
+     "baslik": "Whitmer : Trump Chaotic Tariff Making Republicans Unelectable",
+     "url": "https://www.breitbart.com/clips/2026/12/27/whitmer-trumps-chaotic-tariffs-making-republicans-unelectable/",
+     "kaynak": "breitbart.com"
     },
     {
-     "baslik": "Trump says he will sign a bill curbing China access to advanced US computing chips",
-     "url": "https://isp.netscape.com:443/pf/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
-     "kaynak": "isp.netscape.com"
+     "baslik": "Carney goes around the world signing trade deals . But that not enough",
+     "url": "https://www.theglobeandmail.com/business/commentary/article-carney-goes-around-the-world-signing-trade-deals-but-thats-not-enough/",
+     "kaynak": "theglobeandmail.com"
     }
    ]
   },
@@ -76,15 +55,14 @@
    "basliklar": []
   },
   {
-   "olcum": "2026-12-25T13:50Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
     "Information Technology": "-",
     "Industrials": "?"
    },
-   "z": 0.47,
-   "seviye": "NORMAL",
+   "z": 2.35,
+   "seviye": "YUKSEK",
    "basliklar": []
   },
   {
@@ -126,28 +104,28 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": -0.79,
+   "z": 0.16,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "Mallikarjun Kharge to inaugurate mass wedding event today",
-     "url": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-to-inaugurate-mass-wedding-event-today/article71852684.ece",
+     "baslik": "Climate extremes are new normal, warns National Trust in wake of 2026 weather events",
+     "url": "https://www.aol.co.uk/articles/climate-extremes-normal-warns-national-070100000.html",
+     "kaynak": "aol.co.uk"
+    },
+    {
+     "baslik": "Blind mystic Baba Vanga predictions for 2027 | News Weird",
+     "url": "https://metro.co.uk/2026/12/27/blind-mystic-baba-vangas-predictions-2027-29851972/",
+     "kaynak": "metro.co.uk"
+    },
+    {
+     "baslik": "El Niño Global Toll : Floods Force Evacuations as Extreme Heat Claims Lives – Sri Lanka Guardian",
+     "url": "https://slguardian.org/el-ninos-global-toll-floods-force-evacuations-as-extreme-heat-claims-lives/",
+     "kaynak": "slguardian.org"
+    },
+    {
+     "baslik": "CPI ( M ) wants T . N . govt . to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
      "kaynak": "thehindu.com"
-    },
-    {
-     "baslik": "Bank of Maharashtra Donates ₹11 Crore to Maharashtra CM Relief Fund for Drought Mitigation",
-     "url": "https://www.oneindia.com/press-release/bank-of-maharashtra-donates-11-crore-to-maharashtra-cm-relief-fund-for-drought-mitigation-8299325.html",
-     "kaynak": "oneindia.com"
-    },
-    {
-     "baslik": "Karnataka Sanctions 5, 600 Borewells For SC / ST Farmers For Summer",
-     "url": "https://www.oneindia.com/bengaluru/karnataka-sanctions-5-600-borewells-for-sc-st-farmers-for-summer-8299017.html",
-     "kaynak": "oneindia.com"
-    },
-    {
-     "baslik": "Have yourself a merry little water crisis : Power trip hits Joburg supply again – news24",
-     "url": "https://www.news24.com/southafrica/news/have-yourself-a-merry-little-water-crisis-power-trip-hits-joburgs-supply-again-20261224/",
-     "kaynak": "news24.com"
     }
    ]
   }
@@ -155,67 +133,85 @@
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3406,
-   "kat": 0.71
+   "gunluk": 3299,
+   "kat": 0.69
   },
   {
    "sembol": "MSFT",
-   "gunluk": 2347,
-   "kat": 0.59
+   "gunluk": 2168,
+   "kat": 0.55
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2102,
-   "kat": 0.73
+   "gunluk": 2012,
+   "kat": 0.72
   },
   {
    "sembol": "NVDA",
-   "gunluk": 4232,
-   "kat": 0.37
+   "gunluk": 3133,
+   "kat": 0.27
   },
   {
    "sembol": "JNJ",
-   "gunluk": 683,
-   "kat": 0.92
+   "gunluk": 583,
+   "kat": 0.78
   },
   {
    "sembol": "PG",
-   "gunluk": 831,
-   "kat": 0.8
+   "gunluk": 864,
+   "kat": 0.84
   },
   {
    "sembol": "KO",
-   "gunluk": 1107,
-   "kat": 0.91
+   "gunluk": 1087,
+   "kat": 0.9
   },
   {
    "sembol": "CAT",
-   "gunluk": 562,
+   "gunluk": 555,
    "kat": 0.74
   },
   {
    "sembol": "XOM",
-   "gunluk": 670,
+   "gunluk": 660,
    "kat": 0.8
   },
   {
    "sembol": "COST",
-   "gunluk": 1861,
-   "kat": 0.93
+   "gunluk": 1884,
+   "kat": 0.94
   }
  ],
  "etkiler": [
   {
    "sembol": "NVDA",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "CRM",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "AAPL",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "JNJ",
@@ -223,11 +219,23 @@
   },
   {
    "sembol": "CSCO",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "MSFT",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "MRK",
@@ -243,11 +251,23 @@
   },
   {
    "sembol": "CAT",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "?",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "CVX",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "+",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "HD",
@@ -255,11 +275,23 @@
   },
   {
    "sembol": "XOM",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "+",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "MMM",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "?",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "MCD",
@@ -271,11 +303,23 @@
   },
   {
    "sembol": "IBM",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "HON",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "?",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "SHW",
@@ -311,7 +355,13 @@
   },
   {
    "sembol": "BA",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Askeri gerilim",
+     "yon": "?",
+     "seviye": "YUKSEK"
+    }
+   ]
   },
   {
    "sembol": "AXP",
