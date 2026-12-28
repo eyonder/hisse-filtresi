@@ -1,26 +1,28 @@
 {
- "guncelleme": "2026-12-28T08:16Z",
+ "guncelleme": "2026-12-28T08:35Z",
  "durum": {
   "CNBC": 15,
   "CNBC Ekonomi": 2,
   "MarketWatch": 10,
-  "BBC Business": 16
+  "BBC Business": 15
  },
  "haberler": [
+  {
+   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-28T08:29Z",
+   "konular": [
+    "Çip ihracat kısıtı"
+   ]
+  },
   {
    "baslik": "Trump says U.S. launched a ‘precision strike’ against Cuba",
    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
    "kaynak": "CNBC",
    "zaman": "2026-12-28T08:06Z",
-   "konular": []
-  },
-  {
-   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-28T07:07Z",
    "konular": [
-    "Çip ihracat kısıtı"
+    "Askeri gerilim"
    ]
   },
   {
