@@ -50,6 +50,7 @@
   [data-bilgi] { cursor:help; }
   th[data-bilgi], h2[data-bilgi], .ad[data-bilgi], label[data-bilgi] > span:first-child { text-decoration:underline dotted; text-underline-offset:3px; }
   nav button[data-bilgi] { cursor:pointer; }
+  #gundem > button { font:inherit; min-height:44px; padding:4px 14px; margin:8px 0; background:var(--zemin); color:var(--amber); border:1px solid var(--cizgi); cursor:pointer; }
   #balon { position:fixed; z-index:10; max-width:min(340px, calc(100vw - 16px)); background:var(--zemin); color:var(--amber); border:2px solid var(--amber); padding:8px 10px; font-size:19px; white-space:pre-line; pointer-events:none; }
   fieldset { border:1px solid var(--cizgi); background:var(--panel); margin:0 0 12px; padding:8px 14px; }
   legend { padding:0 6px; }
@@ -102,6 +103,9 @@
 </section>
 
 <section id="gundem" role="tabpanel" aria-labelledby="s3" hidden>
+  <h2 data-bilgi="Yayıncıların kendi akışlarından son 3 günün başlıkları, yaklaşık 2 saatte bir yenilenir. Konu etiketi yalnız kelime eşleşmesidir.&#10;Kaynak: CNBC, MarketWatch, BBC, Fed (RSS).">Son haberler</h2>
+  <p id="haberOzet">Yükleniyor…</p><ul id="haberler"></ul>
+  <h2 data-bilgi="Altı konunun haberlerdeki payı, 3 aylık olağanla karşılaştırılır. Günde bir ölçülür.&#10;Kaynak: GDELT.">Konu yoğunluğu</h2>
   <p id="gundemOzet">Yükleniyor…</p>
   <p class="soluk">Yoğunluk, bir konunun son 3 gündeki haber payının önceki 3 aya göre ne kadar arttığıdır. Haberin doğru veya iyi olduğunu göstermez. Sektör yönleri ölçülmüş etki değil, varsayımdır.</p>
   <div id="temaGovde"></div>
@@ -269,8 +273,24 @@ const makroHazir = al("veri/makro.json", "json").then(v => {
 const SEKTOR = {"Energy":"Enerji", "Industrials":"Sanayi", "Consumer Staples":"Temel tüketim", "Information Technology":"Teknoloji", "Communication Services":"İletişim", "Health Care":"Sağlık"};
 const YON = {"+":["olumlu","iyi"], "-":["olumsuz","kotu"], "?":["belirsiz","soluk"]};
 const SEV = {YUKSEK:["YÜKSEK","kotu"], ARTIYOR:["ARTIYOR",""], NORMAL:["NORMAL","soluk"]};
-al("veri/gundem.json", "json").then(v => {
-  $("gundemOzet").textContent = "Son güncelleme: " + an(v.guncelleme);
+const saatOnce = t => Math.round((Date.now() - new Date(t.replace("Z", ":00Z"))) / 36e5);
+function baglanti(h) {
+  const a = el("a", h.baslik); a.href = h.url; a.target = "_blank"; a.rel = "noopener noreferrer"; return a;
+}
+const haberHazir = al("veri/haberler.json", "json").then(v => {
+  const eski = saatOnce(v.guncelleme);
+  $("haberOzet").textContent = `Son kontrol: ${an(v.guncelleme)}.` + (eski > 8 ? ` ${eski} saattir yenilenmedi.` : "") + " Başlıklar İngilizce.";
+  if (eski > 8) $("haberOzet").className = "kotu";
+  const ciz = adet => { $("haberler").replaceChildren(...v.haberler.slice(0, adet).map(h => { const l = el("li"); if (/^https:\/\//.test(h.url)) l.append(baglanti(h), el("span", ` ${h.kaynak}, ${an(h.zaman)}${h.konular.length ? " [" + h.konular.join(", ") + "]" : ""}`, "soluk")); return l; })); };
+  ciz(12);
+  if (v.haberler.length > 12) { const d = el("button", `Tümünü göster (${v.haberler.length})`); d.onclick = () => { ciz(v.haberler.length); d.remove(); }; $("haberler").after(d); }
+  return v.haberler;
+}).catch(() => { $("haberOzet").textContent = "Haber akışı henüz yok."; return []; });
+
+Promise.all([al("veri/gundem.json", "json"), haberHazir]).then(([v, haberler]) => {
+  const eski = saatOnce(v.guncelleme);
+  $("gundemOzet").textContent = "Son ölçüm: " + an(v.guncelleme) + (eski > 30 ? ` (${eski} saat önce, güncel değil).` : "");
+  if (eski > 30) $("gundemOzet").className = "kotu";
   for (const t of v.temalar) {
     const k = el("div", null, "kutu"), b = el("div", null, "baslik"), adi = el("span", t.ad, "ad"); adi.tabIndex = 0;
     adi.dataset.bilgi = "Bu konunun haberlerdeki payı. Sayı, olağandan kaç standart sapma uzakta olduğunu gösterir; 1 üstü artıyor, 2 üstü yüksek.\nKaynak: GDELT haber veritabanı."; b.append(adi);
@@ -280,6 +300,7 @@ al("veri/gundem.json", "json").then(v => {
       if (t.olcum) k.append(el("div", "Son ölçüm: " + an(t.olcum), "soluk"));
       const s = el("div", "Varsayım: ", "soluk");
       Object.entries(t.sektorler).forEach(([a, y], i) => s.append(i ? ", " : "", (SEKTOR[a] || a) + " ", el("span", YON[y][0], YON[y][1]))); k.append(s);
+      if (!t.basliklar.length) t.basliklar = haberler.filter(h => h.konular.includes(t.ad)).slice(0, 4);
       if (t.basliklar.length) { const u = el("ul"); for (const h of t.basliklar) { if (!/^https?:\/\//.test(h.url)) continue;
         const a = el("a", h.baslik); a.href = h.url; a.target = "_blank"; a.rel = "noopener noreferrer"; const l = el("li"); l.append(a, el("span", " " + h.kaynak, "soluk")); u.append(l); } k.append(u); }
     }

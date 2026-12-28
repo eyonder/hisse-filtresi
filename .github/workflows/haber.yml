@@ -1,0 +1,28 @@
+name: Haberleri guncelle
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # iki saatte bir (GitHub gecikebilir)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["haberler.py", ".github/workflows/haber.yml"]
+permissions:
+  contents: write
+concurrency: haber
+jobs:
+  haber:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 test_haberler.py
+      - run: python3 haberler.py
+      - name: Kaydet ve yayinla
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri/haberler.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Haber guncellemesi $(date -u +%FT%H:%MZ)"
+          git pull --rebase origin main
+          git push

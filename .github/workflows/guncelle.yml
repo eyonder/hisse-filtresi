@@ -19,7 +19,7 @@ jobs:
       ILETISIM: ${{ github.repository_owner }}@users.noreply.github.com
     steps:
       - uses: actions/checkout@v4
-      - run: python3 test_filtre.py && python3 test_gundem.py && python3 test_radar.py && python3 test_piyasa.py
+      - run: python3 test_filtre.py && python3 test_gundem.py && python3 test_radar.py && python3 test_piyasa.py && python3 test_haberler.py
       # SEC gercek bir iletisim e-postasi ister: Settings > Secrets > SEC_EPOSTA
       - name: SEC taramasi
         if: ${{ env.SEC_EPOSTA != '' }}

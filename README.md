@@ -39,6 +39,11 @@ hisseleri için SEC'ten gelir büyümesi, hisse sayısı artışı ve nakit öl�
 `veri/risk.json` dosyasına yazar (ham fiyat yayınlanmaz). Anahtar yoksa SEPET ekranı
 hisse oynaklığını varsayım olarak gösterir.
 
+## Haberler
+
+`haberler.py` yayıncı RSS akışlarından son başlıkları `veri/haberler.json` dosyasına yazar
+(`.github/workflows/haber.yml`, iki saatte bir). Akışlar kişisel okuma içindir.
+
 ## Eşikler
 
 Dosyanın başındaki sabitlerdir; başlangıç değerleridir, doğrulanmamıştır.
