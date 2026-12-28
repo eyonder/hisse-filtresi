@@ -12,4 +12,7 @@ s = h.ayikla(xml, "X", simdi)
 assert [x["baslik"] for x in s] == ["Oil jumps as Fed meets", "Toward a softer landing"], s
 assert s[0]["konular"] == ["Petrol arzı / Hürmüz", "Fed ve faiz"] and s[1]["konular"] == [], s
 assert len(h.birlestir([s, s])) == 2
+ask = h.KELIMELER["Askeri gerilim"]
+assert h.re.search(ask, "U.S. launched a ‘precision strike’ against Cuba", h.re.I)
+assert not h.re.search(ask, "Rail workers vote to strike", h.re.I)
 print("haber testleri gecti")

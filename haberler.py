@@ -23,7 +23,7 @@ KELIMELER = {
     "Petrol arzı / Hürmüz": r"\b(oil|opec|crude|hormuz)\b",
     "Gümrük vergisi": r"\b(tariffs?|trade war|trade truce)\b",
     "Çip ihracat kısıtı": r"\b(chips?|semiconductors?|export controls?)\b",
-    "Askeri gerilim": r"\b(military|missiles?|airstrikes?|invasion|war)\b",
+    "Askeri gerilim": r"\b(military|missiles?|airstrikes?|(precision|drone|air) strikes?|strikes? (on|against)|troops|invasion|war)\b",
     "Fed ve faiz": r"\b(fed|federal reserve|interest rates?|inflation|fomc)\b",
     "Aşırı hava": r"\b(hurricane|drought|heatwave|flood(s|ing)?|storm)\b",
 }
