@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T14:33Z",
+ "guncelleme": "2026-12-29T13:42Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,7 +8,7 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -1.2,
+   "z": -0.19,
    "seviye": "NORMAL",
    "basliklar": [
     {
@@ -22,18 +22,19 @@
      "kaynak": "freepressjournal.in"
     },
     {
-     "baslik": "Iran Steps Up Attacks on Ships in the Middle East",
-     "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+     "baslik": "Why Iraq Wont Leave OPEC in 2027",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
      "kaynak": "oilprice.com"
     },
     {
-     "baslik": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
-     "kaynak": "gcaptain.com"
+     "baslik": "Iran reports three tankers hit naval mines in Strait of Hormuz",
+     "url": "https://www.trend.az/iran/4262440.html",
+     "kaynak": "trend.az"
     }
    ]
   },
   {
+   "olcum": "2026-12-28T14:33Z",
    "ad": "Gümrük vergisi",
    "sektorler": {
     "Information Technology": "-",
@@ -49,23 +50,44 @@
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": 1.14,
+   "z": 1.11,
    "seviye": "ARTIYOR",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "China potential rare earth retaliation threatens Korea chip industry",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry",
+     "kaynak": "koreatimes.co.kr"
+    },
+    {
+     "baslik": "Trump Refused To Sign AI Chip Export Bill . But Nvidia Blackwell Chip Sales To China Still Face a Ban From Jan . 1 .",
+     "url": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334",
+     "kaynak": "ibtimes.com"
+    },
+    {
+     "baslik": "Trump says he will let US chip export controls bill become law without his signature",
+     "url": "https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806",
+     "kaynak": "aa.com.tr"
+    },
+    {
+     "baslik": "Donald Trump says he wont sign or veto new AI chip restrictions on China, but it set to become law anyway bundled AI legislation will pass in 2027 with veto-proof majority",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+     "kaynak": "tomshardware.com"
+    }
+   ]
   },
   {
-   "olcum": "2026-12-28T08:15Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
     "Information Technology": "-",
     "Industrials": "?"
    },
-   "z": 2.35,
+   "z": 8.1,
    "seviye": "YUKSEK",
    "basliklar": []
   },
   {
+   "olcum": "2026-12-28T14:33Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
@@ -98,6 +120,7 @@
    ]
   },
   {
+   "olcum": "2026-12-28T14:33Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
@@ -111,53 +134,53 @@
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3299,
-   "kat": 0.69
+   "gunluk": 3323,
+   "kat": 0.7
   },
   {
    "sembol": "MSFT",
-   "gunluk": 2168,
-   "kat": 0.55
+   "gunluk": 2244,
+   "kat": 0.57
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2012,
-   "kat": 0.72
+   "gunluk": 2061,
+   "kat": 0.73
   },
   {
    "sembol": "NVDA",
-   "gunluk": 3133,
-   "kat": 0.27
+   "gunluk": 3052,
+   "kat": 0.26
   },
   {
    "sembol": "JNJ",
-   "gunluk": 583,
+   "gunluk": 578,
    "kat": 0.78
   },
   {
    "sembol": "PG",
-   "gunluk": 864,
-   "kat": 0.84
+   "gunluk": 893,
+   "kat": 0.87
   },
   {
    "sembol": "KO",
-   "gunluk": 1087,
+   "gunluk": 1084,
    "kat": 0.9
   },
   {
    "sembol": "CAT",
-   "gunluk": 555,
-   "kat": 0.74
+   "gunluk": 573,
+   "kat": 0.76
   },
   {
    "sembol": "XOM",
-   "gunluk": 660,
-   "kat": 0.8
+   "gunluk": 709,
+   "kat": 0.87
   },
   {
    "sembol": "COST",
-   "gunluk": 1884,
-   "kat": 0.94
+   "gunluk": 1904,
+   "kat": 0.95
   }
  ],
  "etkiler": [
