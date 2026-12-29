@@ -1,120 +1,158 @@
 {
- "guncelleme": "2026-12-29T12:37Z",
+ "guncelleme": "2026-12-29T21:14Z",
  "durum": {
-  "CNBC": 22,
+  "CNBC": 28,
   "CNBC Ekonomi": 2,
   "MarketWatch": 10,
-  "BBC Business": 15
+  "BBC Business": 13
  },
  "haberler": [
   {
-   "baslik": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-   "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T12:30Z",
-   "konular": []
-  },
-  {
-   "baslik": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T12:30Z",
-   "konular": []
-  },
-  {
-   "baslik": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-   "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T12:28Z",
-   "konular": []
-  },
-  {
-   "baslik": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
    "kaynak": "CNBC",
-   "zaman": "2026-12-29T12:03Z",
+   "zaman": "2026-12-29T21:08Z",
    "konular": []
   },
   {
-   "baslik": "The race to build self-improving AI has an unconventional contender",
-   "url": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+   "baslik": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T12:00Z",
+   "zaman": "2026-12-29T19:41Z",
    "konular": []
   },
   {
-   "baslik": "Discounter retailer Poundstretcher on brink of administration",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-29T11:59Z",
-   "konular": []
-  },
-  {
-   "baslik": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "baslik": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T11:30Z",
+   "zaman": "2026-12-29T19:33Z",
    "konular": []
   },
   {
-   "baslik": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "baslik": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
    "kaynak": "CNBC",
-   "zaman": "2026-12-29T11:19Z",
+   "zaman": "2026-12-29T19:27Z",
    "konular": []
   },
   {
-   "baslik": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+   "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T19:01Z",
+   "konular": []
+  },
+  {
+   "baslik": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T18:43Z",
+   "konular": []
+  },
+  {
+   "baslik": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T18:28Z",
+   "konular": []
+  },
+  {
+   "baslik": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T18:05Z",
+   "konular": []
+  },
+  {
+   "baslik": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T17:56Z",
+   "konular": []
+  },
+  {
+   "baslik": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T17:52Z",
+   "konular": []
+  },
+  {
+   "baslik": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T11:15Z",
+   "zaman": "2026-12-29T17:30Z",
    "konular": []
   },
   {
-   "baslik": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "baslik": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T11:15Z",
+   "zaman": "2026-12-29T17:26Z",
    "konular": []
   },
   {
-   "baslik": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T10:23Z",
-   "konular": [
-    "Askeri gerilim"
-   ]
-  },
-  {
-   "baslik": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
-   "url": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
+   "baslik": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T10:03Z",
+   "zaman": "2026-12-29T17:04Z",
    "konular": []
   },
   {
-   "baslik": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
-   "url": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
+   "baslik": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+   "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T16:56Z",
+   "konular": []
+  },
+  {
+   "baslik": "Amazon shares are doing something unusual",
+   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T16:55Z",
+   "konular": []
+  },
+  {
+   "baslik": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T10:01Z",
+   "zaman": "2026-12-29T16:35Z",
    "konular": []
   },
   {
-   "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T09:55Z",
+   "baslik": "Discount retailer Poundstretcher on brink of administration",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-29T16:18Z",
    "konular": []
   },
   {
-   "baslik": "Treasury yields rise as investors await Fed Minutes",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "baslik": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T16:12Z",
+   "konular": []
+  },
+  {
+   "baslik": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
    "kaynak": "CNBC",
-   "zaman": "2026-12-29T09:23Z",
-   "konular": [
-    "Fed ve faiz"
-   ]
+   "zaman": "2026-12-29T14:51Z",
+   "konular": []
+  },
+  {
+   "baslik": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T14:12Z",
+   "konular": []
+  },
+  {
+   "baslik": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T14:03Z",
+   "konular": []
   },
   {
    "baslik": "Man who sofa surfed for two years calls for housing action",
@@ -128,53 +166,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
    "kaynak": "BBC Business",
    "zaman": "2026-12-29T06:28Z",
-   "konular": []
-  },
-  {
-   "baslik": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T05:17Z",
-   "konular": [
-    "Petrol arzı / Hürmüz"
-   ]
-  },
-  {
-   "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T04:42Z",
-   "konular": [
-    "Gümrük vergisi",
-    "Çip ihracat kısıtı"
-   ]
-  },
-  {
-   "baslik": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T04:25Z",
-   "konular": []
-  },
-  {
-   "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T22:02Z",
-   "konular": []
-  },
-  {
-   "baslik": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T20:02Z",
-   "konular": []
-  },
-  {
-   "baslik": "The housing market is still struggling, but prices keep rising. Here's why",
-   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T19:56Z",
    "konular": []
   },
   {
