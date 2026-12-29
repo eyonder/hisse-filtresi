@@ -1,33 +1,123 @@
 {
- "guncelleme": "2026-12-28T19:13Z",
+ "guncelleme": "2026-12-29T02:59Z",
  "durum": {
-  "CNBC": 20,
+  "CNBC": 23,
   "CNBC Ekonomi": 2,
   "MarketWatch": 10,
   "BBC Business": 14
  },
  "haberler": [
   {
-   "baslik": "This map shows why the strike on Cuba is rattling the natural-gas market",
-   "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T02:47Z",
+   "konular": []
+  },
+  {
+   "baslik": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T19:10Z",
-   "konular": [
-    "Askeri gerilim"
-   ]
+   "zaman": "2026-12-29T02:39Z",
+   "konular": []
+  },
+  {
+   "baslik": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T01:30Z",
+   "konular": []
   },
   {
    "baslik": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T19:00Z",
+   "zaman": "2026-12-29T01:15Z",
+   "konular": []
+  },
+  {
+   "baslik": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T01:13Z",
+   "konular": []
+  },
+  {
+   "baslik": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-29T00:50Z",
+   "konular": []
+  },
+  {
+   "baslik": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T00:21Z",
+   "konular": [
+    "Askeri gerilim"
+   ]
+  },
+  {
+   "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-28T22:02Z",
+   "konular": []
+  },
+  {
+   "baslik": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-28T20:59Z",
+   "konular": [
+    "Fed ve faiz"
+   ]
+  },
+  {
+   "baslik": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-28T20:55Z",
+   "konular": []
+  },
+  {
+   "baslik": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-28T20:02Z",
    "konular": []
   },
   {
    "baslik": "The housing market is still struggling, but prices keep rising. Here's why",
    "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
    "kaynak": "CNBC",
-   "zaman": "2026-12-28T18:35Z",
+   "zaman": "2026-12-28T19:56Z",
+   "konular": []
+  },
+  {
+   "baslik": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-28T19:49Z",
+   "konular": [
+    "Askeri gerilim"
+   ]
+  },
+  {
+   "baslik": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-28T19:31Z",
+   "konular": [
+    "Çip ihracat kısıtı"
+   ]
+  },
+  {
+   "baslik": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-28T19:15Z",
    "konular": []
   },
   {
@@ -38,13 +128,6 @@
    "konular": [
     "Çip ihracat kısıtı"
    ]
-  },
-  {
-   "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T18:11Z",
-   "konular": []
   },
   {
    "baslik": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -70,94 +153,11 @@
    "konular": []
   },
   {
-   "baslik": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T17:06Z",
-   "konular": []
-  },
-  {
    "baslik": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
    "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
    "kaynak": "CNBC",
    "zaman": "2026-12-28T16:59Z",
    "konular": []
-  },
-  {
-   "baslik": "The retirement cost families aren’t talking about",
-   "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T16:55Z",
-   "konular": []
-  },
-  {
-   "baslik": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T16:54Z",
-   "konular": [
-    "Çip ihracat kısıtı"
-   ]
-  },
-  {
-   "baslik": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T16:52Z",
-   "konular": []
-  },
-  {
-   "baslik": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T15:58Z",
-   "konular": []
-  },
-  {
-   "baslik": "Markets face two new threats as a wild year draws to a close",
-   "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T15:39Z",
-   "konular": []
-  },
-  {
-   "baslik": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-   "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T15:23Z",
-   "konular": []
-  },
-  {
-   "baslik": "Here's when it may make sense to reduce your 401(k) contributions",
-   "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T15:15Z",
-   "konular": []
-  },
-  {
-   "baslik": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-28T15:15Z",
-   "konular": []
-  },
-  {
-   "baslik": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T14:33Z",
-   "konular": [
-    "Fed ve faiz"
-   ]
-  },
-  {
-   "baslik": "Trump says he will let export control bill become law without his signature",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-28T14:21Z",
-   "konular": [
-    "Çip ihracat kısıtı"
-   ]
   },
   {
    "baslik": "'I'm not a size 10!' - Your rights to return Christmas presents",
