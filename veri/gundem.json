@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T13:42Z",
+ "guncelleme": "2026-12-30T12:57Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,28 +8,28 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.19,
+   "z": 0.02,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+     "baslik": "This analyst nailed the Iran war impact on oil . Here what she thinks is next .",
+     "url": "https://www.hindustantimes.com/world-news/this-analyst-nailed-the-iran-war-s-impact-on-oil-here-s-what-she-thinks-is-next-101798613143701.html",
+     "kaynak": "hindustantimes.com"
+    },
+    {
+     "baslik": "Iraq oil crisis creates opening for Nigeria",
+     "url": "https://thesun.ng/iraqs-oil-crisis-creates-opening-for-nigeria/",
+     "kaynak": "thesun.ng"
+    },
+    {
+     "baslik": "International Business : Plentiful crude oil but expensive fuels",
+     "url": "https://www.gdnonline.com:443/Details/1417175",
+     "kaynak": "gdnonline.com"
+    },
+    {
+     "baslik": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
      "kaynak": "oilprice.com"
-    },
-    {
-     "baslik": "Brent Holds Near $91 Per Barrel Amid Strait Of Hormuz Tanker Attacks, Escalating US-Iran Tensions",
-     "url": "https://www.freepressjournal.in/business/brent-holds-near-91-per-barrel-amid-strait-of-hormuz-tanker-attacks-escalating-us-iran-tensions",
-     "kaynak": "freepressjournal.in"
-    },
-    {
-     "baslik": "Why Iraq Wont Leave OPEC in 2027",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-     "kaynak": "oilprice.com"
-    },
-    {
-     "baslik": "Iran reports three tankers hit naval mines in Strait of Hormuz",
-     "url": "https://www.trend.az/iran/4262440.html",
-     "kaynak": "trend.az"
     }
    ]
   },
@@ -50,32 +50,12 @@
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": 1.11,
-   "seviye": "ARTIYOR",
-   "basliklar": [
-    {
-     "baslik": "China potential rare earth retaliation threatens Korea chip industry",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry",
-     "kaynak": "koreatimes.co.kr"
-    },
-    {
-     "baslik": "Trump Refused To Sign AI Chip Export Bill . But Nvidia Blackwell Chip Sales To China Still Face a Ban From Jan . 1 .",
-     "url": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334",
-     "kaynak": "ibtimes.com"
-    },
-    {
-     "baslik": "Trump says he will let US chip export controls bill become law without his signature",
-     "url": "https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806",
-     "kaynak": "aa.com.tr"
-    },
-    {
-     "baslik": "Donald Trump says he wont sign or veto new AI chip restrictions on China, but it set to become law anyway bundled AI legislation will pass in 2027 with veto-proof majority",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
-     "kaynak": "tomshardware.com"
-    }
-   ]
+   "z": 0.74,
+   "seviye": "NORMAL",
+   "basliklar": []
   },
   {
+   "olcum": "2026-12-29T13:42Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -120,13 +100,12 @@
    ]
   },
   {
-   "olcum": "2026-12-28T14:33Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": 0.14,
+   "z": 0.02,
    "seviye": "NORMAL",
    "basliklar": []
   }
@@ -134,64 +113,59 @@
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3323,
-   "kat": 0.7
-  },
-  {
-   "sembol": "MSFT",
-   "gunluk": 2244,
-   "kat": 0.57
-  },
-  {
-   "sembol": "GOOGL",
-   "gunluk": 2061,
+   "gunluk": 3424,
    "kat": 0.73
   },
   {
+   "sembol": "MSFT",
+   "gunluk": 2299,
+   "kat": 0.59
+  },
+  {
+   "sembol": "GOOGL",
+   "gunluk": 2148,
+   "kat": 0.77
+  },
+  {
    "sembol": "NVDA",
-   "gunluk": 3052,
-   "kat": 0.26
+   "gunluk": 3124,
+   "kat": 0.27
   },
   {
    "sembol": "JNJ",
-   "gunluk": 578,
-   "kat": 0.78
+   "gunluk": 639,
+   "kat": 0.86
   },
   {
    "sembol": "PG",
-   "gunluk": 893,
-   "kat": 0.87
+   "gunluk": 891,
+   "kat": 0.88
   },
   {
    "sembol": "KO",
-   "gunluk": 1084,
-   "kat": 0.9
+   "gunluk": 1122,
+   "kat": 0.94
   },
   {
    "sembol": "CAT",
-   "gunluk": 573,
-   "kat": 0.76
+   "gunluk": 580,
+   "kat": 0.78
   },
   {
    "sembol": "XOM",
-   "gunluk": 709,
-   "kat": 0.87
+   "gunluk": 748,
+   "kat": 0.93
   },
   {
    "sembol": "COST",
-   "gunluk": 1904,
-   "kat": 0.95
+   "gunluk": 1828,
+   "kat": 0.91
   }
  ],
  "etkiler": [
   {
    "sembol": "NVDA",
    "temalar": [
-    {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -203,11 +177,6 @@
    "sembol": "CRM",
    "temalar": [
     {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
-    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -217,11 +186,6 @@
   {
    "sembol": "AAPL",
    "temalar": [
-    {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -237,11 +201,6 @@
    "sembol": "CSCO",
    "temalar": [
     {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
-    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -251,11 +210,6 @@
   {
    "sembol": "MSFT",
    "temalar": [
-    {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -330,11 +284,6 @@
   {
    "sembol": "IBM",
    "temalar": [
-    {
-     "tema": "Çip ihracat kısıtı",
-     "yon": "-",
-     "seviye": "ARTIYOR"
-    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
