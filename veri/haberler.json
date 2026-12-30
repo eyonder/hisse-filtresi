@@ -1,31 +1,121 @@
 {
- "guncelleme": "2026-12-30T02:43Z",
+ "guncelleme": "2026-12-30T11:55Z",
  "durum": {
   "CNBC": 30,
   "CNBC Ekonomi": 2,
   "MarketWatch": 10,
-  "BBC Business": 14
+  "BBC Business": 13
  },
  "haberler": [
   {
-   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-30T02:07Z",
-   "konular": []
+   "baslik": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T11:47Z",
+   "konular": [
+    "Fed ve faiz"
+   ]
   },
   {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T01:46Z",
+   "baslik": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T11:27Z",
    "konular": []
   },
   {
    "baslik": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T01:45Z",
+   "zaman": "2026-12-30T11:15Z",
+   "konular": []
+  },
+  {
+   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-30T10:47Z",
+   "konular": []
+  },
+  {
+   "baslik": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T10:31Z",
+   "konular": []
+  },
+  {
+   "baslik": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T10:15Z",
+   "konular": [
+    "Fed ve faiz"
+   ]
+  },
+  {
+   "baslik": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T10:15Z",
+   "konular": []
+  },
+  {
+   "baslik": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T10:13Z",
+   "konular": []
+  },
+  {
+   "baslik": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T10:03Z",
+   "konular": []
+  },
+  {
+   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T09:57Z",
+   "konular": []
+  },
+  {
+   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T07:50Z",
+   "konular": []
+  },
+  {
+   "baslik": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T06:44Z",
+   "konular": []
+  },
+  {
+   "baslik": "Young people have 'important part' in politics",
+   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-30T06:38Z",
+   "konular": []
+  },
+  {
+   "baslik": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T06:23Z",
+   "konular": [
+    "Çip ihracat kısıtı"
+   ]
+  },
+  {
+   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T04:51Z",
    "konular": []
   },
   {
@@ -43,17 +133,17 @@
    "konular": []
   },
   {
+   "baslik": "The end of the world? Why some experts are worried - and others aren't",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-30T01:03Z",
+   "konular": []
+  },
+  {
    "baslik": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
    "zaman": "2026-12-30T00:00Z",
-   "konular": []
-  },
-  {
-   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T23:59Z",
    "konular": []
   },
   {
@@ -64,10 +154,10 @@
    "konular": []
   },
   {
-   "baslik": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T23:11Z",
+   "baslik": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-29T22:24Z",
    "konular": []
   },
   {
@@ -78,20 +168,6 @@
    "konular": []
   },
   {
-   "baslik": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T21:31Z",
-   "konular": []
-  },
-  {
-   "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T21:08Z",
-   "konular": []
-  },
-  {
    "baslik": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
@@ -99,66 +175,10 @@
    "konular": []
   },
   {
-   "baslik": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T19:27Z",
-   "konular": []
-  },
-  {
    "baslik": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
    "zaman": "2026-12-29T18:43Z",
-   "konular": []
-  },
-  {
-   "baslik": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T18:28Z",
-   "konular": []
-  },
-  {
-   "baslik": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T18:05Z",
-   "konular": []
-  },
-  {
-   "baslik": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T17:56Z",
-   "konular": []
-  },
-  {
-   "baslik": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T17:52Z",
-   "konular": []
-  },
-  {
-   "baslik": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-   "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T17:26Z",
-   "konular": []
-  },
-  {
-   "baslik": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-   "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T16:56Z",
-   "konular": []
-  },
-  {
-   "baslik": "Amazon shares are doing something unusual",
-   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T16:55Z",
    "konular": []
   },
   {
@@ -219,20 +239,6 @@
    "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "kaynak": "CNBC Ekonomi",
    "zaman": "2026-12-28T02:01Z",
-   "konular": []
-  },
-  {
-   "baslik": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-27T19:16Z",
-   "konular": []
-  },
-  {
-   "baslik": "Historic Paris BHV department store closes after 170 years",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-27T16:09Z",
    "konular": []
   }
  ]
