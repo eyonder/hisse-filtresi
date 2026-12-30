@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T11:55Z",
+ "guncelleme": "2026-12-30T23:32Z",
  "durum": {
   "CNBC": 30,
   "CNBC Ekonomi": 2,
@@ -8,26 +8,163 @@
  },
  "haberler": [
   {
-   "baslik": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "baslik": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T23:13Z",
+   "konular": []
+  },
+  {
+   "baslik": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T11:47Z",
+   "zaman": "2026-12-30T22:42Z",
+   "konular": []
+  },
+  {
+   "baslik": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T22:21Z",
+   "konular": []
+  },
+  {
+   "baslik": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T21:17Z",
    "konular": [
     "Fed ve faiz"
    ]
   },
   {
-   "baslik": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "baslik": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T11:27Z",
+   "zaman": "2026-12-30T20:21Z",
    "konular": []
   },
   {
-   "baslik": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "baslik": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
    "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T11:15Z",
+   "zaman": "2026-12-30T20:15Z",
+   "konular": []
+  },
+  {
+   "baslik": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T20:11Z",
+   "konular": []
+  },
+  {
+   "baslik": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T20:00Z",
+   "konular": []
+  },
+  {
+   "baslik": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T20:00Z",
+   "konular": []
+  },
+  {
+   "baslik": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T19:47Z",
+   "konular": []
+  },
+  {
+   "baslik": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T19:43Z",
+   "konular": []
+  },
+  {
+   "baslik": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T19:42Z",
+   "konular": [
+    "Fed ve faiz"
+   ]
+  },
+  {
+   "baslik": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T19:41Z",
+   "konular": []
+  },
+  {
+   "baslik": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T19:30Z",
+   "konular": []
+  },
+  {
+   "baslik": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-30T19:28Z",
+   "konular": []
+  },
+  {
+   "baslik": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T18:24Z",
+   "konular": []
+  },
+  {
+   "baslik": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+   "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T18:14Z",
+   "konular": []
+  },
+  {
+   "baslik": "Restaurant bankruptcies hit record high in 2026",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T17:39Z",
+   "konular": []
+  },
+  {
+   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T16:39Z",
+   "konular": []
+  },
+  {
+   "baslik": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-30T16:35Z",
+   "konular": [
+    "Petrol arzı / Hürmüz"
+   ]
+  },
+  {
+   "baslik": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-30T16:27Z",
+   "konular": []
+  },
+  {
+   "baslik": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2026-12-30T15:32Z",
    "konular": []
   },
   {
@@ -38,84 +175,10 @@
    "konular": []
   },
   {
-   "baslik": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T10:31Z",
-   "konular": []
-  },
-  {
-   "baslik": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T10:15Z",
-   "konular": [
-    "Fed ve faiz"
-   ]
-  },
-  {
-   "baslik": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T10:15Z",
-   "konular": []
-  },
-  {
-   "baslik": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T10:13Z",
-   "konular": []
-  },
-  {
-   "baslik": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
-   "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T10:03Z",
-   "konular": []
-  },
-  {
-   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T09:57Z",
-   "konular": []
-  },
-  {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T07:50Z",
-   "konular": []
-  },
-  {
-   "baslik": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T06:44Z",
-   "konular": []
-  },
-  {
    "baslik": "Young people have 'important part' in politics",
    "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
    "kaynak": "BBC Business",
    "zaman": "2026-12-30T06:38Z",
-   "konular": []
-  },
-  {
-   "baslik": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T06:23Z",
-   "konular": [
-    "Çip ihracat kısıtı"
-   ]
-  },
-  {
-   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-30T04:51Z",
    "konular": []
   },
   {
@@ -126,59 +189,10 @@
    "konular": []
   },
   {
-   "baslik": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T01:33Z",
-   "konular": []
-  },
-  {
    "baslik": "The end of the world? Why some experts are worried - and others aren't",
    "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
    "kaynak": "BBC Business",
    "zaman": "2026-12-30T01:03Z",
-   "konular": []
-  },
-  {
-   "baslik": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-30T00:00Z",
-   "konular": []
-  },
-  {
-   "baslik": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T23:45Z",
-   "konular": []
-  },
-  {
-   "baslik": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T22:24Z",
-   "konular": []
-  },
-  {
-   "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-   "kaynak": "CNBC",
-   "zaman": "2026-12-29T21:53Z",
-   "konular": []
-  },
-  {
-   "baslik": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T19:33Z",
-   "konular": []
-  },
-  {
-   "baslik": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-   "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-29T18:43Z",
    "konular": []
   },
   {
@@ -210,29 +224,11 @@
    "konular": []
   },
   {
-   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-28T08:29Z",
-   "konular": [
-    "Çip ihracat kısıtı"
-   ]
-  },
-  {
    "baslik": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "kaynak": "CNBC Ekonomi",
    "zaman": "2026-12-28T03:51Z",
    "konular": []
-  },
-  {
-   "baslik": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-28T03:37Z",
-   "konular": [
-    "Çip ihracat kısıtı"
-   ]
   },
   {
    "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
