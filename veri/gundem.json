@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T12:57Z",
+ "guncelleme": "2026-12-31T13:16Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,40 +8,39 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 0.02,
+   "z": 0.0,
    "seviye": "NORMAL",
    "basliklar": [
     {
-     "baslik": "This analyst nailed the Iran war impact on oil . Here what she thinks is next .",
-     "url": "https://www.hindustantimes.com/world-news/this-analyst-nailed-the-iran-war-s-impact-on-oil-here-s-what-she-thinks-is-next-101798613143701.html",
-     "kaynak": "hindustantimes.com"
+     "baslik": "China could rescue oil again in 2027 . OPEC+ may not want it to",
+     "url": "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/",
+     "kaynak": "theglobeandmail.com"
     },
     {
-     "baslik": "Iraq oil crisis creates opening for Nigeria",
-     "url": "https://thesun.ng/iraqs-oil-crisis-creates-opening-for-nigeria/",
-     "kaynak": "thesun.ng"
+     "baslik": "China could rescue oil markets in 2027",
+     "url": "https://www.thestar.com.my/business/insight/2026/12/31/china-could-rescue-oil-markets-in-2027",
+     "kaynak": "thestar.com.my"
     },
     {
-     "baslik": "International Business : Plentiful crude oil but expensive fuels",
-     "url": "https://www.gdnonline.com:443/Details/1417175",
-     "kaynak": "gdnonline.com"
+     "baslik": "Oil prices surge over 4 % as Iran reports 7 tanker fires, Trump reportedly weighs fresh strikes",
+     "url": "https://aa.com.tr/en/economy/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-trump-reportedly-weighs-fresh-strikes/4176491",
+     "kaynak": "aa.com.tr"
     },
     {
-     "baslik": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
-     "kaynak": "oilprice.com"
+     "baslik": "Oil Supply Likely To Outpace Demand In 2027 After Turbulent Year Marked By Iran Conflict | Peak Oil News and Message Boards",
+     "url": "https://peakoil.com/business/oil-supply-likely-to-outpace-demand-in-2027-after-turbulent-year-marked-by-iran-conflict",
+     "kaynak": "peakoil.com"
     }
    ]
   },
   {
-   "olcum": "2026-12-28T14:33Z",
    "ad": "Gümrük vergisi",
    "sektorler": {
     "Information Technology": "-",
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": -0.2,
+   "z": 0.41,
    "seviye": "NORMAL",
    "basliklar": []
   },
@@ -50,21 +49,41 @@
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": 0.74,
+   "z": -0.08,
    "seviye": "NORMAL",
    "basliklar": []
   },
   {
-   "olcum": "2026-12-29T13:42Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
     "Information Technology": "-",
     "Industrials": "?"
    },
-   "z": 8.1,
+   "z": 2.85,
    "seviye": "YUKSEK",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Trump confirms 1, 400 prisoner exchange in Russia-Ukraine war",
+     "url": "https://punchng.com/trump-confirms-exchange-of-1400-prisoners-in-russia-ukraine-war/",
+     "kaynak": "punchng.com"
+    },
+    {
+     "baslik": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "url": "https://www.asiaone.com/world/russia-and-ukraine-set-swap-700-pows-kyiv-braces-major-missile-strike",
+     "kaynak": "asiaone.com"
+    },
+    {
+     "baslik": "Russia, Ukraine set to swap 700 POWs as Kyiv braces for missile strike",
+     "url": "https://www.bostonherald.com/2026/12/29/russia-ukraine-pow-swap/",
+     "kaynak": "bostonherald.com"
+    },
+    {
+     "baslik": "Analysts Mull Alleged Cuban Threat : Trapped in a Time Warp",
+     "url": "https://www.newser.com/story/402483/cubas-once-mighty-military-crippled-by-decay-shortages.html",
+     "kaynak": "newser.com"
+    }
+   ]
   },
   {
    "olcum": "2026-12-28T14:33Z",
@@ -100,6 +119,7 @@
    ]
   },
   {
+   "olcum": "2026-12-30T12:57Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
@@ -113,52 +133,52 @@
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3424,
-   "kat": 0.73
+   "gunluk": 3526,
+   "kat": 0.75
   },
   {
    "sembol": "MSFT",
-   "gunluk": 2299,
-   "kat": 0.59
+   "gunluk": 2395,
+   "kat": 0.61
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2148,
-   "kat": 0.77
+   "gunluk": 2274,
+   "kat": 0.82
   },
   {
    "sembol": "NVDA",
-   "gunluk": 3124,
-   "kat": 0.27
+   "gunluk": 3200,
+   "kat": 0.28
   },
   {
    "sembol": "JNJ",
-   "gunluk": 639,
-   "kat": 0.86
+   "gunluk": 672,
+   "kat": 0.91
   },
   {
    "sembol": "PG",
-   "gunluk": 891,
-   "kat": 0.88
+   "gunluk": 857,
+   "kat": 0.85
   },
   {
    "sembol": "KO",
-   "gunluk": 1122,
-   "kat": 0.94
+   "gunluk": 1052,
+   "kat": 0.88
   },
   {
    "sembol": "CAT",
-   "gunluk": 580,
-   "kat": 0.78
+   "gunluk": 587,
+   "kat": 0.81
   },
   {
    "sembol": "XOM",
-   "gunluk": 748,
-   "kat": 0.93
+   "gunluk": 822,
+   "kat": 1.02
   },
   {
    "sembol": "COST",
-   "gunluk": 1828,
+   "gunluk": 1807,
    "kat": 0.91
   }
  ],
