@@ -1,12 +1,64 @@
 {
- "guncelleme": "2026-12-31T23:39Z",
+ "guncelleme": "2027-01-01T06:59Z",
  "durum": {
   "CNBC": 30,
   "CNBC Ekonomi": 1,
   "MarketWatch": 10,
-  "BBC Business": 17
+  "BBC Business": 21
  },
  "haberler": [
+  {
+   "baslik": "Why it's getting easier to end your subscriptions",
+   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T06:41Z",
+   "konular": []
+  },
+  {
+   "baslik": "Could you be entitled to a £100 energy payment?",
+   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T06:18Z",
+   "konular": []
+  },
+  {
+   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T04:10Z",
+   "konular": [
+    "Gümrük vergisi",
+    "Askeri gerilim"
+   ]
+  },
+  {
+   "baslik": "Will I get the £100 energy payment and when will I receive it?",
+   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T01:36Z",
+   "konular": []
+  },
+  {
+   "baslik": "Four things to consider as energy prices soar",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T01:34Z",
+   "konular": []
+  },
+  {
+   "baslik": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "kaynak": "BBC Business",
+   "zaman": "2027-01-01T00:15Z",
+   "konular": []
+  },
+  {
+   "baslik": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2026-12-31T23:45Z",
+   "konular": []
+  },
   {
    "baslik": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -105,13 +157,6 @@
    "konular": []
   },
   {
-   "baslik": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2026-12-31T18:15Z",
-   "konular": []
-  },
-  {
    "baslik": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
    "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
    "kaynak": "CNBC",
@@ -185,52 +230,10 @@
    "konular": []
   },
   {
-   "baslik": "Trump signs legislation to ban Chinese cars from US market",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-31T07:20Z",
-   "konular": []
-  },
-  {
    "baslik": "China's factory activity contracts for a third straight month",
    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "kaynak": "CNBC Ekonomi",
    "zaman": "2026-12-31T02:42Z",
-   "konular": []
-  },
-  {
-   "baslik": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-31T01:52Z",
-   "konular": []
-  },
-  {
-   "baslik": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-31T00:07Z",
-   "konular": []
-  },
-  {
-   "baslik": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-30T16:27Z",
-   "konular": []
-  },
-  {
-   "baslik": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-30T15:32Z",
-   "konular": []
-  },
-  {
-   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "kaynak": "BBC Business",
-   "zaman": "2026-12-30T10:47Z",
    "konular": []
   }
  ]
