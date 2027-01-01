@@ -79,3 +79,18 @@ tarih,tur,ad,deger
 2026-12-31,ilgi,CAT,0.81
 2026-12-31,ilgi,XOM,1.02
 2026-12-31,ilgi,COST,0.91
+2027-01-01,tema,Petrol arzı / Hürmüz,0.75
+2027-01-01,tema,Gümrük vergisi,1.79
+2027-01-01,tema,Çip ihracat kısıtı,-0.2
+2027-01-01,tema,Fed ve faiz,0.0
+2027-01-01,tema,Aşırı hava,0.3
+2027-01-01,ilgi,AAPL,0.76
+2027-01-01,ilgi,MSFT,0.64
+2027-01-01,ilgi,GOOGL,0.83
+2027-01-01,ilgi,NVDA,0.27
+2027-01-01,ilgi,JNJ,0.89
+2027-01-01,ilgi,PG,0.81
+2027-01-01,ilgi,KO,0.88
+2027-01-01,ilgi,CAT,0.79
+2027-01-01,ilgi,XOM,0.99
+2027-01-01,ilgi,COST,0.92

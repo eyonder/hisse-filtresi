@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T13:16Z",
+ "guncelleme": "2027-01-01T13:48Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,30 +8,9 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 0.0,
+   "z": 0.75,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "China could rescue oil again in 2027 . OPEC+ may not want it to",
-     "url": "https://www.theglobeandmail.com/investing/article-china-could-rescue-oil-again-in-2027-opec-may-not-want-it-to/",
-     "kaynak": "theglobeandmail.com"
-    },
-    {
-     "baslik": "China could rescue oil markets in 2027",
-     "url": "https://www.thestar.com.my/business/insight/2026/12/31/china-could-rescue-oil-markets-in-2027",
-     "kaynak": "thestar.com.my"
-    },
-    {
-     "baslik": "Oil prices surge over 4 % as Iran reports 7 tanker fires, Trump reportedly weighs fresh strikes",
-     "url": "https://aa.com.tr/en/economy/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-trump-reportedly-weighs-fresh-strikes/4176491",
-     "kaynak": "aa.com.tr"
-    },
-    {
-     "baslik": "Oil Supply Likely To Outpace Demand In 2027 After Turbulent Year Marked By Iran Conflict | Peak Oil News and Message Boards",
-     "url": "https://peakoil.com/business/oil-supply-likely-to-outpace-demand-in-2027-after-turbulent-year-marked-by-iran-conflict",
-     "kaynak": "peakoil.com"
-    }
-   ]
+   "basliklar": []
   },
   {
    "ad": "Gümrük vergisi",
@@ -40,8 +19,8 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 0.41,
-   "seviye": "NORMAL",
+   "z": 1.79,
+   "seviye": "ARTIYOR",
    "basliklar": []
   },
   {
@@ -49,11 +28,33 @@
    "sektorler": {
     "Information Technology": "-"
    },
-   "z": -0.08,
+   "z": -0.2,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Congres chip crackdown is just getting started",
+     "url": "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+     "kaynak": "reason.com"
+    },
+    {
+     "baslik": "Spectee publishes report on Hormuz blockade and Japan wider manufacturing supply disruptions",
+     "url": "https://jp.ibtimes.com/spectee-publishes-report-hormuz-blockade-japans-wider-manufacturing-supply-disruptions-105624",
+     "kaynak": "jp.ibtimes.com"
+    },
+    {
+     "baslik": "Indonesia seeks to strengthen semiconductor cooperation with US ; rules out re-export of NVIDIA chips",
+     "url": "https://www.newdelhitimes.com/indonesia-seeks-to-strengthen-semiconductor-cooperation-with-us-rules-out-re-export-of-nvidia-chips/",
+     "kaynak": "newdelhitimes.com"
+    },
+    {
+     "baslik": "Inside the new US chip bill : What it targets, how China might retaliate, and what next",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/inside-the-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
+     "kaynak": "thestar.com.my"
+    }
+   ]
   },
   {
+   "olcum": "2026-12-31T13:16Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
@@ -86,106 +87,109 @@
    ]
   },
   {
-   "olcum": "2026-12-28T14:33Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
     "Communication Services": "?",
     "Industrials": "?"
    },
-   "z": -0.36,
+   "z": 0.0,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "Trump Names Federal Reserve as America Biggest Enemy",
-     "url": "https://www.thedailybeast.com/trump-names-federal-reserve-as-americas-biggest-enemy",
-     "kaynak": "thedailybeast.com"
-    },
-    {
-     "baslik": "Trump Says Fed Is the Most Dangerous Enemy of the U . S .",
-     "url": "https://politicalwire.com/2026/12/27/trump-says-fed-is-the-most-dangerous-enemy-of-the-u-s/",
-     "kaynak": "politicalwire.com"
-    },
-    {
-     "baslik": "Trump calls Fed U biggest and most dangerous enemy over interest rates",
-     "url": "https://aa.com.tr/en/economy/trump-calls-fed-us-biggest-and-most-dangerous-enemy-over-interest-rates/4172999",
-     "kaynak": "aa.com.tr"
-    },
-    {
-     "baslik": "Trump says US Federal Reserve more dangerou enemy than China or Russia | Business and Economy",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
-     "kaynak": "aljazeera.com"
-    }
-   ]
+   "basliklar": []
   },
   {
-   "olcum": "2026-12-30T12:57Z",
    "ad": "Aşırı hava",
    "sektorler": {
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": 0.02,
+   "z": 0.3,
    "seviye": "NORMAL",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "FIRST ALERT : Looking back on the weather of 2026",
+     "url": "https://www.wmbfnews.com/2026/12/31/first-alert-looking-back-weather-2026/",
+     "kaynak": "wmbfnews.com"
+    },
+    {
+     "baslik": "Looking back at 2026 : The highs, the lows, and the rainy days in between !",
+     "url": "https://www.wsbradio.com/weather/looking-back-2026-highs-lows-rainy-days-between/EKAXGRM2KRE2XP6AFCNRLKV4TU/",
+     "kaynak": "wsbradio.com"
+    },
+    {
+     "baslik": "Florida Gulf Coast weather review for 2026",
+     "url": "https://www.gulfcoastnewsnow.com/article/florida-weather-snow-drought-hurricane-2026-gulf/74823153",
+     "kaynak": "gulfcoastnewsnow.com"
+    },
+    {
+     "baslik": "The Lowcountry top weather highlights of 2026",
+     "url": "https://abcnews4.com/news/local/the-lowcountrys-top-weather-highlights-of-2026",
+     "kaynak": "abcnews4.com"
+    }
+   ]
   }
  ],
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3526,
-   "kat": 0.75
+   "gunluk": 3510,
+   "kat": 0.76
   },
   {
    "sembol": "MSFT",
-   "gunluk": 2395,
-   "kat": 0.61
+   "gunluk": 2372,
+   "kat": 0.64
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2274,
-   "kat": 0.82
+   "gunluk": 2253,
+   "kat": 0.83
   },
   {
    "sembol": "NVDA",
-   "gunluk": 3200,
-   "kat": 0.28
+   "gunluk": 3170,
+   "kat": 0.27
   },
   {
    "sembol": "JNJ",
-   "gunluk": 672,
-   "kat": 0.91
+   "gunluk": 660,
+   "kat": 0.89
   },
   {
    "sembol": "PG",
-   "gunluk": 857,
-   "kat": 0.85
+   "gunluk": 822,
+   "kat": 0.81
   },
   {
    "sembol": "KO",
-   "gunluk": 1052,
+   "gunluk": 1048,
    "kat": 0.88
   },
   {
    "sembol": "CAT",
-   "gunluk": 587,
-   "kat": 0.81
+   "gunluk": 564,
+   "kat": 0.79
   },
   {
    "sembol": "XOM",
-   "gunluk": 822,
-   "kat": 1.02
+   "gunluk": 785,
+   "kat": 0.99
   },
   {
    "sembol": "COST",
-   "gunluk": 1807,
-   "kat": 0.91
+   "gunluk": 1828,
+   "kat": 0.92
   }
  ],
  "etkiler": [
   {
    "sembol": "NVDA",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -197,6 +201,11 @@
    "sembol": "CRM",
    "temalar": [
     {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -206,6 +215,11 @@
   {
    "sembol": "AAPL",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -221,6 +235,11 @@
    "sembol": "CSCO",
    "temalar": [
     {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -230,6 +249,11 @@
   {
    "sembol": "MSFT",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "-",
@@ -247,11 +271,22 @@
   },
   {
    "sembol": "PG",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    }
+   ]
   },
   {
    "sembol": "CAT",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "?",
@@ -287,6 +322,11 @@
    "sembol": "MMM",
    "temalar": [
     {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "?",
      "seviye": "YUKSEK"
@@ -305,6 +345,11 @@
    "sembol": "IBM",
    "temalar": [
     {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
+    {
      "tema": "Askeri gerilim",
      "yon": "-",
      "seviye": "YUKSEK"
@@ -314,6 +359,11 @@
   {
    "sembol": "HON",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "?",
@@ -327,7 +377,13 @@
   },
   {
    "sembol": "KO",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    }
+   ]
   },
   {
    "sembol": "DIS",
@@ -343,11 +399,23 @@
   },
   {
    "sembol": "COST",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    }
+   ]
   },
   {
    "sembol": "WMT",
-   "temalar": []
+   "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    }
+   ]
   },
   {
    "sembol": "AMZN",
@@ -356,6 +424,11 @@
   {
    "sembol": "BA",
    "temalar": [
+    {
+     "tema": "Gümrük vergisi",
+     "yon": "-",
+     "seviye": "ARTIYOR"
+    },
     {
      "tema": "Askeri gerilim",
      "yon": "?",
