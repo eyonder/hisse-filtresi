@@ -1,17 +1,27 @@
 {
- "guncelleme": "2027-01-01T23:42Z",
+ "guncelleme": "2027-01-02T06:26Z",
  "durum": {
-  "CNBC": 30,
+  "CNBC": 29,
   "CNBC Ekonomi": 1,
   "MarketWatch": 10,
-  "BBC Business": 21
+  "BBC Business": 19
  },
  "haberler": [
   {
-   "baslik": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "baslik": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "kaynak": "MarketWatch",
+   "zaman": "2027-01-02T02:26Z",
+   "konular": [
+    "Petrol arzı / Hürmüz",
+    "Askeri gerilim"
+   ]
+  },
+  {
+   "baslik": "Trump says the U.S. has launched airstrikes against Iran",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "kaynak": "CNBC",
-   "zaman": "2027-01-01T21:01Z",
+   "zaman": "2027-01-02T01:47Z",
    "konular": [
     "Askeri gerilim"
    ]
@@ -87,13 +97,6 @@
    "konular": []
   },
   {
-   "baslik": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "kaynak": "MarketWatch",
-   "zaman": "2027-01-01T15:45Z",
-   "konular": []
-  },
-  {
    "baslik": "Energy bills rise for millions as price cap jumps by 26%",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
    "kaynak": "BBC Business",
@@ -113,15 +116,6 @@
    "kaynak": "BBC Business",
    "zaman": "2027-01-01T08:59Z",
    "konular": []
-  },
-  {
-   "baslik": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "kaynak": "CNBC",
-   "zaman": "2027-01-01T08:05Z",
-   "konular": [
-    "Askeri gerilim"
-   ]
   },
   {
    "baslik": "Why it's getting easier to end your subscriptions",
@@ -204,6 +198,13 @@
     "Petrol arzı / Hürmüz",
     "Askeri gerilim"
    ]
+  },
+  {
+   "baslik": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "kaynak": "CNBC",
+   "zaman": "2026-12-31T17:37Z",
+   "konular": []
   },
   {
    "baslik": "Why has the US banned Chinese cars?",
