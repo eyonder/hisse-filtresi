@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T13:48Z",
+ "guncelleme": "2027-01-02T12:25Z",
  "temalar": [
   {
    "ad": "Petrol arzı / Hürmüz",
@@ -8,8 +8,8 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 0.75,
-   "seviye": "NORMAL",
+   "z": 6.78,
+   "seviye": "YUKSEK",
    "basliklar": []
   },
   {
@@ -19,11 +19,33 @@
     "Industrials": "-",
     "Consumer Staples": "-"
    },
-   "z": 1.79,
+   "z": 1.51,
    "seviye": "ARTIYOR",
-   "basliklar": []
+   "basliklar": [
+    {
+     "baslik": "Trump raises tariffs on Canadian cars to 35 % one day after signing ban on vehicles from China",
+     "url": "https://www.aol.com/articles/trump-raises-tariffs-canadian-cars-162821000.html",
+     "kaynak": "aol.com"
+    },
+    {
+     "baslik": "Trump hikes Canada auto tariffs to 35 %",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "kaynak": "cnbc.com"
+    },
+    {
+     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.aol.com/articles/trump-raises-us-auto-tariffs-232152000.html",
+     "kaynak": "aol.com"
+    },
+    {
+     "baslik": "U . S . tariff uncertainty looms over Canadian auto, steel sectors-National",
+     "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
+     "kaynak": "globalnews.ca"
+    }
+   ]
   },
   {
+   "olcum": "2027-01-01T13:48Z",
    "ad": "Çip ihracat kısıtı",
    "sektorler": {
     "Information Technology": "-"
@@ -54,39 +76,39 @@
    ]
   },
   {
-   "olcum": "2026-12-31T13:16Z",
    "ad": "Askeri gerilim",
    "sektorler": {
     "Energy": "+",
     "Information Technology": "-",
     "Industrials": "?"
    },
-   "z": 2.85,
-   "seviye": "YUKSEK",
+   "z": 1.49,
+   "seviye": "ARTIYOR",
    "basliklar": [
     {
-     "baslik": "Trump confirms 1, 400 prisoner exchange in Russia-Ukraine war",
-     "url": "https://punchng.com/trump-confirms-exchange-of-1400-prisoners-in-russia-ukraine-war/",
-     "kaynak": "punchng.com"
+     "baslik": "In Cuba and Elsewhere, Trump Acts Where Other Presidents Talked or Failed",
+     "url": "https://hotair.com/headlines/2027/01/01/in-cuba-and-elsewhere-trump-acts-where-other-presidents-talked-or-failed-n3822364",
+     "kaynak": "hotair.com"
     },
     {
-     "baslik": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-     "url": "https://www.asiaone.com/world/russia-and-ukraine-set-swap-700-pows-kyiv-braces-major-missile-strike",
-     "kaynak": "asiaone.com"
+     "baslik": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
+     "url": "https://www.irishtimes.com/world/europe/2027/01/01/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations/",
+     "kaynak": "irishtimes.com"
     },
     {
-     "baslik": "Russia, Ukraine set to swap 700 POWs as Kyiv braces for missile strike",
-     "url": "https://www.bostonherald.com/2026/12/29/russia-ukraine-pow-swap/",
-     "kaynak": "bostonherald.com"
+     "baslik": "Did U . S . strikes on Cuba cross the line under International Law | Explained",
+     "url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece",
+     "kaynak": "thehindu.com"
     },
     {
-     "baslik": "Analysts Mull Alleged Cuban Threat : Trapped in a Time Warp",
-     "url": "https://www.newser.com/story/402483/cubas-once-mighty-military-crippled-by-decay-shortages.html",
-     "kaynak": "newser.com"
+     "baslik": "Cuba drones : Former U . S . military, intelligence officials warn of risks",
+     "url": "https://www.columbian.com/news/2026/dec/31/cubas-drones-former-u-s-military-intelligence-officials-warn-of-risks/",
+     "kaynak": "columbian.com"
     }
    ]
   },
   {
+   "olcum": "2027-01-01T13:48Z",
    "ad": "Fed ve faiz",
    "sektorler": {
     "Information Technology": "?",
@@ -103,82 +125,61 @@
     "Consumer Staples": "-",
     "Energy": "?"
    },
-   "z": 0.3,
+   "z": 0.13,
    "seviye": "NORMAL",
-   "basliklar": [
-    {
-     "baslik": "FIRST ALERT : Looking back on the weather of 2026",
-     "url": "https://www.wmbfnews.com/2026/12/31/first-alert-looking-back-weather-2026/",
-     "kaynak": "wmbfnews.com"
-    },
-    {
-     "baslik": "Looking back at 2026 : The highs, the lows, and the rainy days in between !",
-     "url": "https://www.wsbradio.com/weather/looking-back-2026-highs-lows-rainy-days-between/EKAXGRM2KRE2XP6AFCNRLKV4TU/",
-     "kaynak": "wsbradio.com"
-    },
-    {
-     "baslik": "Florida Gulf Coast weather review for 2026",
-     "url": "https://www.gulfcoastnewsnow.com/article/florida-weather-snow-drought-hurricane-2026-gulf/74823153",
-     "kaynak": "gulfcoastnewsnow.com"
-    },
-    {
-     "baslik": "The Lowcountry top weather highlights of 2026",
-     "url": "https://abcnews4.com/news/local/the-lowcountrys-top-weather-highlights-of-2026",
-     "kaynak": "abcnews4.com"
-    }
-   ]
+   "basliklar": []
   }
  ],
  "ilgi": [
   {
    "sembol": "AAPL",
-   "gunluk": 3510,
-   "kat": 0.76
+   "gunluk": 3441,
+   "kat": 0.75
   },
   {
    "sembol": "MSFT",
    "gunluk": 2372,
-   "kat": 0.64
+   "kat": 0.65
   },
   {
    "sembol": "GOOGL",
-   "gunluk": 2253,
-   "kat": 0.83
-  },
-  {
-   "sembol": "NVDA",
-   "gunluk": 3170,
-   "kat": 0.27
-  },
-  {
-   "sembol": "JNJ",
-   "gunluk": 660,
-   "kat": 0.89
-  },
-  {
-   "sembol": "PG",
-   "gunluk": 822,
-   "kat": 0.81
-  },
-  {
-   "sembol": "KO",
-   "gunluk": 1048,
-   "kat": 0.88
-  },
-  {
-   "sembol": "CAT",
-   "gunluk": 564,
+   "gunluk": 2137,
    "kat": 0.79
   },
   {
+   "sembol": "NVDA",
+   "gunluk": 2980,
+   "kat": 0.26
+  },
+  {
+   "sembol": "JNJ",
+   "gunluk": 641,
+   "kat": 0.87
+  },
+  {
+   "sembol": "PG",
+   "gunluk": 797,
+   "kat": 0.8
+  },
+  {
+   "sembol": "KO",
+   "gunluk": 1000,
+   "kat": 0.85
+  },
+  {
+   "sembol": "CAT",
+   "gunluk": 526,
+   "kat": 0.74
+  },
+  {
    "sembol": "XOM",
-   "gunluk": 785,
-   "kat": 0.99
+   "gunluk": 726,
+   "kat": 0.91
   },
   {
    "sembol": "COST",
-   "gunluk": 1828,
-   "kat": 0.92
+   "gunluk": 1863,
+   "kat": 0.94
   }
  ],
  "etkiler": [
@@ -193,7 +194,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -208,7 +209,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -223,7 +224,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -242,7 +243,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -257,7 +258,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -273,6 +274,11 @@
    "sembol": "PG",
    "temalar": [
     {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
+    {
      "tema": "Gümrük vergisi",
      "yon": "-",
      "seviye": "ARTIYOR"
@@ -283,6 +289,11 @@
    "sembol": "CAT",
    "temalar": [
     {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
+    {
      "tema": "Gümrük vergisi",
      "yon": "-",
      "seviye": "ARTIYOR"
@@ -290,7 +301,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "?",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -298,9 +309,14 @@
    "sembol": "CVX",
    "temalar": [
     {
-     "tema": "Askeri gerilim",
+     "tema": "Petrol arzı / Hürmüz",
      "yon": "+",
      "seviye": "YUKSEK"
+    },
+    {
+     "tema": "Askeri gerilim",
+     "yon": "+",
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -312,15 +328,25 @@
    "sembol": "XOM",
    "temalar": [
     {
-     "tema": "Askeri gerilim",
+     "tema": "Petrol arzı / Hürmüz",
      "yon": "+",
      "seviye": "YUKSEK"
+    },
+    {
+     "tema": "Askeri gerilim",
+     "yon": "+",
+     "seviye": "ARTIYOR"
     }
    ]
   },
   {
    "sembol": "MMM",
    "temalar": [
+    {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
     {
      "tema": "Gümrük vergisi",
      "yon": "-",
@@ -329,7 +355,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "?",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -352,13 +378,18 @@
     {
      "tema": "Askeri gerilim",
      "yon": "-",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
   {
    "sembol": "HON",
    "temalar": [
+    {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
     {
      "tema": "Gümrük vergisi",
      "yon": "-",
@@ -367,7 +398,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "?",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
@@ -378,6 +409,11 @@
   {
    "sembol": "KO",
    "temalar": [
+    {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
     {
      "tema": "Gümrük vergisi",
      "yon": "-",
@@ -401,6 +437,11 @@
    "sembol": "COST",
    "temalar": [
     {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
+    {
      "tema": "Gümrük vergisi",
      "yon": "-",
      "seviye": "ARTIYOR"
@@ -410,6 +451,11 @@
   {
    "sembol": "WMT",
    "temalar": [
+    {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
     {
      "tema": "Gümrük vergisi",
      "yon": "-",
@@ -425,6 +471,11 @@
    "sembol": "BA",
    "temalar": [
     {
+     "tema": "Petrol arzı / Hürmüz",
+     "yon": "-",
+     "seviye": "YUKSEK"
+    },
+    {
      "tema": "Gümrük vergisi",
      "yon": "-",
      "seviye": "ARTIYOR"
@@ -432,7 +483,7 @@
     {
      "tema": "Askeri gerilim",
      "yon": "?",
-     "seviye": "YUKSEK"
+     "seviye": "ARTIYOR"
     }
    ]
   },
